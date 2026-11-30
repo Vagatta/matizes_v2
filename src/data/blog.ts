@@ -16,18 +16,18 @@ export interface BlogPost {
 export const posts: BlogPost[] = [
   {
     slug: 'mejor-pasteleria-valladolid',
-    title: 'Por qué Mat!zes es la pastelería artesanal de referencia en Valladolid',
+    title: 'Por qué Matizes es la pastelería artesanal de referencia en Valladolid',
     excerpt: 'Descubre qué hace única a nuestra pastelería en Valladolid: ingredientes de primera calidad, técnicas francesas y una propuesta pensada para quienes buscan algo más que un dulce.',
     category: 'Sobre Nosotros',
     date: '2025-11-10',
     readTime: 5,
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/3fd9c28d4d-cd1f86b109f2f92c0c84.png',
-    imageAlt: 'Interior de la pastelería Mat!zes en Valladolid con vitrinas de pasteles artesanales',
+    imageAlt: 'Interior de la pastelería Matizes en Valladolid con vitrinas de pasteles artesanales',
     tags: ['pastelería Valladolid', 'pastelería artesanal', 'pastelería fina', 'Valladolid'],
-    metaTitle: 'Pastelería Artesanal en Valladolid | Mat!zes — Pasteles y Cafetería',
-    metaDescription: 'Mat!zes es la pastelería artesanal de referencia en Valladolid. Pasteles, tartas, petit fours y cafetería con ingredientes de primera calidad y técnicas francesas.',
+    metaTitle: 'Pastelería Artesanal en Valladolid | Matizes — Pasteles y Cafetería',
+    metaDescription: 'Matizes es la pastelería artesanal de referencia en Valladolid. Pasteles, tartas, petit fours y cafetería con ingredientes de primera calidad y técnicas francesas.',
     content: `
-En Valladolid existe una tradición repostera profunda, pero pocas propuestas combinan la técnica francesa con el producto local de la manera en que lo hace Mat!zes. Desde nuestra apertura, la pregunta que más nos hacen es siempre la misma: ¿qué os diferencia del resto?
+En Valladolid existe una tradición repostera profunda, pero pocas propuestas combinan la técnica francesa con el producto local de la manera en que lo hace Matizes. Desde nuestra apertura, la pregunta que más nos hacen es siempre la misma: ¿qué os diferencia del resto?
 
 ## El producto, por encima de todo
 
@@ -39,7 +39,7 @@ Nuestro equipo de pasteleros se formó en escuelas como Le Cordon Bleu y la Éco
 
 ## Cafetería con entidad propia
 
-Mat!zes no es solo pastelería. Nuestra cafetería en Valladolid sirve café de especialidad de origen único, infusiones artesanales y desayunos elaborados con la misma atención que ponemos en los pasteles. Si buscas dónde desayunar bien en Valladolid, esta es tu respuesta.
+Matizes no es solo pastelería. Nuestra cafetería en Valladolid sirve café de especialidad de origen único, infusiones artesanales y desayunos elaborados con la misma atención que ponemos en los pasteles. Si buscas dónde desayunar bien en Valladolid, esta es tu respuesta.
 
 ## Pedidos especiales para bodas y eventos
 
@@ -58,10 +58,10 @@ Si todavía no nos conoces, te invitamos a pasarte por nuestra tienda. La direcc
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/be0ca15106-b7cbc54a3b2af8cf47a6.png',
     imageAlt: 'Tarta de boda de varios pisos decorada con flores naturales y acabado en crema',
     tags: ['tarta de boda Valladolid', 'pastel nupcial', 'bodas Valladolid', 'tarta nupcial personalizada'],
-    metaTitle: 'Tartas de Boda en Valladolid — Encargo Personalizado | Mat!zes',
-    metaDescription: 'Diseña tu tarta de boda perfecta en Valladolid con Mat!zes. Consulta personalizada, sabores premium y acabados artesanales. Guía completa 2025.',
+    metaTitle: 'Tartas de Boda en Valladolid — Encargo Personalizado | Matizes',
+    metaDescription: 'Diseña tu tarta de boda perfecta en Valladolid con Matizes. Consulta personalizada, sabores premium y acabados artesanales. Guía completa 2025.',
     content: `
-La tarta de boda es uno de los elementos más recordados de cualquier celebración. En Valladolid, cada vez más parejas apuestan por pasteles nupciales personalizados y alejados de los clásicos fondant blancos. En Mat!zes acompañamos ese proceso desde el primer boceto hasta la entrega en el día B.
+La tarta de boda es uno de los elementos más recordados de cualquier celebración. En Valladolid, cada vez más parejas apuestan por pasteles nupciales personalizados y alejados de los clásicos fondant blancos. En Matizes acompañamos ese proceso desde el primer boceto hasta la entrega en el día B.
 
 ## ¿Cuándo encargar la tarta?
 
@@ -99,18 +99,18 @@ El **Fraisier** (fresa, crema muselina y vainilla de Madagascar) sigue siendo el
   },
   {
     slug: 'desayunos-cafeteria-valladolid',
-    title: 'Los mejores desayunos artesanales en Valladolid: nuestra cafetería en Mat!zes',
-    excerpt: 'Si buscas dónde desayunar bien en Valladolid, Mat!zes tiene la respuesta. Croissants recién horneados, café de especialidad y una carta de desayunos que cambia con la temporada.',
+    title: 'Los mejores desayunos artesanales en Valladolid: nuestra cafetería en Matizes',
+    excerpt: 'Si buscas dónde desayunar bien en Valladolid, Matizes tiene la respuesta. Croissants recién horneados, café de especialidad y una carta de desayunos que cambia con la temporada.',
     category: 'Cafetería',
     date: '2026-01-15',
     readTime: 4,
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/539421df68-00b49ff082bf978c1d2a.png',
-    imageAlt: 'Mesa de desayuno en la cafetería Mat!zes en Valladolid con croissant y café de especialidad',
+    imageAlt: 'Mesa de desayuno en la cafetería Matizes en Valladolid con croissant y café de especialidad',
     tags: ['cafetería Valladolid', 'desayunos Valladolid', 'café especialidad Valladolid', 'brunch Valladolid', 'donde desayunar Valladolid'],
-    metaTitle: 'Cafetería y Desayunos Artesanales en Valladolid | Mat!zes',
-    metaDescription: 'Los mejores desayunos en Valladolid. Croissants recién hechos, café de especialidad y brunch de temporada en la cafetería de Mat!zes. Abierto desde las 9h.',
+    metaTitle: 'Cafetería y Desayunos Artesanales en Valladolid | Matizes',
+    metaDescription: 'Los mejores desayunos en Valladolid. Croissants recién hechos, café de especialidad y brunch de temporada en la cafetería de Matizes. Abierto desde las 9h.',
     content: `
-En Valladolid hay muchos sitios donde desayunar, pero pocos donde cada elemento del desayuno esté pensado con la misma atención que en una pastelería de alta gama. Eso es exactamente lo que ofrecemos en la cafetería de Mat!zes.
+En Valladolid hay muchos sitios donde desayunar, pero pocos donde cada elemento del desayuno esté pensado con la misma atención que en una pastelería de alta gama. Eso es exactamente lo que ofrecemos en la cafetería de Matizes.
 
 ## El café que servimos
 
@@ -152,7 +152,7 @@ Te esperamos pronto.
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/bc3982a0fd-3cf4f7e323259d859ee2.png',
     imageAlt: 'Selección de petit fours artesanales: macarons, tartaletas y trufas sobre bandeja plateada',
     tags: ['petit fours', 'pastelería fina', 'catering Valladolid', 'eventos Valladolid', 'bocados dulces'],
-    metaTitle: 'Petit Fours Artesanales en Valladolid — Encargos para Eventos | Mat!zes',
+    metaTitle: 'Petit Fours Artesanales en Valladolid — Encargos para Eventos | Matizes',
     metaDescription: 'Descubre qué son los petit fours y cómo pueden transformar tu evento en Valladolid. Encargos de catering dulce artesanal para bodas, corporativos y celebraciones.',
     content: `
 El término **petit four** viene del francés y significa literalmente "pequeño horno". Históricamente eran los bocados que se cocían aprovechando el calor residual de los hornos de leña cuando ya no había suficiente temperatura para piezas grandes. Hoy son uno de los elementos más elegantes de la pastelería fina.
@@ -160,7 +160,7 @@ El término **petit four** viene del francés y significa literalmente "pequeño
 ## Tipos de petit fours
 
 ### Petit fours secs (secos)
-Son los más delicados: galletas finas, tuiles de almendra, financiers y lenguas de gato. Se sirven con el café al final de una comida o como acompañamiento en eventos. En Mat!zes los elaboramos con mantequilla francesa y almendra marcona de Valladolid.
+Son los más delicados: galletas finas, tuiles de almendra, financiers y lenguas de gato. Se sirven con el café al final de una comida o como acompañamiento en eventos. En Matizes los elaboramos con mantequilla francesa y almendra marcona de Valladolid.
 
 ### Petit fours glacés (glaseados)
 Pequeñas piezas recubiertas de fondant o glaseado de espejo. Incluyen milhojas en miniatura, éclairs de dos bocados y tartaletas de frutas. Son los más vistosos y los preferidos para mesas dulces de boda en Valladolid.
@@ -177,7 +177,7 @@ Elaborados con cremas y rellenos perecederos: macarons, bombones de ganache, tru
 
 ## ¿Cómo encargar petit fours en Valladolid?
 
-En Mat!zes ofrecemos bandejas desde 24 unidades. Para eventos de más de 100 comensales recomendamos ponerse en contacto con **al menos 3 semanas de antelación**. Podemos adaptar sabores, tamaños y presentación a la identidad visual de tu evento.
+En Matizes ofrecemos bandejas desde 24 unidades. Para eventos de más de 100 comensales recomendamos ponerse en contacto con **al menos 3 semanas de antelación**. Podemos adaptar sabores, tamaños y presentación a la identidad visual de tu evento.
 
 Contáctanos y te enviamos nuestra carta de petit fours de temporada con precios.
     `,
@@ -192,10 +192,10 @@ Contáctanos y te enviamos nuestra carta de petit fours de temporada con precios
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/22201143d1-c1c1dfcfef15dd81d55f.png',
     imageAlt: 'Ingredientes de pastelería artesanal: mantequilla, huevos frescos, harina y vainilla en bote de vidrio',
     tags: ['pastelería artesanal', 'ingredientes naturales', 'sin conservadores', 'pastelería de calidad Valladolid'],
-    metaTitle: 'Ingredientes Artesanales en Pastelería — Por Qué Importan | Mat!zes Valladolid',
-    metaDescription: 'En Mat!zes usamos solo ingredientes naturales sin conservadores. Descubre por qué los ingredientes definen la calidad de un pastel artesanal en Valladolid.',
+    metaTitle: 'Ingredientes Artesanales en Pastelería — Por Qué Importan | Matizes Valladolid',
+    metaDescription: 'En Matizes usamos solo ingredientes naturales sin conservadores. Descubre por qué los ingredientes definen la calidad de un pastel artesanal en Valladolid.',
     content: `
-Cuando alguien prueba un pastel de Mat!zes por primera vez, la reacción más frecuente es: "sabe diferente". La diferencia no está en un secreto técnico ni en una receta mágica. Está en lo que ponemos dentro.
+Cuando alguien prueba un pastel de Matizes por primera vez, la reacción más frecuente es: "sabe diferente". La diferencia no está en un secreto técnico ni en una receta mágica. Está en lo que ponemos dentro.
 
 ## Mantequilla AOP francesa
 
@@ -227,17 +227,17 @@ La próxima vez que compares precios entre una pastelería industrial y una arte
   {
     slug: 'viennoiserie-valladolid-guia',
     title: 'Viennoiserie en Valladolid: croissants, brioches y el arte del laminado',
-    excerpt: 'La viennoiserie es el alma del desayuno europeo. En Mat!zes la elaboramos a diario con harina sin blanquear y mantequilla AOP. Todo lo que necesitas saber sobre este arte.',
+    excerpt: 'La viennoiserie es el alma del desayuno europeo. En Matizes la elaboramos a diario con harina sin blanquear y mantequilla AOP. Todo lo que necesitas saber sobre este arte.',
     category: 'Cafetería',
     date: '2026-04-02',
     readTime: 6,
     image: 'https://storage.googleapis.com/uxpilot-auth.appspot.com/52dc8885f9-7b96135997d58656e6a1.png',
-    imageAlt: 'Croissants recién horneados sobre rejilla metálica en la pastelería Mat!zes de Valladolid',
+    imageAlt: 'Croissants recién horneados sobre rejilla metálica en la pastelería Matizes de Valladolid',
     tags: ['croissant Valladolid', 'viennoiserie', 'desayuno artesanal', 'brioches Valladolid', 'cafetería artesanal Valladolid'],
-    metaTitle: 'Croissants y Viennoiserie Artesanal en Valladolid | Cafetería Mat!zes',
-    metaDescription: 'Prueba la mejor viennoiserie artesanal de Valladolid en Mat!zes. Croissants laminados a mano, pain au chocolat, kouign-amann y brioche recién horneados cada mañana.',
+    metaTitle: 'Croissants y Viennoiserie Artesanal en Valladolid | Cafetería Matizes',
+    metaDescription: 'Prueba la mejor viennoiserie artesanal de Valladolid en Matizes. Croissants laminados a mano, pain au chocolat, kouign-amann y brioche recién horneados cada mañana.',
     content: `
-La palabra *viennoiserie* agrupa todas las piezas de bollería laminada que tienen su origen en Viena pero que Francia adoptó y perfeccionó hasta convertirlas en un arte propio. En Mat!zes las elaboramos cada madrugada para que estén listas a las 9:00h.
+La palabra *viennoiserie* agrupa todas las piezas de bollería laminada que tienen su origen en Viena pero que Francia adoptó y perfeccionó hasta convertirlas en un arte propio. En Matizes las elaboramos cada madrugada para que estén listas a las 9:00h.
 
 ## El proceso del laminado
 
@@ -253,7 +253,7 @@ Un buen croissant requiere entre **27 y 72 horas** de elaboración. El proceso e
 
 El resultado son 27 capas alternas de masa y mantequilla, que al hornear crean el hojaldrado característico.
 
-## Piezas de viennoiserie que encontrarás en Mat!zes
+## Piezas de viennoiserie que encontrarás en Matizes
 
 ### Croissant au Beurre
 El clásico. Laminado con mantequilla AOP de Normandía, dorado oscuro por fuera, alveolado y húmedo por dentro. Servido templado.
@@ -262,7 +262,7 @@ El clásico. Laminado con mantequilla AOP de Normandía, dorado oscuro por fuera
 Dos barritas de Valrhona Guanaja 70% envueltas en hojaldre laminado. Para los que prefieren el desayuno con carácter.
 
 ### Kouign-Amann
-El más contundente. Originario de Bretaña, con capas caramelizadas de azúcar y mantequilla salada. Crujiente por fuera, fundente por dentro. En Valladolid es una rareza; en Mat!zes es un básico.
+El más contundente. Originario de Bretaña, con capas caramelizadas de azúcar y mantequilla salada. Crujiente por fuera, fundente por dentro. En Valladolid es una rareza; en Matizes es un básico.
 
 ### Brioche Tressée
 Trenzada a mano, fermentada lentamente y horneada en molde. La miga es como una nube. Ideal para tostar con mantequilla y mermelada.

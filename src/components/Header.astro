@@ -11,16 +11,16 @@ const links = [
 ---
 
 <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-gold/20">
-  <div class="max-w-7xl mx-auto h-16 lg:h-20 grid grid-cols-[auto_1fr_auto] lg:grid-cols-[1fr_auto_1fr] items-center px-4 sm:px-6 lg:px-10">
-    <!-- Desktop / Tablet Nav Left -->
-    <nav id="main-nav" class="hidden md:flex items-center gap-4 lg:gap-8 xl:gap-10">
+  <div class="max-w-7xl mx-auto h-16 lg:h-20 grid grid-cols-[1fr_auto_1fr] items-center px-4 sm:px-6 lg:px-10">
+    <!-- Navegación completa solo cuando cabe sin comprimir el logo -->
+    <nav id="main-nav" class="hidden xl:flex items-center gap-4 xl:gap-10">
       {links.map((link) => (
         <a href={link.href} class="nav-link text-gray-600 hover:text-purple font-medium text-xs lg:text-sm tracking-widest uppercase transition-colors whitespace-nowrap">{link.label}</a>
       ))}
     </nav>
     <!-- Mobile menu button left -->
-    <div class="flex md:hidden items-center">
-      <button id="mobile-menu-btn" class="text-purple p-3 -ml-3" onclick="document.getElementById('mobile-menu').classList.toggle('hidden')" aria-label="Abrir menú">
+    <div class="flex xl:hidden items-center justify-self-start">
+      <button id="mobile-menu-btn" class="text-purple p-3 -ml-3" type="button" aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false">
         <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fa-i2svg>
           <path d="M3 6h18M3 12h18M3 18h18"></path>
         </svg>
@@ -33,7 +33,7 @@ const links = [
     </a>
 
     <!-- Utilities Right -->
-    <div class="flex items-center justify-end gap-1 lg:gap-2">
+      <div class="flex items-center justify-self-end justify-end gap-1 lg:gap-2">
       <span data-cart-subtotal class="hidden text-xs lg:text-sm font-medium tracking-wide tabular-nums text-purple whitespace-nowrap"></span>
       <a href="/favoritos" class="flex items-center p-2 lg:p-3 -mr-1 lg:mr-0 text-purple hover:text-gold transition-colors" aria-label="Favoritos">
         <span class="relative inline-flex items-center justify-center">
@@ -58,7 +58,7 @@ const links = [
   </div>
 
   <!-- Mobile Menu -->
-  <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-gold/20 px-6 py-4 flex flex-col gap-4">
+  <div id="mobile-menu" class="hidden xl:hidden bg-cream border-t border-gold/20 px-6 py-4 flex flex-col gap-4">
     {links.map((link) => (
       <a href={link.href} class="text-gray-600 font-medium text-sm tracking-widest uppercase">{link.label}</a>
     ))}
@@ -69,6 +69,13 @@ const links = [
   (function () {
     var header = document.getElementById('header');
     if (!header) return;
+    var menuButton = document.getElementById('mobile-menu-btn');
+    var mobileMenu = document.getElementById('mobile-menu');
+    menuButton?.addEventListener('click', function () {
+      var isOpen = mobileMenu?.classList.toggle('hidden') === false;
+      menuButton.setAttribute('aria-expanded', String(isOpen));
+      menuButton.setAttribute('aria-label', isOpen ? 'Cerrar menú' : 'Abrir menú');
+    });
     var ticking = false;
     function onScroll() {
       if (!ticking) {

@@ -13,57 +13,53 @@ section, .overflow-clip-x {
    1. SCROLL-REVEAL  (default: fade + slide up)
    Elements start hidden; JS adds .is-visible when in viewport
    ----------------------------------------------------------- */
-.reveal {
+html.motion-ready .reveal {
   opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  transform: translateY(22px);
+  transition: opacity 0.78s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.78s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal.is-visible {
+html.motion-ready .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
 
 /* Variant: fade from left */
-.reveal-left {
+html.motion-ready .reveal-left {
   opacity: 0;
-  transform: translateX(-36px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  transform: translateX(-24px);
+  transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.82s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal-left.is-visible {
+html.motion-ready .reveal-left.is-visible {
   opacity: 1;
   transform: translateX(0);
 }
 
 /* Variant: fade from right */
-.reveal-right {
+html.motion-ready .reveal-right {
   opacity: 0;
-  transform: translateX(36px);
-  transition: opacity 0.65s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  transform: translateX(24px);
+  transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.82s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal-right.is-visible {
+html.motion-ready .reveal-right.is-visible {
   opacity: 1;
   transform: translateX(0);
 }
 
 /* Variant: scale-in (for images/figures) */
-.reveal-scale {
+html.motion-ready .reveal-scale {
   opacity: 0;
   transform: scale(0.95);
-  transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  transition: opacity 0.82s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.82s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.reveal-scale.is-visible {
+html.motion-ready .reveal-scale.is-visible {
   opacity: 1;
   transform: scale(1);
 }
@@ -75,21 +71,20 @@ section, .overflow-clip-x {
   align-items: stretch;
 }
 
-.stagger-grid > * {
+html.motion-ready .stagger-grid > * {
   opacity: 0;
-  transform: translateY(24px);
-  transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1),
-              transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: opacity, transform;
+  transform: translateY(18px);
+  transition: opacity 0.68s cubic-bezier(0.22, 1, 0.36, 1),
+              transform 0.68s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.stagger-grid.is-visible > *:nth-child(1)  { transition-delay: 0ms;   opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(2)  { transition-delay: 90ms;  opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(3)  { transition-delay: 180ms; opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(4)  { transition-delay: 270ms; opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(5)  { transition-delay: 360ms; opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(6)  { transition-delay: 450ms; opacity: 1; transform: none; }
-.stagger-grid.is-visible > *:nth-child(n+7){ transition-delay: 540ms; opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(1)  { transition-delay: 0ms;   opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(2)  { transition-delay: 90ms;  opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(3)  { transition-delay: 180ms; opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(4)  { transition-delay: 270ms; opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(5)  { transition-delay: 360ms; opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(6)  { transition-delay: 450ms; opacity: 1; transform: none; }
+html.motion-ready .stagger-grid.is-visible > *:nth-child(n+7){ transition-delay: 540ms; opacity: 1; transform: none; }
 
 /* -----------------------------------------------------------
    3. CARD ELEVATION  (progressive shadow on hover)
@@ -97,7 +92,6 @@ section, .overflow-clip-x {
 .card-hover {
   transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1),
               box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1);
-  will-change: transform, box-shadow;
 }
 
 .card-hover:hover {
@@ -183,32 +177,32 @@ section, .overflow-clip-x {
   to   { opacity: 1; transform: translateY(0); }
 }
 
-.hero-animate > * {
+html.motion-ready .hero-animate > * {
   animation: heroSlideUp 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.hero-animate > *:nth-child(1) { animation-delay: 0.1s; }
-.hero-animate > *:nth-child(2) { animation-delay: 0.22s; }
-.hero-animate > *:nth-child(3) { animation-delay: 0.34s; }
-.hero-animate > *:nth-child(4) { animation-delay: 0.46s; }
-.hero-animate > *:nth-child(5) { animation-delay: 0.58s; }
+html.motion-ready .hero-animate > *:nth-child(1) { animation-delay: 0.1s; }
+html.motion-ready .hero-animate > *:nth-child(2) { animation-delay: 0.22s; }
+html.motion-ready .hero-animate > *:nth-child(3) { animation-delay: 0.34s; }
+html.motion-ready .hero-animate > *:nth-child(4) { animation-delay: 0.46s; }
+html.motion-ready .hero-animate > *:nth-child(5) { animation-delay: 0.58s; }
 
 /* -----------------------------------------------------------
    8. GOLD LINE grow animation  (triggered by parent reveal)
    Only applies when explicitly nested inside a reveal wrapper.
    Standalone .gold-line (e.g. inside hero) is unaffected.
    ----------------------------------------------------------- */
-.reveal-left .gold-line,
-.reveal-right .gold-line,
-.reveal .gold-line {
+html.motion-ready .reveal-left .gold-line,
+html.motion-ready .reveal-right .gold-line,
+html.motion-ready .reveal .gold-line {
   transform-origin: left center;
   transform: scaleX(0);
   transition: transform 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.35s;
 }
 
-.reveal-left.is-visible .gold-line,
-.reveal-right.is-visible .gold-line,
-.reveal.is-visible .gold-line {
+html.motion-ready .reveal-left.is-visible .gold-line,
+html.motion-ready .reveal-right.is-visible .gold-line,
+html.motion-ready .reveal.is-visible .gold-line {
   transform: scaleX(1);
 }
 

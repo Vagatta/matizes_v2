@@ -10,14 +10,14 @@ const shipping = 4.90;
 const recommended = getSimilarProducts(['tiramisu-revisitado', 'creme-brulee', 'panna-cotta-rosa', 'fraisier-temporada']);
 
 const features = [
-  { icon: 'fa-truck-fast', title: 'Entrega el mismo día', text: 'Pedidos antes de las 12:00h' },
+  { icon: 'fa-truck-fast', title: 'Entrega a domicilio', text: 'Consulta disponibilidad' },
   { icon: 'fa-lock', title: 'Pago seguro', text: 'Encriptación SSL' },
   { icon: 'fa-leaf', title: 'Ingredientes naturales', text: 'Sin conservadores' },
   { icon: 'fa-award', title: 'Elaboración artesanal', text: 'Calidad garantizada' },
 ];
 ---
 
-<Layout title="Tu Carrito | Mat!zes" description="Tu carrito de compras en Mat!zes. Revisa tus creaciones artesanales antes de finalizar tu pedido." ogUrl="https://matizes.es/carrito">
+<Layout title="Tu Carrito | Matizes" description="Tu carrito de compras en Matizes. Revisa tus creaciones artesanales antes de finalizar tu pedido." ogUrl="https://matizes.es/carrito">
   <Header />
 
   <!-- Spacer for fixed header -->
@@ -114,7 +114,7 @@ const features = [
               <span class="font-serif text-xl text-purple">Total</span>
               <span id="summary-total" class="font-serif text-3xl text-gold">0,00 €</span>
             </div>
-            <p class="text-xs text-gray-400 mb-5">IVA incluido. Entrega el mismo día para pedidos antes de las 12:00h.</p>
+            <p class="text-xs text-gray-400 mb-5">IVA incluido. Consulta disponibilidad y horario de entrega.</p>
 
             <a href="#" class="btn-purple w-full py-4 text-sm font-medium tracking-widest uppercase flex items-center justify-center gap-2">
               <i class="fa-solid fa-lock text-xs"></i> Proceder al pago
@@ -132,8 +132,8 @@ const features = [
           <div class="bg-cream-dark p-5 mt-6 flex items-start gap-3">
             <i class="fa-solid fa-circle-check text-gold mt-0.5"></i>
             <div>
-              <p class="text-sm font-medium text-purple">Entrega hoy disponible</p>
-              <p class="text-xs text-gray-500">Pedido antes de las 12:00h · Madrid</p>
+              <p class="text-sm font-medium text-purple">Recogida en tienda</p>
+              <p class="text-xs text-gray-500">Calle Colón, 6 · Valladolid</p>
             </div>
           </div>
         </div>

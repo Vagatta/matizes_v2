@@ -92,6 +92,7 @@ Pastelería de autor y cafetería artesanal. Estética **elegante-cálida**: la 
 - Transiciones de hover: `transition-transform duration-700` para imágenes, `transition-colors` para botones.
 - Reveals on scroll con clase `.reveal` y `.stagger-grid` (ver `animations.css`).
 - Hover en tarjetas: escala de imagen 1.05, aparición de icono de enlace.
+- La entrada usa una composición asimétrica de marca y fotografía; la pantalla se abre desde el centro, no simula una carga porcentual. Tiene salida por botón/Escape y se omite con movimiento reducido.
 - Todas las animaciones deben respetar `@media (prefers-reduced-motion: reduce)`.
 
 ## Image Treatment

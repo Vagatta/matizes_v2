@@ -93,7 +93,7 @@ export const careInfo: CareItem[] = [
   {
     icon: 'fa-truck',
     title: 'Entrega',
-    description: 'Entrega el mismo día para pedidos realizados antes de las 12:00h. Enviamos en caja isotérmica especialmente diseñada para proteger la integridad del pastel durante el transporte.',
+    description: 'Consulta la disponibilidad de entrega en Valladolid y coordinaremos contigo el horario según tu pedido.',
   },
   {
     icon: 'fa-utensils',
