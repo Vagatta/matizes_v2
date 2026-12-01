@@ -4,3 +4,6 @@ compatibility_date = "2024-01-01"
 
 # El secret GOOGLE_PLACES_API_KEY se añade con:
 # wrangler secret put GOOGLE_PLACES_API_KEY
+
+[vars]
+ALLOWED_ORIGIN = "https://matizes.es"

@@ -5,6 +5,8 @@ import Footer from "../components/Footer.astro";
 import ProductCard from "../components/ProductCard.astro";
 import { products } from "../data/products";
 
+const reviewsWorkerUrl = (import.meta.env.PUBLIC_REVIEWS_WORKER_URL || "").trim();
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -1136,100 +1138,69 @@ const schema = {
     </div>
   </section>
 
-  <!-- TESTIMONIALS -->
-  <section id="testimonials" class="py-20 lg:py-28 bg-cream-dark">
+  <!-- GOOGLE REVIEWS -->
+  <section
+    id="testimonials"
+    class="py-20 lg:py-28 bg-cream-dark"
+    data-reviews-endpoint={reviewsWorkerUrl}
+  >
     <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="reveal text-center mb-4">
-        <p class="section-tag mb-4">Opiniones verificadas · Google</p>
+      <div class="reveal text-center mb-10">
+        <p class="section-tag mb-4">Opiniones de Google</p>
         <h2
           class="font-serif text-4xl lg:text-5xl font-light text-purple flex items-center justify-center gap-3"
         >
-          Lo que dicen en <em class="italic text-gold ml-2">Valladolid</em>
+          Lo que dicen de <em class="italic text-gold">nosotros</em>
         </h2>
       </div>
-      <!-- Rating summary (se actualiza con JS si la API responde) -->
-      <div class="reveal flex items-center justify-center gap-3 mb-14">
+      <div
+        id="reviews-summary"
+        class="flex items-center justify-center gap-3 mb-10"
+        aria-live="polite"
+      >
         <span
           id="reviews-rating"
-          class="font-serif text-5xl font-light text-purple">4,9</span
-        >
+          class="font-serif text-5xl font-light text-purple"
+          aria-label="Valoración de Google: 4,9 sobre 5"
+        >4,9</span>
         <div>
-          <div class="flex gap-1 mb-1" id="reviews-stars">
+          <div class="flex gap-1 mb-1" id="reviews-stars" aria-hidden="true">
             {
               [1, 2, 3, 4, 5].map(() => (
-                <i class="fa-solid fa-star text-gold text-base" />
+                <i class="fa-solid fa-star text-gold text-base" aria-hidden="true" />
               ))
             }
           </div>
           <p class="text-xs text-gray-400 tracking-widest uppercase">
-            <span id="reviews-count">Basado en +120 reseñas</span>
+            <span id="reviews-count">Valoración en Google</span>
           </p>
         </div>
       </div>
-      <!-- Grid: datos estáticos de fallback, sustituidos por JS si la API responde -->
-      <div
-        id="reviews-grid"
-        class="stagger-grid grid md:grid-cols-3 gap-6 lg:gap-8"
+      <p
+        id="reviews-status"
+        class="text-center text-sm text-gray-500 mb-8"
+        aria-live="polite"
       >
-        {
-          [
-            {
-              initials: "LM",
-              name: "Laura M.",
-              context: "Tarta de boda · Septiembre 2024",
-              rating: 5,
-              text: "Encargamos la tarta nupcial con 6 semanas de antelación. El resultado fue impresionante: tres pisos con flores naturales y un fraisier como relleno que hizo llorar a mi madre de emoción. Repetiría sin dudarlo.",
-            },
-            {
-              initials: "JR",
-              name: "Javier R.",
-              context: "Cliente habitual · Valladolid",
-              rating: 5,
-              text: "Llevo dos años viniendo cada sábado por los croissants. Son los mejores que he comido fuera de París, sin exagerar. El kouign-amann de los domingos es adictivo. El café también es de especialidad de verdad.",
-            },
-            {
-              initials: "CR",
-              name: "Carmen R.",
-              context: "Evento corporativo · Mayo 2024",
-              rating: 5,
-              text: "Contratamos el catering dulce para una presentación de empresa con 90 personas. La bandeja de petit fours fue el tema de conversación de la tarde. Presentación impecable y puntualidad total.",
-            },
-          ].map((t) => (
-            <div class="testimonial-card bg-cream p-8 flex flex-col">
-              <div class="flex gap-1 mb-5">
-                {[1, 2, 3, 4, 5].map((n) => (
-                  <i
-                    class={`fa-solid fa-star text-sm ${n <= t.rating ? "text-gold" : "text-gray-200"}`}
-                  />
-                ))}
-              </div>
-              <p class="font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">
-                "{t.text}"
-              </p>
-              <div class="flex items-center gap-3 pt-4 border-t border-gold/15">
-                <div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0">
-                  <span class="text-gold text-xs font-bold tracking-wide">
-                    {t.initials}
-                  </span>
-                </div>
-                <div>
-                  <p class="text-purple font-medium text-sm">{t.name}</p>
-                  <p class="text-gray-400 text-xs tracking-wide">{t.context}</p>
-                </div>
-                <i class="fa-brands fa-google text-gray-300 ml-auto text-lg" />
-              </div>
-            </div>
-          ))
-        }
-      </div>
-      <div class="reveal text-center mt-10">
+        Consulta las opiniones publicadas por clientes en Google.
+      </p>
+      <div id="reviews-grid" class="grid md:grid-cols-3 gap-6 lg:gap-8"></div>
+      <div class="reveal text-center mt-10 flex flex-wrap justify-center gap-6">
+        <a
+          href="https://www.google.com/maps/search/?api=1&amp;query=Matizes%20Pasteler%C3%ADa%20Valladolid&amp;query_place_id=ChIJV3xQEB4TRw0RIU86WohTnT4"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 text-xs text-gray-400 hover:text-gold transition-colors tracking-widest uppercase border-b border-gray-200 hover:border-gold pb-0.5"
+        >
+          <i class="fa-brands fa-google text-sm" aria-hidden="true"></i>
+          Ver reseñas en Google
+        </a>
         <a
           href="https://search.google.com/local/writereview?placeid=ChIJV3xQEB4TRw0RIU86WohTnT4"
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
           class="inline-flex items-center gap-2 text-xs text-gray-400 hover:text-gold transition-colors tracking-widest uppercase border-b border-gray-200 hover:border-gold pb-0.5"
         >
-          <i class="fa-brands fa-google text-sm"></i> Déjanos tu reseña en Google
+          Déjanos tu reseña
         </a>
       </div>
     </div>
@@ -1237,86 +1208,144 @@ const schema = {
 
   <script is:inline>
     (function () {
+      var section = document.getElementById("testimonials");
+      if (!section) return;
+
+      var endpoint = section.dataset.reviewsEndpoint;
+      var status = document.getElementById("reviews-status");
+      var summary = document.getElementById("reviews-summary");
+      var grid = document.getElementById("reviews-grid");
+
+      if (!endpoint) return;
+
       function initials(name) {
         return name
-          .split(" ")
-          .map(function (w) {
-            return w[0];
-          })
+          .trim()
+          .split(/\s+/)
+          .map(function (part) { return part[0] || ""; })
           .join("")
           .slice(0, 2)
           .toUpperCase();
       }
-      function stars(rating) {
-        var html = "";
-        for (var i = 1; i <= 5; i++) {
-          html +=
-            '<i class="fa-solid fa-star text-sm ' +
-            (i <= rating ? "text-gold" : "text-gray-200") +
-            '"></i>';
+
+      function createStars(container, rating, sizeClass) {
+        container.replaceChildren();
+        for (var value = 1; value <= 5; value++) {
+          var star = document.createElement("i");
+          star.className =
+            "fa-solid fa-star " + sizeClass + (value <= Math.round(rating) ? " text-gold" : " text-gray-200");
+          star.setAttribute("aria-hidden", "true");
+          container.appendChild(star);
         }
-        return html;
-      }
-      function renderCard(r) {
-        var avatar = r.profilePhoto
-          ? '<img src="' +
-            r.profilePhoto +
-            '" class="w-10 h-10 rounded-full object-cover flex-shrink-0" alt="' +
-            r.author +
-            '" />'
-          : '<div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0"><span class="text-gold text-xs font-bold tracking-wide">' +
-            initials(r.author) +
-            "</span></div>";
-        return (
-          '<div class="testimonial-card bg-cream p-8 flex flex-col">' +
-          '<div class="flex gap-1 mb-5">' +
-          stars(r.rating) +
-          "</div>" +
-          '<p class="font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">"' +
-          r.text +
-          '"</p>' +
-          '<div class="flex items-center gap-3 pt-4 border-t border-gold/15">' +
-          avatar +
-          '<div><p class="text-purple font-medium text-sm">' +
-          r.author +
-          "</p>" +
-          '<p class="text-gray-400 text-xs tracking-wide">' +
-          r.relativeTime +
-          "</p></div>" +
-          '<i class="fa-brands fa-google text-gray-300 ml-auto text-lg"></i>' +
-          "</div></div>"
-        );
       }
 
-      fetch("https://matizes-google-reviews.tusubdominio.workers.dev")
-        .then(function (res) {
-          return res.ok ? res.json() : null;
+      function createReviewCard(review) {
+        var card = document.createElement("article");
+        card.className = "testimonial-card bg-cream p-8 flex flex-col";
+
+        var reviewStars = document.createElement("div");
+        reviewStars.className = "flex gap-1 mb-5";
+        reviewStars.setAttribute("aria-label", review.rating + " de 5 estrellas");
+        createStars(reviewStars, review.rating, "text-sm");
+
+        var quote = document.createElement("p");
+        quote.className = "font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow";
+        quote.textContent = review.text;
+
+        var footer = document.createElement("div");
+        footer.className = "flex items-center gap-3 pt-4 border-t border-gold/15";
+
+        var photoUrl = null;
+        try {
+          var parsedPhotoUrl = new URL(review.profilePhoto);
+          if (parsedPhotoUrl.protocol === "https:") photoUrl = parsedPhotoUrl.href;
+        } catch (error) {}
+
+        if (photoUrl) {
+          var avatarImage = document.createElement("img");
+          avatarImage.src = photoUrl;
+          avatarImage.alt = "";
+          avatarImage.referrerPolicy = "no-referrer";
+          avatarImage.className = "w-10 h-10 rounded-full object-cover flex-shrink-0";
+          footer.appendChild(avatarImage);
+        } else {
+          var avatar = document.createElement("div");
+          avatar.className = "w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0";
+          var initialsText = document.createElement("span");
+          initialsText.className = "text-gold text-xs font-bold tracking-wide";
+          initialsText.textContent = initials(review.author);
+          avatar.appendChild(initialsText);
+          footer.appendChild(avatar);
+        }
+
+        var attribution = document.createElement("div");
+        var author = document.createElement("p");
+        author.className = "text-purple font-medium text-sm";
+        author.textContent = review.author;
+        attribution.appendChild(author);
+
+        if (review.relativeTime) {
+          var relativeTime = document.createElement("p");
+          relativeTime.className = "text-gray-400 text-xs tracking-wide";
+          relativeTime.textContent = review.relativeTime;
+          attribution.appendChild(relativeTime);
+        }
+
+        footer.appendChild(attribution);
+        var googleIcon = document.createElement("i");
+        googleIcon.className = "fa-brands fa-google text-gray-300 ml-auto text-lg";
+        googleIcon.setAttribute("aria-hidden", "true");
+        footer.appendChild(googleIcon);
+
+        card.append(reviewStars, quote, footer);
+        return card;
+      }
+
+      fetch(endpoint, { headers: { Accept: "application/json" } })
+        .then(function (response) {
+          if (!response.ok) throw new Error("Reviews request failed");
+          return response.json();
         })
         .then(function (data) {
-          if (!data || !data.reviews || data.reviews.length === 0) return;
-          /* Update rating bar */
-          if (data.rating) {
-            document.getElementById("reviews-rating").textContent = data.rating
-              .toFixed(1)
-              .replace(".", ",");
+          var reviews = Array.isArray(data.reviews)
+            ? data.reviews.filter(function (review) {
+                return (
+                  review &&
+                  typeof review.author === "string" &&
+                  review.author.trim() &&
+                  typeof review.text === "string" &&
+                  review.text.trim() &&
+                  Number.isFinite(review.rating) &&
+                  review.rating >= 1 &&
+                  review.rating <= 5
+                );
+              }).slice(0, 5)
+            : [];
+
+          if (typeof data.rating === "number" && data.rating >= 1 && data.rating <= 5) {
+            var ratingText = data.rating.toFixed(1).replace(".", ",");
+            var ratingElement = document.getElementById("reviews-rating");
+            ratingElement.textContent = ratingText;
+            ratingElement.setAttribute("aria-label", "Valoración de Google: " + ratingText + " sobre 5");
+            createStars(document.getElementById("reviews-stars"), data.rating, "text-base");
+            summary.hidden = false;
           }
-          if (data.totalReviews) {
+
+          if (Number.isInteger(data.totalReviews) && data.totalReviews >= 0) {
             document.getElementById("reviews-count").textContent =
-              "Basado en " + data.totalReviews + " reseñas";
+              "Basado en " + data.totalReviews + " reseñas de Google";
+            summary.hidden = false;
           }
-          /* Replace grid with real reviews (max 5) */
-          var grid = document.getElementById("reviews-grid");
-          var top = data.reviews
-            .filter(function (r) {
-              return r.text && r.text.length > 40;
-            })
-            .slice(0, 5);
-          if (top.length >= 3) {
-            grid.innerHTML = top.map(renderCard).join("");
+
+          if (reviews.length) {
+            grid.replaceChildren.apply(grid, reviews.map(createReviewCard));
+            status.hidden = true;
+          } else {
+            status.textContent = "No hay opiniones con texto disponibles en este momento. Puedes consultarlas en Google.";
           }
         })
         .catch(function () {
-          /* silently keep fallback */
+          status.textContent = "No se pudieron cargar las opiniones ahora. Puedes consultarlas directamente en Google.";
         });
     })();
   </script>

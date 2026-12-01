@@ -4,6 +4,7 @@ import MatizesLogo from './MatizesLogo.astro';
 const links = [
   { label: 'Inicio', href: '/' },
   { label: 'Menú', href: '/menu' },
+  { label: 'Nosotras', href: '/nosotras' },
   { label: 'Favoritos', href: '/favoritos' },
   { label: 'Blog', href: '/blog' },
   { label: 'Contacto', href: '/contacto' },
@@ -13,7 +14,7 @@ const links = [
 <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-gold/20">
   <div class="max-w-7xl mx-auto h-16 lg:h-20 grid grid-cols-[1fr_auto_1fr] items-center px-4 sm:px-6 lg:px-10">
     <!-- Navegación completa solo cuando cabe sin comprimir el logo -->
-    <nav id="main-nav" class="hidden xl:flex items-center gap-4 xl:gap-10">
+    <nav id="main-nav" class="hidden xl:flex items-center gap-4 xl:gap-3 2xl:gap-10">
       {links.map((link) => (
         <a href={link.href} class="nav-link text-gray-600 hover:text-purple font-medium text-xs lg:text-sm tracking-widest uppercase transition-colors whitespace-nowrap">{link.label}</a>
       ))}

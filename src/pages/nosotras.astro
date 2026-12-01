@@ -1,0 +1,117 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+---
+
+<Layout
+  title="Nosotras | Matizes — Pastelería en Valladolid"
+  description="Conoce a Ainara y Eider, el origen de Matizes y la historia detrás de nuestra pastelería y cafetería en Valladolid."
+  ogUrl="https://matizes.es/nosotras"
+>
+  <Header />
+  <div class="h-16 lg:h-20" aria-hidden="true"></div>
+
+  <main>
+    <section class="overflow-hidden bg-cream py-16 lg:py-24">
+      <div class="mx-auto max-w-7xl px-6 lg:px-10">
+        <div class="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
+          <div class="lg:col-span-8">
+            <p class="section-tag mb-5">Ainara y Eider · Valladolid</p>
+            <h1 class="max-w-4xl font-serif text-[clamp(3.25rem,8vw,7rem)] font-light leading-[0.9] tracking-tight text-purple">
+              Una pastelería hecha de matices
+            </h1>
+          </div>
+          <div class="lg:col-span-4 lg:pb-2">
+            <p class="max-w-md text-lg leading-relaxed text-gray-600 lg:text-xl">
+              Somos Ainara Alonso Treceño y Eider Azofra González. Nos conocimos trabajando en cocina y, con el tiempo, aquella experiencia compartida tomó forma en Mat!zes: un pequeño obrador en Valladolid donde conviven pastelería y café.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-16 grid grid-cols-3 border-y border-gold/30 py-6 lg:mt-20 lg:py-8">
+          <p class="font-serif text-xl text-purple sm:text-2xl lg:text-4xl">Sabor</p>
+          <p class="border-l border-gold/30 pl-4 font-serif text-xl text-purple sm:pl-8 sm:text-2xl lg:text-4xl">Textura</p>
+          <p class="border-l border-gold/30 pl-4 font-serif text-xl text-purple sm:pl-8 sm:text-2xl lg:text-4xl">Decoración</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="nuestro-comienzo" class="bg-cream-dark py-16 lg:py-24">
+      <div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
+        <div class="lg:col-span-5">
+          <p class="section-tag mb-4">El comienzo</p>
+          <h2 class="max-w-lg font-serif text-4xl font-light leading-tight text-purple lg:text-5xl">
+            De una cocina compartida a nuestro propio <em class="italic text-gold">obrador</em>
+          </h2>
+        </div>
+        <div class="space-y-6 text-base leading-relaxed text-gray-600 lg:col-span-6 lg:col-start-7">
+          <p>
+            Nos conocimos en Ambivium, en Peñafiel. Ainara trabajó allí durante siete años y Eider, dos años y medio. Éramos distintas, pero esa diferencia también nos ayuda a complementarnos cuando trabajamos juntas.
+          </p>
+          <p>
+            Ainara quería volver a estar cerca de su familia y recuperar una idea que llevaba tiempo imaginando: un pequeño obrador propio. Con el apoyo de su padre y la implicación de Eider, esa idea se convirtió en una pastelería en Valladolid.
+          </p>
+          <p>
+            Hoy trabajamos en Mat!zes, en la calle Colón, cuidando cada elaboración y atendiendo a quienes vienen a compartir un dulce y un café.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-purple py-16 text-white lg:py-24">
+      <div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
+        <div class="lg:col-span-5">
+          <p class="mb-4 text-xs uppercase tracking-widest text-gold">Por qué Mat!zes</p>
+          <h2 class="max-w-lg font-serif text-4xl font-light leading-tight lg:text-5xl">
+            El nombre cuenta nuestra forma de crear.
+          </h2>
+        </div>
+        <div class="lg:col-span-6 lg:col-start-7">
+          <p class="text-lg font-light leading-relaxed text-white/80">
+            Una tarde, hablando de lo que define nuestra pastelería, apareció la palabra «matices». Está en cómo se encuentran los sabores, en las texturas y en la decoración de cada pieza. También queríamos que la experiencia tuviera un buen café al lado.
+          </p>
+          <p class="mt-6 text-lg font-light leading-relaxed text-white/80">
+            Por eso Mat!zes es pastelería y cafetería: un lugar para detenerse un rato, elegir algo de la vitrina y descubrir esos detalles por cuenta propia.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-cream py-16 lg:py-24">
+      <div class="mx-auto grid max-w-7xl items-end gap-8 px-6 lg:grid-cols-12 lg:px-10">
+        <div class="lg:col-span-8">
+          <p class="section-tag mb-4">Nos encontrarás en Valladolid</p>
+          <h2 class="max-w-3xl font-serif text-4xl font-light leading-tight text-purple lg:text-5xl">
+            Ven a conocer Mat!zes
+          </h2>
+          <p class="mt-4 text-gray-600">Calle Colón, 6 · Valladolid</p>
+        </div>
+        <div class="flex flex-col items-start gap-4 lg:col-span-4 lg:items-end">
+          <a
+            href="/menu"
+            class="btn-purple inline-flex min-h-12 items-center justify-center px-8 py-3.5 text-sm font-medium uppercase tracking-widest"
+          >
+            Descubre la carta
+          </a>
+          <a href="/contacto" class="text-sm text-purple underline decoration-gold underline-offset-4 hover:text-gold">
+            Cómo llegar y contactar
+          </a>
+        </div>
+      </div>
+      <div class="mx-auto mt-12 max-w-7xl border-t border-gold/20 px-6 pt-5 lg:px-10">
+        <p class="text-xs leading-relaxed text-gray-500">
+          Esta historia parte de una entrevista de Alvar Salvador publicada en
+          <a
+            href="https://www.elespanol.com/castilla-y-leon/region/valladolid/20260111/ainara-eider-famoso-restaurante-abrir-pasteleria-valladolid-cake-barato-vale-eur/1003744083105_0.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="underline decoration-gold underline-offset-2 hover:text-purple"
+          >EL ESPAÑOL de Castilla y León, el 11 de enero de 2026</a>.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <Footer />
+</Layout>
