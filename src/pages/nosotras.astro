@@ -13,41 +13,36 @@ import Footer from "../components/Footer.astro";
   <div class="h-16 lg:h-20" aria-hidden="true"></div>
 
   <main>
-    <section class="overflow-hidden bg-cream py-16 lg:py-24">
-      <div class="mx-auto max-w-7xl px-6 lg:px-10">
-        <div class="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
-          <div class="lg:col-span-8">
-            <p class="section-tag mb-5">Ainara y Eider · Valladolid</p>
-            <h1 class="max-w-4xl font-serif text-[clamp(3.25rem,8vw,7rem)] font-light leading-[0.9] tracking-tight text-purple">
-              Una pastelería hecha de matices
-            </h1>
-          </div>
-          <div class="lg:col-span-4 lg:pb-2">
-            <p class="max-w-md text-lg leading-relaxed text-gray-600 lg:text-xl">
-              Somos Ainara Alonso Treceño y Eider Azofra González. Nos conocimos trabajando en cocina y, con el tiempo, aquella experiencia compartida tomó forma en Mat!zes: un pequeño obrador en Valladolid donde conviven pastelería y café.
-            </p>
-          </div>
-        </div>
-
-        <div class="mt-16 grid grid-cols-3 border-y border-gold/30 py-6 lg:mt-20 lg:py-8">
-          <p class="font-serif text-xl text-purple sm:text-2xl lg:text-4xl">Sabor</p>
-          <p class="border-l border-gold/30 pl-4 font-serif text-xl text-purple sm:pl-8 sm:text-2xl lg:text-4xl">Textura</p>
-          <p class="border-l border-gold/30 pl-4 font-serif text-xl text-purple sm:pl-8 sm:text-2xl lg:text-4xl">Decoración</p>
+    <section class="relative overflow-hidden bg-purple py-16 lg:py-24">
+      <div class="pointer-events-none absolute inset-0 opacity-10" aria-hidden="true">
+        <div class="absolute right-0 top-0 h-96 w-96 rounded-full border border-gold" style="transform: translate(30%, -30%)"></div>
+        <div class="absolute bottom-0 left-0 h-64 w-64 rounded-full border border-gold" style="transform: translate(-30%, 30%)"></div>
+      </div>
+      <div class="relative z-10 mx-auto max-w-7xl px-6 text-center lg:px-10">
+        <div class="reveal">
+          <p class="section-tag mb-4 text-gold/70">Ainara y Eider · Valladolid</p>
+          <h1 class="mx-auto max-w-4xl font-serif text-4xl font-light leading-tight text-white sm:text-5xl lg:text-6xl">
+            Una pastelería hecha de <em class="italic text-gold">matices</em>
+          </h1>
+          <div class="gold-line mx-auto mt-6 h-px w-24"></div>
+          <p class="mx-auto mt-6 max-w-2xl font-light leading-relaxed text-white/70 sm:text-lg">
+            Somos Ainara y Eider. Nos conocimos trabajando en cocina y hoy compartimos un obrador en Valladolid donde conviven pastelería y café.
+          </p>
         </div>
       </div>
     </section>
 
     <section id="nuestro-comienzo" class="bg-cream-dark py-16 lg:py-24">
       <div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
-        <div class="lg:col-span-5">
+        <div class="reveal-left lg:col-span-5">
           <p class="section-tag mb-4">El comienzo</p>
           <h2 class="max-w-lg font-serif text-4xl font-light leading-tight text-purple lg:text-5xl">
             De una cocina compartida a nuestro propio <em class="italic text-gold">obrador</em>
           </h2>
         </div>
-        <div class="space-y-6 text-base leading-relaxed text-gray-600 lg:col-span-6 lg:col-start-7">
+        <div class="reveal-right space-y-6 text-base leading-relaxed text-gray-600 lg:col-span-6 lg:col-start-7">
           <p>
-            Nos conocimos en Ambivium, en Peñafiel. Ainara trabajó allí durante siete años y Eider, dos años y medio. Éramos distintas, pero esa diferencia también nos ayuda a complementarnos cuando trabajamos juntas.
+            Nos conocimos en Ambivium, en Peñafiel. Ainara Alonso Treceño trabajó allí durante siete años y Eider Azofra González, dos años y medio. Éramos distintas, pero esa diferencia también nos ayuda a complementarnos cuando trabajamos juntas.
           </p>
           <p>
             Ainara quería volver a estar cerca de su familia y recuperar una idea que llevaba tiempo imaginando: un pequeño obrador propio. Con el apoyo de su padre y la implicación de Eider, esa idea se convirtió en una pastelería en Valladolid.
@@ -59,15 +54,20 @@ import Footer from "../components/Footer.astro";
       </div>
     </section>
 
-    <section class="bg-purple py-16 text-white lg:py-24">
+    <section class="relative overflow-hidden bg-purple py-16 text-white lg:py-24">
+      <div class="pointer-events-none absolute inset-0 opacity-10" aria-hidden="true">
+        <div class="absolute right-0 top-0 h-96 w-96 rounded-full border border-gold" style="transform: translate(30%, -30%)"></div>
+        <div class="absolute bottom-0 left-0 h-64 w-64 rounded-full border border-gold" style="transform: translate(-30%, 30%)"></div>
+      </div>
       <div class="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-12 lg:gap-16 lg:px-10">
-        <div class="lg:col-span-5">
+        <div class="relative z-10 reveal-left lg:col-span-5">
           <p class="mb-4 text-xs uppercase tracking-widest text-gold">Por qué Mat!zes</p>
           <h2 class="max-w-lg font-serif text-4xl font-light leading-tight lg:text-5xl">
-            El nombre cuenta nuestra forma de crear.
+            El nombre cuenta nuestra forma de <em class="italic text-gold">crear</em>.
           </h2>
+          <div class="gold-line mt-6 h-px w-16"></div>
         </div>
-        <div class="lg:col-span-6 lg:col-start-7">
+        <div class="relative z-10 reveal-right lg:col-span-6 lg:col-start-7">
           <p class="text-lg font-light leading-relaxed text-white/80">
             Una tarde, hablando de lo que define nuestra pastelería, apareció la palabra «matices». Está en cómo se encuentran los sabores, en las texturas y en la decoración de cada pieza. También queríamos que la experiencia tuviera un buen café al lado.
           </p>

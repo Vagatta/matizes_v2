@@ -45,7 +45,13 @@ const {
     <script is:inline>
       (typeof window !== 'undefined') && ((window).FontAwesomeConfig = { autoReplaceSvg: 'nest' });
     </script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" is:inline></script>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" href="https://fonts.gstatic.com/s/jost/v20/92zatBhPNqw73oTd4g.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="https://fonts.gstatic.com/s/cormorantgaramond/v21/co3bmX5slCNuHLi8bLeY9MK7whWMhyjYqXtK.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="https://fonts.gstatic.com/s/cormorantgaramond/v21/co3ZmX5slCNuHLi8bLeY9MK7whWMhyjYrEtImSo.woff2" as="font" type="font/woff2" crossorigin />
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer" is:inline defer></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/animations.css" />
@@ -53,8 +59,63 @@ const {
         #color-picker-panel { display: none !important; }
         html.design-studio #color-picker-panel { display: block !important; }
         body { font-family: 'Jost', sans-serif; }
-        ::-webkit-scrollbar { display: none; }
-        html { scroll-behavior: smooth; }
+        html {
+          scroll-behavior: smooth;
+          scrollbar-width: none;
+        }
+        html.lenis { scroll-behavior: auto; }
+        @media (prefers-reduced-motion: reduce) {
+          html { scroll-behavior: auto; }
+        }
+        html::-webkit-scrollbar { display: none; }
+        #page-scrollbar {
+          position: fixed;
+          z-index: 40;
+          top: calc(4rem + 1px);
+          right: 3px;
+          bottom: 0.5rem;
+          width: 24px;
+          touch-action: none;
+          user-select: none;
+          cursor: pointer;
+        }
+        #page-scrollbar[hidden] { display: none; }
+        #page-scrollbar::before {
+          position: absolute;
+          top: 3px;
+          bottom: 3px;
+          left: 14px;
+          width: 2px;
+          border-radius: 999px;
+          background: rgba(201, 168, 76, 0.28);
+          content: '';
+        }
+        #page-scrollbar-thumb {
+          position: absolute;
+          top: 0;
+          left: 8px;
+          right: 4px;
+          min-height: 2.5rem;
+          background: #820057;
+          border: 2px solid #faf8f4;
+          border-radius: 999px;
+          cursor: grab;
+        }
+        #page-scrollbar:hover #page-scrollbar-thumb { background: #a3186f; }
+        #page-scrollbar.is-dragging #page-scrollbar-thumb {
+          background: #a3186f;
+          cursor: grabbing;
+        }
+        #page-scrollbar:focus-visible {
+          outline: 2px solid #C9A84C;
+          outline-offset: -2px;
+        }
+        @media (min-width: 1024px) {
+          #page-scrollbar { top: calc(5rem + 1px); }
+        }
+        @media (max-width: 767px), (pointer: coarse) {
+          #page-scrollbar { display: none; }
+        }
         .heart-icon {
           fill: none;
           stroke: currentColor;
@@ -277,7 +338,7 @@ const {
         a { text-decoration: none !important; }
     </style>
 </head>
-<body class="bg-cream text-gray-800 overflow-x-hidden w-full">
+<body id="page-scroll-content" class="bg-cream text-gray-800 overflow-x-hidden w-full">
     <!-- El estudio de diseño solo se activa de forma explícita con ?studio=1 -->
     <script is:inline>
       (function() {
@@ -348,7 +409,10 @@ const {
         border-radius: 54% 0 0 46% / 52% 0 0 48%;
         transition: transform 1.05s cubic-bezier(0.76, 0, 0.24, 1);
       }
-      #splash-photo img {
+      #splash-photo > img {
+        position: relative;
+        z-index: 0;
+        display: block;
         width: 100%;
         height: 100%;
         object-fit: cover;
@@ -360,6 +424,7 @@ const {
         content: "";
         position: absolute;
         inset: 0;
+        z-index: 1;
         background: linear-gradient(145deg, rgba(34, 10, 27, 0.05), transparent 54%, rgba(34, 10, 27, 0.2));
         pointer-events: none;
       }
@@ -412,53 +477,20 @@ const {
         from { opacity: 0; transform: translateY(0.65rem); }
         to { opacity: 1; transform: translateY(0); }
       }
-      .splash-enter {
-        display: grid;
-        width: calc(var(--splash-mark-height) * 0.6945);
-        height: 3.5rem;
-        grid-template-columns: minmax(0, 1fr) 2.75rem;
-        align-items: center;
-        margin-top: 1.15rem;
-        padding: 0.35rem;
-        border: 0;
-        border-radius: 0;
-        color: #3c102f;
-        background: #dbbe7a;
-        box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.38);
-        font: 600 0.68rem/1.2 'Jost', sans-serif;
-        letter-spacing: 0.16em;
-        text-transform: uppercase;
-        text-align: left;
-        cursor: pointer;
-        opacity: 0;
-        animation: splashWordReveal 0.7s cubic-bezier(0.22, 1, 0.36, 1) 1.1s both;
-        transition:
-          transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
-          background-color 0.42s cubic-bezier(0.22, 1, 0.36, 1);
-      }
-      .splash-enter > span:first-child { padding-left: 0.9rem; }
-      .splash-enter-icon {
-        display: grid;
-        width: 2.75rem;
-        height: 2.75rem;
-        flex: 0 0 auto;
-        place-items: center;
-        color: #dbbe7a;
-        background: #820057;
-      }
-      .splash-enter-icon svg { width: 1rem; height: 1rem; }
-      .splash-enter:hover {
-        background: #e2c887;
-      }
-      .splash-enter:active { transform: scale(0.98); }
-      .splash-enter:focus-visible {
-        outline: 2px solid #faf8f4;
-        outline-offset: 5px;
-      }
       #splash-screen.splash-out .splash-brand {
         opacity: 0;
         transform: translate(-0.8rem, -50%);
         transition: opacity 0.35s cubic-bezier(0.4, 0, 1, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+      }
+      :global(html.splash-active:not(.splash-mark-arrived) #logo) { visibility: hidden; }
+      @keyframes splashMarkLand {
+        0% { transform: scale(0.94); filter: drop-shadow(0 0 0 rgba(201, 168, 76, 0)); }
+        42% { transform: scale(1.08); filter: drop-shadow(0 0 7px rgba(201, 168, 76, 0.48)); }
+        100% { transform: scale(1); filter: drop-shadow(0 0 0 rgba(201, 168, 76, 0)); }
+      }
+      :global(#logo svg.splash-logo-arrival) {
+        transform-origin: center;
+        animation: splashMarkLand 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
       }
       @media (max-width: 700px) {
         #splash-left-panel {
@@ -489,12 +521,6 @@ const {
           letter-spacing: 0.15em;
         }
         .splash-brand { --splash-mark-height: clamp(10.5rem, 26vh, 14.25rem); }
-        .splash-enter {
-          height: 3.25rem;
-          grid-template-columns: minmax(0, 1fr) 2.5rem;
-          margin-top: 0.45rem;
-        }
-        .splash-enter-icon { width: 2.5rem; height: 2.5rem; }
         #splash-screen.splash-out .splash-brand { transform: translateY(0.5rem); }
       }
       @media (max-height: 660px) and (max-width: 700px) {
@@ -535,20 +561,168 @@ const {
         <div id="splash-logo">
           <MatizesVertical class="w-auto" />
         </div>
-        <button id="splash-enter" class="splash-enter" type="button">
-          <span>Entrar</span>
-          <span class="splash-enter-icon" aria-hidden="true">
-            <svg viewBox="0 0 20 20" fill="none">
-              <path d="M3.5 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
-            </svg>
-          </span>
-        </button>
       </div>
     </div>
     <slot />
+    <div
+      id="page-scrollbar"
+      role="scrollbar"
+      aria-label="Desplazamiento de la página"
+      aria-controls="page-scroll-content"
+      aria-orientation="vertical"
+      aria-valuemin="0"
+      aria-valuemax="100"
+      aria-valuenow="0"
+      aria-valuetext="0% de la página"
+      tabindex="0"
+    >
+      <span id="page-scrollbar-thumb" aria-hidden="true"></span>
+    </div>
     <script>
+      import Lenis from 'lenis';
+      import 'lenis/dist/lenis.css';
       import '../scripts/cart';
       import '../scripts/favorites';
+
+      const root = document.documentElement;
+      const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const lenis = prefersReducedMotion ? null : new Lenis({
+          anchors: true,
+          autoRaf: true,
+          lerp: 0.1,
+          respectReducedMotion: true,
+          smoothWheel: true,
+          stopInertiaOnNavigate: true,
+          syncTouch: false,
+          wheelMultiplier: 0.9,
+        });
+
+      if (lenis && root.classList.contains('splash-active')) {
+        lenis.stop();
+        const splashObserver = new MutationObserver(() => {
+          if (!root.classList.contains('splash-active')) {
+            lenis.start();
+            splashObserver.disconnect();
+          }
+        });
+        splashObserver.observe(root, { attributes: true, attributeFilter: ['class'] });
+      }
+
+      const scrollbar = document.getElementById('page-scrollbar');
+      const thumb = document.getElementById('page-scrollbar-thumb');
+      if (scrollbar && thumb) {
+        const track = scrollbar;
+        const handle = thumb;
+        let updateFrame = 0;
+        let thumbHeight = 0;
+        let thumbTravel = 0;
+        let pointerOffset = 0;
+        let isDragging = false;
+
+        const getScrollLimit = () => Math.max(0, root.scrollHeight - window.innerHeight);
+
+        function updateScrollbar() {
+          updateFrame = 0;
+          const trackHeight = track.clientHeight;
+          const scrollLimit = getScrollLimit();
+
+          if (trackHeight === 0 || scrollLimit === 0) {
+            track.hidden = true;
+            return;
+          }
+
+          track.hidden = false;
+          thumbHeight = Math.min(
+            trackHeight,
+            Math.max(40, trackHeight * window.innerHeight / root.scrollHeight),
+          );
+          thumbTravel = trackHeight - thumbHeight;
+
+          const progress = Math.min(1, Math.max(0, window.scrollY / scrollLimit));
+          const percent = Math.round(progress * 100);
+          handle.style.height = `${thumbHeight}px`;
+          handle.style.transform = `translateY(${thumbTravel * progress}px)`;
+          track.setAttribute('aria-valuenow', String(percent));
+          track.setAttribute('aria-valuetext', `${percent}% de la página`);
+        }
+
+        function scheduleScrollbarUpdate() {
+          if (!updateFrame) updateFrame = window.requestAnimationFrame(updateScrollbar);
+        }
+
+        function scrollToPosition(position: number, immediate: boolean) {
+          const target = Math.min(getScrollLimit(), Math.max(0, position));
+          if (lenis) {
+            lenis.scrollTo(target, immediate ? { immediate: true } : undefined);
+          } else {
+            window.scrollTo({
+              top: target,
+              behavior: immediate || prefersReducedMotion ? 'auto' : 'smooth',
+            });
+          }
+        }
+
+        function moveThumbToPointer(event: PointerEvent) {
+          const trackTop = track.getBoundingClientRect().top;
+          const nextThumbTop = Math.min(
+            thumbTravel,
+            Math.max(0, event.clientY - trackTop - pointerOffset),
+          );
+          const progress = thumbTravel ? nextThumbTop / thumbTravel : 0;
+          scrollToPosition(progress * getScrollLimit(), true);
+        }
+
+        scrollbar.addEventListener('pointerdown', (event) => {
+          if (event.pointerType === 'mouse' && event.button !== 0) return;
+
+          const thumbRect = handle.getBoundingClientRect();
+          const clickedThumb = event.target === handle ||
+            (event.target instanceof Node && handle.contains(event.target));
+          pointerOffset = clickedThumb ? event.clientY - thumbRect.top : thumbHeight / 2;
+          isDragging = true;
+          track.classList.add('is-dragging');
+          track.setPointerCapture(event.pointerId);
+          moveThumbToPointer(event);
+          event.preventDefault();
+        });
+
+        window.addEventListener('pointermove', (event) => {
+          if (isDragging) moveThumbToPointer(event);
+        });
+
+        function stopDragging(event?: PointerEvent) {
+          if (!isDragging) return;
+          isDragging = false;
+          track.classList.remove('is-dragging');
+          if (event && track.hasPointerCapture(event.pointerId)) {
+            track.releasePointerCapture(event.pointerId);
+          }
+        }
+
+        window.addEventListener('pointerup', stopDragging);
+        window.addEventListener('pointercancel', stopDragging);
+        window.addEventListener('blur', () => stopDragging());
+        scrollbar.addEventListener('keydown', (event) => {
+          const pageStep = window.innerHeight * 0.85;
+          let target;
+          switch (event.key) {
+            case 'ArrowDown': target = window.scrollY + 48; break;
+            case 'ArrowUp': target = window.scrollY - 48; break;
+            case 'PageDown': target = window.scrollY + pageStep; break;
+            case 'PageUp': target = window.scrollY - pageStep; break;
+            case 'Home': target = 0; break;
+            case 'End': target = getScrollLimit(); break;
+            default: return;
+          }
+          event.preventDefault();
+          scrollToPosition(target, false);
+        });
+
+        window.addEventListener('scroll', scheduleScrollbarUpdate, { passive: true });
+        window.addEventListener('resize', scheduleScrollbarUpdate, { passive: true });
+        new ResizeObserver(scheduleScrollbarUpdate).observe(document.body);
+        scheduleScrollbarUpdate();
+      }
     </script>
     <script is:inline>
       (function () {
@@ -563,10 +737,14 @@ const {
           alreadyShown = sessionStorage.getItem('matizes_splash_shown') === '1';
         } catch (e) {
         }
+        var isHomePage = window.location.pathname === '/' || window.location.pathname === '/index.html';
         if (alreadyShown || reducedMotion) { markReady(); return; }
+        if (!isHomePage) {
+          try { sessionStorage.setItem('matizes_splash_shown', '1'); } catch (e) {}
+          markReady();
+          return;
+        }
 
-        var enter = document.getElementById('splash-enter');
-        var controls = [enter].filter(Boolean);
         var previousFocus = document.activeElement;
         var inerted = [];
         var timer;
@@ -575,6 +753,108 @@ const {
         el.style.display = 'block';
         el.setAttribute('aria-hidden', 'false');
         root.classList.add('splash-active');
+
+        function screenRect(path) {
+          try {
+            var box = path.getBBox();
+            var matrix = path.getScreenCTM();
+            var svg = path.ownerSVGElement;
+            if (!matrix || !svg) return null;
+            var corners = [
+              [box.x, box.y],
+              [box.x + box.width, box.y],
+              [box.x, box.y + box.height],
+              [box.x + box.width, box.y + box.height]
+            ].map(function (coords) {
+              var point = svg.createSVGPoint();
+              point.x = coords[0];
+              point.y = coords[1];
+              return point.matrixTransform(matrix);
+            });
+            var xs = corners.map(function (point) { return point.x; });
+            var ys = corners.map(function (point) { return point.y; });
+            var left = Math.min.apply(null, xs);
+            var top = Math.min.apply(null, ys);
+            return {
+              left: left,
+              top: top,
+              width: Math.max.apply(null, xs) - left,
+              height: Math.max.apply(null, ys) - top
+            };
+          } catch (e) {
+            return null;
+          }
+        }
+
+        function animateSplashMark() {
+          if (reducedMotion || !Element.prototype.animate) return;
+          var sourceSvg = document.querySelector('#splash-logo svg');
+          var targetSvg = document.querySelector('#logo svg');
+          var sourcePaths = sourceSvg && sourceSvg.querySelectorAll('path');
+          var sourcePath = sourcePaths && sourcePaths[sourcePaths.length - 1];
+          var targetPath = targetSvg && targetSvg.querySelector('path');
+          if (!sourcePath || !targetPath) return;
+
+          var source = screenRect(sourcePath);
+          var target = screenRect(targetPath);
+          if (!source || !target || !source.width || !source.height) return;
+          var sourceColor = getComputedStyle(sourceSvg).color;
+          var targetColor = getComputedStyle(targetSvg).color;
+
+          var mark = targetSvg.cloneNode(false);
+          mark.removeAttribute('class');
+          mark.removeAttribute('role');
+          mark.removeAttribute('aria-label');
+          mark.setAttribute('aria-hidden', 'true');
+          mark.setAttribute('focusable', 'false');
+          mark.replaceChildren(targetPath.cloneNode(true));
+          mark.style.cssText = [
+            'position:fixed',
+            'display:block',
+            'left:' + source.left + 'px',
+            'top:' + source.top + 'px',
+            'width:' + source.width + 'px',
+            'height:' + source.height + 'px',
+            'margin:0',
+            'z-index:10001',
+            'pointer-events:none',
+            'transform-origin:top left',
+            'color:' + sourceColor,
+            'fill:currentColor',
+            'filter:drop-shadow(0 1px 3px rgba(60,9,47,0.36))'
+          ].join(';');
+          document.body.appendChild(mark);
+
+          var moveX = target.left - source.left;
+          var moveY = target.top - source.top;
+          var scaleX = target.width / source.width;
+          var scaleY = target.height / source.height;
+          var animation = mark.animate([
+            { transform: 'translate(0, 0) scale(1, 1)' },
+            { transform: 'translate(' + moveX + 'px, ' + moveY + 'px) scale(' + scaleX + ', ' + scaleY + ')' }
+          ], {
+            duration: 920,
+            easing: 'cubic-bezier(0.22, 1, 0.36, 1)',
+            fill: 'forwards'
+          });
+          var tint = mark.animate([
+            { color: sourceColor, offset: 0 },
+            { color: sourceColor, offset: 0.72 },
+            { color: targetColor, offset: 1 }
+          ], {
+            duration: 920,
+            easing: 'linear',
+            fill: 'forwards'
+          });
+          Promise.all([animation.finished, tint.finished]).then(function () {
+            root.classList.add('splash-mark-arrived');
+            targetSvg.classList.add('splash-logo-arrival');
+            window.setTimeout(function () {
+              targetSvg.classList.remove('splash-logo-arrival');
+            }, 460);
+            mark.remove();
+          }, function () { mark.remove(); });
+        }
 
         function inertBackground() {
           if (finished) return;
@@ -595,6 +875,7 @@ const {
         function restorePage() {
           inerted.forEach(function (item) { item.element.inert = item.wasInert; });
           root.classList.remove('splash-active');
+          root.classList.remove('splash-mark-arrived');
           el.remove();
           if (previousFocus && previousFocus !== document.body && previousFocus.focus) {
             previousFocus.focus({ preventScroll: true });
@@ -606,6 +887,7 @@ const {
           finished = true;
           window.clearTimeout(timer);
           document.removeEventListener('keydown', onKeyDown);
+          animateSplashMark();
           el.classList.add('splash-out');
           markReady();
           try { sessionStorage.setItem('matizes_splash_shown', '1'); } catch (e) {}
@@ -618,22 +900,14 @@ const {
             finish();
             return;
           }
-          if (event.key !== 'Tab' || !controls.length) return;
-          var currentIndex = controls.indexOf(document.activeElement);
-          var nextIndex;
-          if (event.shiftKey) {
-            nextIndex = currentIndex <= 0 ? controls.length - 1 : currentIndex - 1;
-          } else {
-            nextIndex = currentIndex < 0 || currentIndex === controls.length - 1 ? 0 : currentIndex + 1;
-          }
+          if (event.key !== 'Tab') return;
           event.preventDefault();
-          controls[nextIndex].focus();
+          el.focus({ preventScroll: true });
         }
 
-        enter && enter.addEventListener('click', finish);
         document.addEventListener('keydown', onKeyDown);
         el.focus({ preventScroll: true });
-        timer = window.setTimeout(finish, 3450);
+        timer = window.setTimeout(finish, 1900);
       })();
     </script>
 

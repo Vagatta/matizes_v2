@@ -117,63 +117,54 @@ const contactReasons = ['Pedido especial', 'Evento o boda', 'Consulta general', 
           </form>
         </div>
 
-        <aside class="flex flex-col justify-between bg-purple p-8 text-white sm:p-10 lg:col-span-4 lg:col-start-9">
-          <div class="relative">
-            <h3 class="font-serif text-3xl font-light leading-tight sm:text-4xl">
-              ¿Prefieres <em class="italic text-gold">WhatsApp</em>?
-            </h3>
-            <p class="mt-5 text-base leading-relaxed text-white/75">
-              Escríbenos directamente y cuéntanos qué necesitas. Te ayudamos a valorar tu pedido.
-            </p>
-          </div>
-          <div class="relative mt-10">
-            <a href="https://wa.me/34627781893" target="_blank" rel="noopener" class="inline-flex min-h-12 w-full items-center justify-center gap-3 bg-gold px-5 py-3.5 text-sm font-medium uppercase tracking-widest text-purple transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
-              <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
-              Iniciar conversación
-            </a>
-            <div class="mt-5 space-y-2 text-sm text-white/75">
-              <a href="https://maps.google.com/?q=Calle+Col%C3%B3n+6,+Valladolid" target="_blank" rel="noopener" class="block underline decoration-gold/60 underline-offset-4 hover:text-gold">
-                Calle Colón, 6 · Valladolid
-              </a>
-              <a href="tel:+34627781893" class="inline-block underline decoration-gold/60 underline-offset-4 hover:text-gold">
-                627 781 893
-              </a>
+        <div class="flex flex-col gap-10 lg:col-span-4 lg:col-start-9">
+          <aside class="flex w-full self-start flex-col gap-6 bg-purple p-6 text-white sm:p-8">
+            <div class="relative">
+              <h3 class="font-serif text-2xl font-light leading-tight sm:text-3xl">
+                ¿Prefieres <em class="italic text-gold">WhatsApp</em>?
+              </h3>
+              <p class="mt-3 text-sm leading-relaxed text-white/75 sm:text-base">
+                Escríbenos directamente y cuéntanos qué necesitas. Te ayudamos a valorar tu pedido.
+              </p>
             </div>
-          </div>
-        </aside>
-      </div>
-    </div>
-  </section>
+            <div class="relative">
+              <a href="https://wa.me/34627781893" target="_blank" rel="noopener" class="inline-flex min-h-12 w-full items-center justify-center gap-3 bg-gold px-5 py-3.5 text-sm font-medium uppercase tracking-widest text-purple transition-colors hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">
+                <i class="fa-brands fa-whatsapp text-lg" aria-hidden="true"></i>
+                Iniciar conversación
+              </a>
+              <div class="mt-4 space-y-1.5 text-sm text-white/75">
+                <a href="https://maps.google.com/?q=Calle+Col%C3%B3n+6,+Valladolid" target="_blank" rel="noopener" class="block underline decoration-gold/60 underline-offset-4 hover:text-gold">
+                  Calle Colón, 6 · Valladolid
+                </a>
+                <a href="tel:+34627781893" class="inline-block underline decoration-gold/60 underline-offset-4 hover:text-gold">
+                  627 781 893
+                </a>
+              </div>
+            </div>
+          </aside>
 
-  <!-- FAQ -->
-  <section class="py-16 lg:py-24 bg-cream">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="grid gap-12 lg:grid-cols-12 lg:gap-16">
-        <div class="lg:col-span-4">
-          <p class="mb-4 text-sm font-medium text-purple">Preguntas frecuentes</p>
-          <h2 class="font-serif text-4xl font-light leading-tight text-purple lg:text-5xl">
-            Antes de hacer tu <em class="italic text-gold">pedido</em>
-          </h2>
-          <p class="mt-5 max-w-md text-base leading-relaxed text-gray-600">
-            Aquí tienes algunas respuestas útiles. Si tu pregunta es más concreta, cuéntanosla directamente.
-          </p>
-          <a href="#contact-form" class="mt-7 inline-flex min-h-11 items-center gap-3 border-b border-purple pb-2 text-sm font-medium text-purple transition-colors hover:border-gold hover:text-gold focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-purple">
-            Ir al formulario <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-
-        <div class="lg:col-span-7 lg:col-start-6">
-          {faqs.map((item) => (
-            <details class="faq-item border-b border-gold/25">
-              <summary class="faq-question flex min-h-16 cursor-pointer list-none items-center justify-between gap-6 py-5 text-left text-base font-medium text-purple focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple">
-                <span>{item.q}</span>
-                <svg class="faq-chevron h-5 w-5 shrink-0 text-gold" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-                  <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
-                </svg>
-              </summary>
-              <p class="faq-answer max-w-2xl pb-6 pr-8 text-base leading-relaxed text-gray-600">{item.a}</p>
-            </details>
-          ))}
+          <section id="faq" aria-labelledby="faq-title" class="scroll-mt-24">
+            <p class="mb-3 text-sm font-medium text-purple">Preguntas frecuentes</p>
+            <h2 id="faq-title" class="font-serif text-3xl font-light leading-tight text-purple sm:text-4xl">
+              Antes de hacer tu <em class="italic text-gold">pedido</em>
+            </h2>
+            <p class="mt-3 text-sm leading-relaxed text-gray-600 sm:text-base">
+              Aquí tienes algunas respuestas útiles. Si tu pregunta es más concreta, cuéntanosla directamente.
+            </p>
+            <div class="mt-6">
+              {faqs.map((item) => (
+                <details name="contact-faq" class="faq-item border-b border-gold/25">
+                  <summary class="faq-question flex min-h-14 cursor-pointer list-none items-center justify-between gap-3 py-4 text-left text-sm font-medium text-purple focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-purple sm:text-base">
+                    <span>{item.q}</span>
+                    <svg class="faq-chevron h-5 w-5 shrink-0 text-gold" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                      <path d="m5 7.5 5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </summary>
+                  <p class="faq-answer max-w-2xl pb-5 pr-6 text-sm leading-relaxed text-gray-600 sm:text-base">{item.a}</p>
+                </details>
+              ))}
+            </div>
+          </section>
         </div>
       </div>
     </div>

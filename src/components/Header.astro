@@ -12,15 +12,15 @@ const links = [
 ---
 
 <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-cream/95 backdrop-blur-sm border-b border-gold/20">
-  <div class="max-w-7xl mx-auto h-16 lg:h-20 grid grid-cols-[1fr_auto_1fr] items-center px-4 sm:px-6 lg:px-10">
-    <!-- Navegación completa solo cuando cabe sin comprimir el logo -->
-    <nav id="main-nav" class="hidden xl:flex items-center gap-4 xl:gap-3 2xl:gap-10">
+  <div class="max-w-7xl mx-auto h-16 lg:h-20 grid grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] items-center px-4 sm:px-6 lg:px-10">
+    <!-- Reserve enough room for the centered mark instead of letting nav labels collide with it. -->
+    <nav id="main-nav" class="hidden 2xl:flex min-w-0 items-center gap-3 2xl:gap-5">
       {links.map((link) => (
-        <a href={link.href} class="nav-link text-gray-600 hover:text-purple font-medium text-xs lg:text-sm tracking-widest uppercase transition-colors whitespace-nowrap">{link.label}</a>
+        <a href={link.href} class="nav-link text-gray-600 hover:text-purple font-medium text-xs 2xl:text-[13px] tracking-[0.1em] uppercase transition-colors whitespace-nowrap">{link.label}</a>
       ))}
     </nav>
     <!-- Mobile menu button left -->
-    <div class="flex xl:hidden items-center justify-self-start">
+    <div class="flex 2xl:hidden items-center justify-self-start">
       <button id="mobile-menu-btn" class="text-purple p-3 -ml-3" type="button" aria-label="Abrir menú" aria-controls="mobile-menu" aria-expanded="false">
         <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" data-fa-i2svg>
           <path d="M3 6h18M3 12h18M3 18h18"></path>
@@ -59,7 +59,7 @@ const links = [
   </div>
 
   <!-- Mobile Menu -->
-  <div id="mobile-menu" class="hidden xl:hidden bg-cream border-t border-gold/20 px-6 py-4 flex flex-col gap-4">
+  <div id="mobile-menu" class="hidden 2xl:hidden bg-cream border-t border-gold/20 px-6 py-4 flex flex-col gap-4">
     {links.map((link) => (
       <a href={link.href} class="text-gray-600 font-medium text-sm tracking-widest uppercase">{link.label}</a>
     ))}

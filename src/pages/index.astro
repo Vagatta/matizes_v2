@@ -7,6 +7,39 @@ import { products } from "../data/products";
 
 const reviewsWorkerUrl = (import.meta.env.PUBLIC_REVIEWS_WORKER_URL || "").trim();
 
+const menuCategories = [
+  {
+    name: "Viennoiserie",
+    href: "/menu#viennoiserie",
+    image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1200&q=85",
+  },
+  {
+    name: "Cakes de Autor",
+    href: "/menu#cakes-autor",
+    image: "https://storage.googleapis.com/uxpilot-auth.appspot.com/96fb75ed41-f75b3674eca840ad9ed0.png",
+  },
+  {
+    name: "Cheesecakes",
+    href: "/menu#cheesecakes",
+    image: "https://storage.googleapis.com/uxpilot-auth.appspot.com/7438793c2a-f6fd1c1966279610809f.png",
+  },
+  {
+    name: "Cookies Gourmet",
+    href: "/menu#cookies",
+    image: "https://storage.googleapis.com/uxpilot-auth.appspot.com/52dc8885f9-7b96135997d58656e6a1.png",
+  },
+  {
+    name: "Creaciones Individuales",
+    href: "/menu#creaciones",
+    image: "https://storage.googleapis.com/uxpilot-auth.appspot.com/75bd7fae56-e069fe5c9656d0450438.png",
+  },
+  {
+    name: "Tartas",
+    href: "/menu#tartas",
+    image: "https://storage.googleapis.com/uxpilot-auth.appspot.com/d5c590a30e-598ca973c003b8932b79.png",
+  },
+];
+
 const schema = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
@@ -567,216 +600,650 @@ const schema = {
     </div>
   </section>
 
-  <!-- CATEGORIES BAND -->
-  <section id="categories" class="py-20 lg:py-28 bg-purple">
-    <div class="max-w-7xl mx-auto px-6 lg:px-10">
-      <div class="reveal text-center mb-12 lg:mb-16">
-        <h2 class="font-serif text-4xl lg:text-5xl font-light text-white">
-          Categorías del <em class="italic text-gold">Menú</em>
+  <!-- CATEGORY CAROUSEL -->
+  <section id="categories" class="category-section relative">
+    <div id="category-pin" class="category-pin max-w-7xl mx-auto px-6 lg:px-10">
+      <div class="category-carousel__heading reveal">
+        <p class="category-carousel__eyebrow">Seis familias · Una carta</p>
+        <h2 class="font-serif text-4xl lg:text-5xl font-light">
+          La carta de <em class="italic">Mat!zes</em>
         </h2>
+        <p class="category-carousel__intro">
+          Viennoiserie, cakes, cheesecakes, cookies, creaciones individuales y tartas.
+        </p>
       </div>
-      <div class="stagger-grid grid grid-cols-2 lg:grid-cols-3 gap-5 lg:gap-7">
-        <a
-          href="/menu#viennoiserie"
-          id="cat-1"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/be0ca15106-b7cbc54a3b2af8cf47a6.png"
-            alt="artisan croissants and rolls, fine bakery"
-          />
+
+      <div class="category-carousel" role="region" aria-roledescription="carrusel" aria-label="Familias de la carta">
+        <div id="category-carousel-viewport" class="category-carousel__viewport">
           <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
+            id="category-carousel-track"
+            class="category-carousel__track"
+            tabindex="0"
+            aria-label="Usa las flechas del teclado para recorrer las categorías"
           >
+            <svg class="category-carousel__thread" viewBox="0 0 1200 320" preserveAspectRatio="none" aria-hidden="true">
+              <path class="category-carousel__thread-base" d="M-20 160 C 90 160 110 68 230 90 S 365 255 485 205 S 625 70 745 112 S 880 260 1000 205 S 1130 95 1220 140" />
+              <path class="category-carousel__thread-flow" d="M-20 160 C 90 160 110 68 230 90 S 365 255 485 205 S 625 70 745 112 S 880 260 1000 205 S 1130 95 1220 140" />
+            </svg>
+            {
+              menuCategories.map((category) => (
+                <a
+                  href={category.href}
+                  class="category-slide"
+                  data-carousel-slide
+                  aria-label={`Ver categoría ${category.name}`}
+                >
+                  <span class="category-slide__image-wrap">
+                    <img
+                      class="category-slide__image"
+                      src={category.image}
+                      alt=""
+                      loading="lazy"
+                      decoding="async"
+                      draggable="false"
+                    />
+                  </span>
+                  <span class="category-slide__caption">
+                    <span class="category-slide__name">{category.name}</span>
+                  </span>
+                </a>
+              ))
+            }
           </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
+        </div>
+        <div class="category-carousel__controls" role="group" aria-label="Controles de categorías">
+          <button
+            id="category-carousel-prev"
+            class="category-carousel__arrow"
+            type="button"
+            aria-label="Categoría anterior"
+            aria-controls="category-carousel-track"
+            disabled
           >
-            <h3 class="font-serif text-xl text-white font-light">
-              Viennoiserie
-            </h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M12.5 4.5 7 10l5.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <span
+            id="category-carousel-count"
+            aria-live="off"
+            aria-atomic="true"
+            aria-label="Categoría 1 de 6"
+          >01 / 06</span>
+          <button
+            id="category-carousel-next"
+            class="category-carousel__arrow"
+            type="button"
+            aria-label="Categoría siguiente"
+            aria-controls="category-carousel-track"
           >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
-          </div>
-        </a>
-        <a
-          href="/menu#cakes-autor"
-          id="cat-2"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/96fb75ed41-f75b3674eca840ad9ed0.png"
-            alt="artisan cakes and brownies, fine patisserie"
-          />
-          <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
-          >
-          </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
-          >
-            <h3 class="font-serif text-xl text-white font-light">
-              Cakes de Autor
-            </h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
-          </div>
-        </a>
-        <a
-          href="/menu#cheesecakes"
-          id="cat-3"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/7438793c2a-f6fd1c1966279610809f.png"
-            alt="Tarta de queso artesanal"
-          />
-          <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
-          >
-          </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
-          >
-            <h3 class="font-serif text-xl text-white font-light">
-              Cheesecakes
-            </h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
-          </div>
-        </a>
-        <a
-          href="/menu#cookies"
-          id="cat-4"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/52dc8885f9-7b96135997d58656e6a1.png"
-            alt="Selección de cookies gourmet"
-          />
-          <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
-          >
-          </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
-          >
-            <h3 class="font-serif text-xl text-white font-light">
-              Cookies Gourmet
-            </h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
-          </div>
-        </a>
-        <a
-          href="/menu#creaciones"
-          id="cat-5"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/75bd7fae56-e069fe5c9656d0450438.png"
-            alt="Creación individual de pastelería"
-          />
-          <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
-          >
-          </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
-          >
-            <h3 class="font-serif text-xl text-white font-light">
-              Creaciones Individuales
-            </h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-right-from-square text-sm"></i>
-          </div>
-        </a>
-        <a
-          href="/menu#tartas"
-          id="cat-6"
-          class="cat-card group relative cursor-pointer overflow-hidden h-52 lg:h-64 block"
-        >
-          <img
-            class="cat-card-img w-full h-full object-cover"
-            src="https://storage.googleapis.com/uxpilot-auth.appspot.com/d5c590a30e-598ca973c003b8932b79.png"
-            alt="elegant celebration cakes and tartas"
-          />
-          <div
-            class="cat-card-overlay absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-transparent"
-          >
-          </div>
-          <div
-            class="absolute bottom-0 left-0 right-0 p-5 transition-transform duration-500 group-hover:-translate-y-1"
-          >
-            <h3 class="font-serif text-xl text-white font-light">Tartas</h3>
-            <div
-              class="h-px bg-gold mt-2 w-0 group-hover:w-12 transition-all duration-500"
-            >
-            </div>
-          </div>
-          <div
-            class="absolute top-4 right-4 flex items-center gap-2 text-gold opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-          >
-            <span class="text-xs tracking-widest uppercase">Ver</span>
-            <i class="fa-solid fa-arrow-up-from-square text-sm"></i>
-          </div>
-        </a>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="m7.5 4.5 5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+        <div class="category-carousel__dots" role="group" aria-label="Ir directamente a una categoría">
+          {
+            menuCategories.map((category, index) => (
+              <button
+                class="category-carousel__dot"
+                type="button"
+                data-carousel-dot
+                aria-label={`Ir a ${category.name}`}
+                aria-current={index === 0 ? "true" : undefined}
+              />
+            ))
+          }
+        </div>
       </div>
-      <div class="text-center mt-10">
+
+      <div class="mt-7 lg:mt-9">
         <a
           href="/menu"
-          class="inline-flex items-center gap-3 border border-gold/50 text-gold px-10 py-3.5 font-medium text-sm tracking-widest uppercase hover:bg-gold hover:text-purple transition-all"
+          class="category-carousel__all-link"
         >
-          Ver Menú Completo <i class="fa-solid fa-arrow-right text-xs"></i>
+          Ver toda la carta
         </a>
       </div>
     </div>
   </section>
+
+  <style is:global>
+    .category-section {
+      --category-pin-offset: 4rem;
+      background: #3c092f;
+      color: #faf8f4;
+    }
+    @media (min-width: 1024px) {
+      .category-section {
+        --category-pin-offset: 5rem;
+      }
+    }
+    .category-pin {
+      padding-top: 5.5rem;
+      padding-bottom: 4rem;
+    }
+    .category-carousel__heading {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.55rem;
+      margin-bottom: clamp(1.5rem, 3.5vh, 2.5rem);
+      text-align: center;
+    }
+    .category-carousel__heading h2 {
+      margin: 0;
+      color: #faf8f4;
+      letter-spacing: -0.025em;
+      text-wrap: balance;
+    }
+    .category-carousel__heading h2 em {
+      color: #dbbe7a;
+    }
+    .category-carousel__eyebrow {
+      margin: 0;
+      color: #dbbe7a;
+      font: 500 0.68rem/1.3 'Jost', sans-serif;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+    .category-carousel__intro {
+      max-width: 36rem;
+      margin: 0;
+      color: rgba(250, 248, 244, 0.72);
+      font: 400 0.94rem/1.55 'Jost', sans-serif;
+    }
+    .category-carousel__controls {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 0.9rem;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+      margin-top: 1.45rem;
+      padding-inline: clamp(1.5rem, 8vw, 8rem);
+      box-sizing: border-box;
+      color: #faf8f4;
+    }
+    .category-carousel__viewport {
+      position: relative;
+      width: 100vw;
+      margin-left: calc(50% - 50vw);
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      scrollbar-width: thin;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x pan-y;
+    }
+    .category-carousel__track {
+      position: relative;
+      display: flex;
+      align-items: flex-start;
+      width: max-content;
+      min-width: 100%;
+      gap: clamp(1.5rem, 3vw, 3rem);
+      padding: 0 clamp(1.5rem, 8vw, 8rem) 1.5rem;
+      user-select: none;
+    }
+    .category-carousel__thread {
+      position: absolute;
+      z-index: 0;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      overflow: visible;
+      pointer-events: none;
+    }
+    .category-carousel__thread path {
+      fill: none;
+      stroke: #dbbe7a;
+      stroke-width: 2.4;
+      stroke-linecap: round;
+    }
+    .category-carousel__thread-base {
+      opacity: 0.32;
+    }
+    .category-carousel__thread-flow {
+      opacity: 1;
+    }
+    #category-carousel-count {
+      min-width: 4.25rem;
+      color: rgba(250, 248, 244, 0.78);
+      font: 400 0.875rem/1.2 'Jost', sans-serif;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: 0.06em;
+    }
+    .category-carousel__arrow,
+    .reviews-controls button {
+      display: grid;
+      width: 3rem;
+      height: 3rem;
+      place-items: center;
+      border-radius: 0;
+      transition:
+        color 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        background-color 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        border-color 220ms cubic-bezier(0.2, 0.8, 0.2, 1),
+        transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .category-carousel__arrow {
+      border: 1px solid rgba(219, 190, 122, 0.62);
+      color: #faf8f4;
+      background: transparent;
+    }
+    .reviews-controls button {
+      border: 1px solid rgba(130, 0, 87, 0.3);
+      color: #faf8f4;
+      background: #820057;
+    }
+    .category-carousel__arrow:hover:not(:disabled),
+    .reviews-controls button:hover:not(:disabled) {
+      color: #820057;
+      background: #c9a84c;
+      border-color: #c9a84c;
+    }
+    .category-carousel__arrow:active:not(:disabled),
+    .reviews-controls button:active:not(:disabled) {
+      transform: scale(0.96);
+    }
+    .category-carousel__arrow:disabled,
+    .reviews-controls button:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+    .category-carousel__arrow:focus-visible,
+    .category-carousel__dot:focus-visible,
+    .category-carousel__track:focus-visible,
+    .category-slide:focus-visible,
+    .reviews-track:focus-visible,
+    .reviews-controls button:focus-visible {
+      outline: 2px solid #c9a84c;
+      outline-offset: 4px;
+    }
+    .category-carousel__arrow svg,
+    .reviews-controls svg {
+      width: 1.2rem;
+      height: 1.2rem;
+    }
+    .category-carousel {
+      position: relative;
+    }
+    .category-slide {
+      position: relative;
+      z-index: 1;
+      display: block;
+      flex: 0 0 clamp(18rem, 24vw, 24rem);
+      margin-top: 0;
+      color: #820057;
+      scroll-snap-align: center;
+    }
+    .category-slide:nth-of-type(even) {
+      margin-top: clamp(1.8rem, 5vh, 3.6rem);
+      transform: rotate(0.8deg);
+    }
+    .category-slide:nth-of-type(3n) {
+      margin-top: clamp(0.7rem, 2vh, 1.3rem);
+      transform: rotate(-0.55deg);
+    }
+    .category-slide__image-wrap {
+      position: relative;
+      display: block;
+      aspect-ratio: 5 / 6;
+      overflow: hidden;
+      background: #f3efe8;
+    }
+    .category-slide__image {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 900ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .category-slide:hover .category-slide__image,
+    .category-slide:focus-visible .category-slide__image {
+      transform: scale(1.025);
+    }
+    .category-slide__caption {
+      position: absolute;
+      z-index: 2;
+      right: 1.15rem;
+      bottom: 1.15rem;
+      left: 1.15rem;
+      display: block;
+    }
+    .category-slide__name {
+      color: #faf8f4;
+      font: 400 clamp(1.55rem, 2.3vw, 2rem)/0.96 'Cormorant Garamond', serif;
+      text-wrap: balance;
+      text-shadow: 0 1px 2px rgba(60, 9, 47, 0.95), 0 0 4px rgba(60, 9, 47, 0.65);
+    }
+    .category-carousel__dots {
+      display: none;
+    }
+    .category-carousel__dot {
+      display: grid;
+      width: 2.75rem;
+      height: 2.75rem;
+      place-items: center;
+      border: 0;
+      background: transparent;
+    }
+    .category-carousel__dot::before {
+      width: 0.45rem;
+      height: 0.45rem;
+      border-radius: 50%;
+      background: #faf8f4;
+      content: "";
+      opacity: 0.3;
+      transition: opacity 220ms cubic-bezier(0.2, 0.8, 0.2, 1), transform 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .category-carousel__dot[aria-current="true"]::before {
+      background: #dbbe7a;
+      opacity: 1;
+      transform: scale(1.25);
+    }
+    .category-carousel__all-link {
+      display: inline-block;
+      padding-bottom: 0.25rem;
+      border-bottom: 1px solid rgba(219, 190, 122, 0.56);
+      color: #dbbe7a;
+      font: 500 0.9rem/1.3 'Jost', sans-serif;
+      transition: color 220ms cubic-bezier(0.2, 0.8, 0.2, 1), border-color 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+    }
+    .category-carousel__all-link:hover {
+      color: #faf8f4;
+      border-color: #c9a84c;
+    }
+    .category-section.is-scroll-linked .category-pin {
+      display: flex;
+      height: 100svh;
+      min-height: 100svh;
+      flex-direction: column;
+      padding-top: calc(var(--category-pin-offset) + 2rem);
+      padding-bottom: 1.4rem;
+    }
+    .category-section.is-scroll-linked .category-carousel {
+      display: flex;
+      min-height: 0;
+      flex: 1;
+      flex-direction: column;
+    }
+    .category-section.is-scroll-linked .category-carousel__viewport {
+      min-height: 0;
+      flex: 1;
+      overflow: hidden;
+      scroll-snap-type: none;
+    }
+    .category-section.is-scroll-linked .category-carousel__track {
+      height: 100%;
+      min-width: 0;
+      align-items: center;
+      padding: 0 clamp(1.5rem, 8vw, 8rem) 0.5rem;
+      overflow: visible;
+      cursor: grab;
+      will-change: transform;
+    }
+    .category-section.is-scroll-linked .category-slide:nth-of-type(even) {
+      margin-top: 0;
+      transform: translateY(2rem) rotate(0.8deg);
+    }
+    .category-section.is-scroll-linked .category-slide:nth-of-type(3n) {
+      margin-top: 0;
+      transform: translateY(0.65rem) rotate(-0.55deg);
+    }
+    .category-section.is-scroll-linked .category-carousel__track.is-dragging {
+      cursor: grabbing;
+    }
+    @media (max-width: 860px) {
+      .category-pin {
+        padding-top: 5.5rem;
+        padding-bottom: 4rem;
+      }
+      .category-carousel__heading {
+        align-items: center;
+        gap: 0.55rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+      .category-carousel__intro {
+        font-size: 0.95rem;
+        text-align: center;
+      }
+      .category-carousel__controls {
+        justify-content: space-between;
+        gap: 0.55rem;
+        margin-top: 0.5rem;
+        width: auto;
+        margin-left: 0;
+        padding-inline: 0;
+      }
+      .category-carousel__viewport {
+        width: auto;
+        margin-inline: -1.5rem;
+        padding: 1.5rem 0 0.75rem;
+        scrollbar-width: none;
+        scroll-behavior: smooth;
+      }
+      .category-carousel__viewport::-webkit-scrollbar {
+        display: none;
+      }
+      .category-carousel__track {
+        gap: 1rem;
+        min-width: 0;
+        padding: 0 calc((100vw - min(78vw, 22rem)) / 2) 1rem;
+        cursor: grab;
+      }
+      .category-carousel__thread {
+        display: none;
+      }
+      .category-slide {
+        flex-basis: min(78vw, 22rem);
+        margin-top: 0 !important;
+        transform: none !important;
+      }
+      .category-slide__image-wrap {
+        aspect-ratio: 4 / 5;
+      }
+      .category-carousel__controls {
+        flex-wrap: wrap;
+      }
+      .category-carousel__dots {
+        display: flex;
+        justify-content: center;
+        margin-top: 0.25rem;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .category-carousel__arrow,
+      .category-carousel__dot,
+      .category-slide__image,
+      .category-carousel__dot::before {
+        transition: none !important;
+      }
+      .category-slide__image,
+      .category-slide:hover .category-slide__image,
+      .category-slide:focus-visible .category-slide__image {
+        transform: none;
+      }
+    }
+    .reviews-summary[hidden],
+    .reviews-controls[hidden] {
+      display: none !important;
+    }
+    .reviews-empty-state {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.1rem;
+      max-width: 44rem;
+      min-height: 6.5rem;
+      margin: 0 auto 2rem;
+      padding: 1.25rem 1.75rem;
+      border-top: 1px solid rgba(201, 168, 76, 0.4);
+      border-bottom: 1px solid rgba(201, 168, 76, 0.4);
+      background: rgba(250, 248, 244, 0.72);
+      line-height: 1.65;
+    }
+    .reviews-empty-state::before {
+      display: grid;
+      width: 2.5rem;
+      height: 2.5rem;
+      flex: 0 0 auto;
+      place-items: center;
+      border: 1px solid rgba(130, 0, 87, 0.3);
+      color: #820057;
+      content: "G";
+      font: 500 1rem/1 'Jost', sans-serif;
+    }
+    #testimonials .reviews-links a {
+      color: #820057;
+      border-color: rgba(130, 0, 87, 0.24);
+    }
+    #testimonials .reviews-links a:hover {
+      color: #a3186f;
+      border-color: #c9a84c;
+    }
+    #testimonials .reviews-links a i {
+      color: #c9a84c;
+    }
+    .reviews-carousel {
+      margin-inline: -0.35rem;
+    }
+    .reviews-track {
+      display: flex;
+      align-items: stretch;
+      gap: clamp(1rem, 2vw, 1.5rem);
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 1.25rem calc(33.333% + 0.5rem) 2.2rem;
+      scroll-padding-inline: calc(33.333% + 0.5rem);
+      scroll-snap-type: x mandatory;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+      overscroll-behavior-x: contain;
+    }
+    .reviews-track:focus-visible {
+      outline-offset: 0;
+    }
+    .reviews-track .review-card {
+      position: relative;
+      flex: 0 0 calc((100% - 3rem) / 3);
+      min-height: 21rem;
+      overflow: hidden;
+      border-left: 3px solid #c9a84c;
+      box-shadow: 0 1.2rem 2.8rem rgba(63, 0, 43, 0.07);
+      scroll-snap-align: center;
+      transition:
+        transform 560ms cubic-bezier(0.22, 1, 0.36, 1),
+        box-shadow 560ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reviews-track .review-card:nth-child(3n + 2) {
+      transform: translateY(0.8rem);
+    }
+    .reviews-track .review-card:nth-child(3n) {
+      transform: translateY(-0.35rem);
+    }
+    .reviews-track .review-card::before {
+      position: absolute;
+      top: 0.35rem;
+      right: 0.9rem;
+      color: rgba(201, 168, 76, 0.2);
+      content: "“";
+      font: 400 6.4rem/1 'Cormorant Garamond', serif;
+      pointer-events: none;
+    }
+    .reviews-track .review-card > * {
+      position: relative;
+      z-index: 1;
+    }
+    .reviews-track .review-card .review-card__quote {
+      font-size: clamp(1.12rem, 1.45vw, 1.35rem);
+      line-height: 1.48;
+    }
+    .reviews-controls {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.1rem;
+      margin: 0.25rem auto 0;
+    }
+    .reviews-controls button {
+      flex: 0 0 auto;
+      color: #820057;
+      border-color: rgba(130, 0, 87, 0.28);
+    }
+    .reviews-controls button:hover:not(:disabled) {
+      color: #faf8f4;
+      background: #820057;
+      border-color: #820057;
+    }
+    .reviews-controls p {
+      min-width: 8rem;
+      margin: 0;
+      color: #655b5d;
+      font: 500 0.68rem/1.3 'Jost', sans-serif;
+      letter-spacing: 0.11em;
+      text-align: center;
+      text-transform: uppercase;
+      font-variant-numeric: tabular-nums;
+    }
+    @media (max-width: 1023px) and (min-width: 768px) {
+      .reviews-track {
+        padding-inline: calc(25% + 0.375rem);
+        scroll-padding-inline: calc(25% + 0.375rem);
+      }
+      .reviews-track .review-card {
+        flex-basis: calc((100% - 1.5rem) / 2);
+      }
+    }
+    @media (max-width: 767px) {
+      .reviews-empty-state {
+        gap: 0.85rem;
+        min-height: 5.75rem;
+        padding: 1rem;
+        font-size: 0.82rem;
+        text-align: left;
+      }
+      .reviews-carousel {
+        margin-inline: -0.5rem;
+      }
+      .reviews-track {
+        gap: 1rem;
+        padding: 1rem max(0.5rem, calc((100% - min(72vw, 22rem)) / 2)) 1.8rem;
+        scroll-padding-inline: max(0.5rem, calc((100% - min(72vw, 22rem)) / 2));
+      }
+      .reviews-track .review-card {
+        flex-basis: min(72vw, 22rem);
+        min-height: 18rem;
+        padding: 1.6rem;
+        transform: none;
+      }
+      .reviews-track .review-card:nth-child(n) {
+        transform: none;
+      }
+      .reviews-track .review-card .review-card__quote {
+        font-size: 1.14rem;
+      }
+      .reviews-controls {
+        gap: 0.75rem;
+      }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reviews-track {
+        scroll-behavior: auto;
+      }
+      .reviews-track .review-card {
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <script>
+    import "../scripts/category-carousel";
+  </script>
 
   <!-- SPECIAL ORDER CTA -->
   <section id="special-order" class="py-20 lg:py-28 bg-cream">
@@ -1155,36 +1622,57 @@ const schema = {
       </div>
       <div
         id="reviews-summary"
-        class="flex items-center justify-center gap-3 mb-10"
+        class="reviews-summary flex items-center justify-center gap-3 mb-10"
         aria-live="polite"
+        hidden
       >
         <span
           id="reviews-rating"
           class="font-serif text-5xl font-light text-purple"
-          aria-label="Valoración de Google: 4,9 sobre 5"
-        >4,9</span>
+          aria-label="Valoración de Google"
+          hidden
+        ></span>
         <div>
-          <div class="flex gap-1 mb-1" id="reviews-stars" aria-hidden="true">
-            {
-              [1, 2, 3, 4, 5].map(() => (
-                <i class="fa-solid fa-star text-gold text-base" aria-hidden="true" />
-              ))
-            }
-          </div>
+          <div class="flex gap-1 mb-1" id="reviews-stars" aria-hidden="true"></div>
           <p class="text-xs text-gray-400 tracking-widest uppercase">
-            <span id="reviews-count">Valoración en Google</span>
+            <span id="reviews-count">Opiniones de Google</span>
           </p>
         </div>
       </div>
       <p
         id="reviews-status"
-        class="text-center text-sm text-gray-500 mb-8"
+        class="reviews-empty-state text-center text-sm text-gray-600 mb-8"
         aria-live="polite"
       >
         Consulta las opiniones publicadas por clientes en Google.
       </p>
-      <div id="reviews-grid" class="grid md:grid-cols-3 gap-6 lg:gap-8"></div>
-      <div class="reveal text-center mt-10 flex flex-wrap justify-center gap-6">
+      <div
+        class="reviews-carousel"
+        role="region"
+        aria-label="Reseñas reales de clientes"
+      >
+        <div
+          id="reviews-grid"
+          class="reviews-track"
+          role="list"
+          aria-label="Opiniones de clientes en Google"
+          tabindex="0"
+        ></div>
+        <div id="reviews-controls" class="reviews-controls" role="group" aria-label="Controles de reseñas" hidden>
+          <button id="reviews-prev" type="button" aria-label="Reseña anterior" aria-controls="reviews-grid" disabled>
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="M12.5 4.5 7 10l5.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          <p id="reviews-position" aria-live="polite" aria-atomic="true">Reseñas de Google</p>
+          <button id="reviews-next" type="button" aria-label="Reseña siguiente" aria-controls="reviews-grid">
+            <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
+              <path d="m7.5 4.5 5.5 5.5-5.5 5.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </div>
+      <div class="reviews-links reveal text-center mt-10 flex flex-wrap justify-center gap-6">
         <a
           href="https://www.google.com/maps/search/?api=1&amp;query=Matizes%20Pasteler%C3%ADa%20Valladolid&amp;query_place_id=ChIJV3xQEB4TRw0RIU86WohTnT4"
           target="_blank"
@@ -1215,6 +1703,82 @@ const schema = {
       var status = document.getElementById("reviews-status");
       var summary = document.getElementById("reviews-summary");
       var grid = document.getElementById("reviews-grid");
+      var controls = document.getElementById("reviews-controls");
+      var previousButton = document.getElementById("reviews-prev");
+      var nextButton = document.getElementById("reviews-next");
+      var position = document.getElementById("reviews-position");
+      var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var controlsFrame = 0;
+
+      function activeReviewIndex() {
+        var cards = Array.prototype.slice.call(grid.children);
+        var trackCenter = grid.getBoundingClientRect().left + grid.clientWidth / 2;
+        var closestIndex = 0;
+        var closestDistance = Number.POSITIVE_INFINITY;
+
+        cards.forEach(function (card, index) {
+          var cardRect = card.getBoundingClientRect();
+          var distance = Math.abs(cardRect.left + cardRect.width / 2 - trackCenter);
+          if (distance < closestDistance) {
+            closestDistance = distance;
+            closestIndex = index;
+          }
+        });
+        return closestIndex;
+      }
+
+      function updateReviewControls() {
+        controlsFrame = 0;
+        var cards = grid.children;
+        var maxScroll = Math.max(0, grid.scrollWidth - grid.clientWidth);
+        controls.hidden = cards.length < 2 || maxScroll < 2;
+        previousButton.disabled = grid.scrollLeft <= 1;
+        nextButton.disabled = grid.scrollLeft >= maxScroll - 1;
+        if (position && cards.length) {
+          position.textContent = "Reseña " + (activeReviewIndex() + 1) + " de " + cards.length;
+        }
+      }
+
+      function scheduleReviewControlUpdate() {
+        if (!controlsFrame) {
+          controlsFrame = window.requestAnimationFrame(updateReviewControls);
+        }
+      }
+
+      function moveReview(direction) {
+        var cards = Array.prototype.slice.call(grid.children);
+        if (!cards.length) return;
+
+        var targetIndex = Math.max(
+          0,
+          Math.min(cards.length - 1, activeReviewIndex() + direction),
+        );
+        var trackRect = grid.getBoundingClientRect();
+        var targetRect = cards[targetIndex].getBoundingClientRect();
+        grid.scrollTo({
+          left:
+            grid.scrollLeft +
+            targetRect.left -
+            trackRect.left -
+            (grid.clientWidth - targetRect.width) / 2,
+          behavior: reducedMotion ? "auto" : "smooth",
+        });
+      }
+
+      previousButton.addEventListener("click", function () { moveReview(-1); });
+      nextButton.addEventListener("click", function () { moveReview(1); });
+      grid.addEventListener("scroll", scheduleReviewControlUpdate, { passive: true });
+      grid.addEventListener("keydown", function (event) {
+        if (event.target !== grid) return;
+        if (event.key === "ArrowLeft") {
+          event.preventDefault();
+          moveReview(-1);
+        } else if (event.key === "ArrowRight") {
+          event.preventDefault();
+          moveReview(1);
+        }
+      });
+      window.addEventListener("resize", scheduleReviewControlUpdate, { passive: true });
 
       if (!endpoint) return;
 
@@ -1241,7 +1805,8 @@ const schema = {
 
       function createReviewCard(review) {
         var card = document.createElement("article");
-        card.className = "testimonial-card bg-cream p-8 flex flex-col";
+        card.className = "testimonial-card review-card bg-cream p-8 flex flex-col";
+        card.setAttribute("role", "listitem");
 
         var reviewStars = document.createElement("div");
         reviewStars.className = "flex gap-1 mb-5";
@@ -1249,7 +1814,7 @@ const schema = {
         createStars(reviewStars, review.rating, "text-sm");
 
         var quote = document.createElement("p");
-        quote.className = "font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow";
+        quote.className = "review-card__quote font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow";
         quote.textContent = review.text;
 
         var footer = document.createElement("div");
@@ -1326,6 +1891,7 @@ const schema = {
             var ratingText = data.rating.toFixed(1).replace(".", ",");
             var ratingElement = document.getElementById("reviews-rating");
             ratingElement.textContent = ratingText;
+            ratingElement.hidden = false;
             ratingElement.setAttribute("aria-label", "Valoración de Google: " + ratingText + " sobre 5");
             createStars(document.getElementById("reviews-stars"), data.rating, "text-base");
             summary.hidden = false;
@@ -1340,12 +1906,15 @@ const schema = {
           if (reviews.length) {
             grid.replaceChildren.apply(grid, reviews.map(createReviewCard));
             status.hidden = true;
+            scheduleReviewControlUpdate();
           } else {
             status.textContent = "No hay opiniones con texto disponibles en este momento. Puedes consultarlas en Google.";
+            scheduleReviewControlUpdate();
           }
         })
         .catch(function () {
           status.textContent = "No se pudieron cargar las opiniones ahora. Puedes consultarlas directamente en Google.";
+          scheduleReviewControlUpdate();
         });
     })();
   </script>
