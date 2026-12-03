@@ -48,6 +48,15 @@ test("homepage includes the recent positive Google reviews as fallback cards", (
   }
 });
 
+test("review cards keep a readable width on wide viewports", () => {
+  const trackStyles = homePage.match(/\.reviews-track\s*\{([^}]+)\}/)?.[1] ?? "";
+  const cardStyles = homePage.match(/\.reviews-track \.review-card\s*\{([^}]+)\}/)?.[1] ?? "";
+
+  assert.match(trackStyles, /--review-card-width:\s*min\(72vw,\s*22rem\)/);
+  assert.match(trackStyles, /calc\(\(100% - var\(--review-card-width\)\) \/ 2\)/);
+  assert.match(cardStyles, /flex:\s*0 0 var\(--review-card-width\)/);
+});
+
 test("homepage uses a configured Worker URL, not the placeholder host", () => {
   assert.match(homePage, /PUBLIC_REVIEWS_WORKER_URL/);
   assert.doesNotMatch(homePage, /tusubdominio\.workers\.dev/);
