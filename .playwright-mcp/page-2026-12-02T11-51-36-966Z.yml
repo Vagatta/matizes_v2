@@ -1,0 +1,449 @@
+- generic [active] [ref=f13e1]:
+  - banner [ref=f13e2]:
+    - generic [ref=f13e3]:
+      - navigation [ref=f13e4]:
+        - link "Inicio" [ref=f13e5] [cursor=pointer]:
+          - /url: /
+        - link "Menú" [ref=f13e6] [cursor=pointer]:
+          - /url: /menu
+        - link "Nosotras" [ref=f13e7] [cursor=pointer]:
+          - /url: /nosotras
+        - link "Favoritos" [ref=f13e8] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Blog" [ref=f13e9] [cursor=pointer]:
+          - /url: /blog
+        - link "Contacto" [ref=f13e10] [cursor=pointer]:
+          - /url: /contacto
+      - link "Matizes — Inicio" [ref=f13e11] [cursor=pointer]:
+        - /url: /
+        - img "Matizes" [ref=f13e12]
+      - generic [ref=f13e14]:
+        - link "Favoritos" [ref=f13e15] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=f13e19] [cursor=pointer]:
+          - /url: /carrito
+  - text: 
+  - generic [ref=f13e26]:
+    - text: 
+    - generic [ref=f13e28]:
+      - generic [ref=f13e29]:
+        - heading "No es repostería. Es vicio." [level=1] [ref=f13e30]:
+          - generic [ref=f13e31]: No es repostería.
+          - generic [ref=f13e33]: Es vicio.
+        - paragraph [ref=f13e35]: Alta pastelería de autor en Valladolid
+        - link "Descubrir Colección" [ref=f13e36] [cursor=pointer]:
+          - /url: /menu
+          - text: Descubrir Colección
+          - img [aria-hidden] [ref=f13e38]: 
+      - generic [ref=f13e41]:
+        - img "Macarons artesanales en tonos pastel" [ref=f13e43]
+        - img "Petit four de chocolate con detalle dorado" [ref=f13e45]
+        - img "Tarta artesanal con frutos rojos sobre fondo oscuro" [ref=f13e47]
+  - text: 
+  - generic [ref=f13e50]:
+    - generic [ref=f13e51]:
+      - paragraph [ref=f13e52]: Nuestra Filosofía
+      - heading [level=2] [ref=f13e53]:
+        - text: Todo está en los
+        - emphasis [ref=f13e54]: matices
+      - paragraph [ref=f13e55]: "Para nosotros, la alta pastelería es una cuestión de equilibrio: un punto ácido que despierte, un crujiente que sorprenda y nada que empalague."
+      - paragraph [ref=f13e56]: "Cuidamos la técnica y la materia prima. Trabajamos sin etiquetas: tomamos de cada escuela lo que la receta necesite."
+      - paragraph [ref=f13e57]: Lo hacemos todo en nuestro propio obrador, con tiempo y cuidando cada pieza hasta el último detalle.
+      - link "Ver nuestras estrellas" [ref=f13e58] [cursor=pointer]:
+        - /url: "#featured-products"
+        - text: Ver nuestras estrellas
+        - img [aria-hidden] [ref=f13e60]: 
+    - generic [ref=f13e62]:
+      - img "pastry chef hands carefully decorating an elegant cake, fine patisserie, artisanal detail, editorial food photography" [ref=f13e65]
+      - paragraph [ref=f13e67]: Elaboración propia
+  - generic [ref=f13e69]:
+    - generic [ref=f13e70]:
+      - heading [level=2] [ref=f13e72]:
+        - text: Nuestras
+        - emphasis [ref=f13e73]: Estrellas
+      - link "Ver todo el menú" [ref=f13e74] [cursor=pointer]:
+        - /url: /menu
+        - text: Ver todo el menú
+        - img [aria-hidden] [ref=f13e76]: 
+    - generic [ref=f13e78]:
+      - link "Croissant Favorito Añadir a favoritos Viennoiserie Croissant Croissant 100% mantequilla artesanal. 2,00 € Agregar" [ref=f13e79] [cursor=pointer]:
+        - /url: /productos/croissant-mediano
+        - generic [ref=f13e80]:
+          - img "Croissant" [ref=f13e81]
+          - generic [ref=f13e82]: Favorito
+          - button "Añadir a favoritos" [ref=f13e83]
+        - generic [ref=f13e86]:
+          - paragraph [ref=f13e87]: Viennoiserie
+          - heading "Croissant" [level=3] [ref=f13e88]
+          - paragraph [ref=f13e89]: Croissant 100% mantequilla artesanal.
+          - generic [ref=f13e90]:
+            - generic [ref=f13e91]: 2,00 €
+            - button "Agregar" [ref=f13e92]:
+              - img [aria-hidden] [ref=f13e94]: 
+              - text: Agregar
+      - link "Calendario Azteca Favorito Añadir a favoritos Creaciones Individuales Calendario Azteca Ganache de chocolate amargo, núcleo líquido de cacao y palomita salada, bizcocho húmedo de cacao y sablé de cacao. 5,00 € Agregar" [ref=f13e96] [cursor=pointer]:
+        - /url: /productos/calendario-azteca
+        - generic [ref=f13e97]:
+          - img "Calendario Azteca" [ref=f13e98]
+          - generic [ref=f13e99]: Favorito
+          - button "Añadir a favoritos" [ref=f13e100]
+        - generic [ref=f13e103]:
+          - paragraph [ref=f13e104]: Creaciones Individuales
+          - heading "Calendario Azteca" [level=3] [ref=f13e105]
+          - paragraph [ref=f13e106]: Ganache de chocolate amargo, núcleo líquido de cacao y palomita salada, bizcocho húmedo de cacao y sablé de cacao.
+          - generic [ref=f13e107]:
+            - generic [ref=f13e108]: 5,00 €
+            - button "Agregar" [ref=f13e109]:
+              - img [aria-hidden] [ref=f13e111]: 
+              - text: Agregar
+      - link "Carrot Cake Favorito Añadir a favoritos Cakes de Autor Carrot Cake Bizcocho de zanahoria, chocolate caramelo y mousse de vainilla. 1,80 € Agregar" [ref=f13e113] [cursor=pointer]:
+        - /url: /productos/carrot-cake
+        - generic [ref=f13e114]:
+          - img "Carrot Cake" [ref=f13e115]
+          - generic [ref=f13e116]: Favorito
+          - button "Añadir a favoritos" [ref=f13e117]
+        - generic [ref=f13e120]:
+          - paragraph [ref=f13e121]: Cakes de Autor
+          - heading "Carrot Cake" [level=3] [ref=f13e122]
+          - paragraph [ref=f13e123]: Bizcocho de zanahoria, chocolate caramelo y mousse de vainilla.
+          - generic [ref=f13e124]:
+            - generic [ref=f13e125]: 1,80 €
+            - button "Agregar" [ref=f13e126]:
+              - img [aria-hidden] [ref=f13e128]: 
+              - text: Agregar
+      - link "Flor de la Pasión Estrella Añadir a favoritos Creaciones Individuales Flor de la Pasión Mousse de fruta de la pasión, cremoso de guayaba rosa, gelée de fruta de la pasión y crujiente de chocolate caramelo. 6,00 € Agregar" [ref=f13e130] [cursor=pointer]:
+        - /url: /productos/flor-de-la-pasion
+        - generic [ref=f13e131]:
+          - img "Flor de la Pasión" [ref=f13e132]
+          - generic [ref=f13e133]: Estrella
+          - button "Añadir a favoritos" [ref=f13e134]
+        - generic [ref=f13e137]:
+          - paragraph [ref=f13e138]: Creaciones Individuales
+          - heading "Flor de la Pasión" [level=3] [ref=f13e139]
+          - paragraph [ref=f13e140]: Mousse de fruta de la pasión, cremoso de guayaba rosa, gelée de fruta de la pasión y crujiente de chocolate caramelo.
+          - generic [ref=f13e141]:
+            - generic [ref=f13e142]: 6,00 €
+            - button "Agregar" [ref=f13e143]:
+              - img [aria-hidden] [ref=f13e145]: 
+              - text: Agregar
+      - link "Tarta de Queso de Cabra Estrella Añadir a favoritos Cheesecakes Tarta de Queso de Cabra Tarta de queso de cabra artesanal, cremosa y con carácter propio. 5,00 € Agregar" [ref=f13e147] [cursor=pointer]:
+        - /url: /productos/tarta-queso-cabra
+        - generic [ref=f13e148]:
+          - img "Tarta de Queso de Cabra" [ref=f13e149]
+          - generic [ref=f13e150]: Estrella
+          - button "Añadir a favoritos" [ref=f13e151]
+        - generic [ref=f13e154]:
+          - paragraph [ref=f13e155]: Cheesecakes
+          - heading "Tarta de Queso de Cabra" [level=3] [ref=f13e156]
+          - paragraph [ref=f13e157]: Tarta de queso de cabra artesanal, cremosa y con carácter propio.
+          - generic [ref=f13e158]:
+            - generic [ref=f13e159]: 5,00 €
+            - button "Agregar" [ref=f13e160]:
+              - img [aria-hidden] [ref=f13e162]: 
+              - text: Agregar
+      - link "Todo al Verde Estrella Añadir a favoritos Creaciones Individuales Todo al Verde Mousse de Riesling, gelée de flor de saúco, cremoso de albahaca, bizcocho de té matcha y crujiente de chocolate limón. 4,50 € Agregar" [ref=f13e164] [cursor=pointer]:
+        - /url: /productos/todo-al-verde
+        - generic [ref=f13e165]:
+          - img "Todo al Verde" [ref=f13e166]
+          - generic [ref=f13e167]: Estrella
+          - button "Añadir a favoritos" [ref=f13e168]
+        - generic [ref=f13e171]:
+          - paragraph [ref=f13e172]: Creaciones Individuales
+          - heading "Todo al Verde" [level=3] [ref=f13e173]
+          - paragraph [ref=f13e174]: Mousse de Riesling, gelée de flor de saúco, cremoso de albahaca, bizcocho de té matcha y crujiente de chocolate limón.
+          - generic [ref=f13e175]:
+            - generic [ref=f13e176]: 4,50 €
+            - button "Agregar" [ref=f13e177]:
+              - img [aria-hidden] [ref=f13e179]: 
+              - text: Agregar
+  - generic [ref=f13e182]:
+    - generic [ref=f13e183]:
+      - generic [ref=f13e184]:
+        - paragraph [ref=f13e185]: De nuestra carta
+        - heading [level=2] [ref=f13e186]:
+          - text: Categorías del
+          - emphasis [ref=f13e187]: Menú
+        - paragraph [ref=f13e188]: Un paseo por las creaciones que puedes encontrar en Mat!zes.
+      - group "Controles de categorías" [ref=f13e189]:
+        - generic [ref=f13e190]: 01 / 06
+        - button "Categoría anterior" [disabled] [ref=f13e191]
+        - button "Categoría siguiente" [ref=f13e194] [cursor=pointer]
+    - region "Categorías del menú" [ref=f13e197]:
+      - generic "Desliza para explorar las categorías" [ref=f13e198]:
+        - link "Ver categoría Viennoiserie" [ref=f13e199] [cursor=pointer]:
+          - /url: /menu#viennoiserie
+          - img "Croissants y piezas de bollería artesanal" [ref=f13e200]
+          - generic [ref=f13e201]:
+            - generic [ref=f13e202]: Viennoiserie
+            - generic [ref=f13e203]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e205]: 
+        - link "Ver categoría Cakes de Autor" [ref=f13e207] [cursor=pointer]:
+          - /url: /menu#cakes-autor
+          - img "Selección de cakes de autor" [ref=f13e208]
+          - generic [ref=f13e209]:
+            - generic [ref=f13e210]: Cakes de Autor
+            - generic [ref=f13e211]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e213]: 
+        - link "Ver categoría Cheesecakes" [ref=f13e215] [cursor=pointer]:
+          - /url: /menu#cheesecakes
+          - img "Tarta de queso artesanal" [ref=f13e216]
+          - generic [ref=f13e217]:
+            - generic [ref=f13e218]: Cheesecakes
+            - generic [ref=f13e219]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e221]: 
+        - link "Ver categoría Cookies Gourmet" [ref=f13e223] [cursor=pointer]:
+          - /url: /menu#cookies
+          - img "Selección de cookies gourmet" [ref=f13e224]
+          - generic [ref=f13e225]:
+            - generic [ref=f13e226]: Cookies Gourmet
+            - generic [ref=f13e227]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e229]: 
+        - link "Ver categoría Creaciones Individuales" [ref=f13e231] [cursor=pointer]:
+          - /url: /menu#creaciones
+          - img "Creación individual de pastelería" [ref=f13e232]
+          - generic [ref=f13e233]:
+            - generic [ref=f13e234]: Creaciones Individuales
+            - generic [ref=f13e235]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e237]: 
+        - link "Ver categoría Tartas" [ref=f13e239] [cursor=pointer]:
+          - /url: /menu#tartas
+          - img "Tarta para una celebración" [ref=f13e240]
+          - generic [ref=f13e241]:
+            - generic [ref=f13e242]: Tartas
+            - generic [ref=f13e243]:
+              - text: Explorar
+              - img [aria-hidden] [ref=f13e245]: 
+      - progressbar "Progreso del carrusel de categorías" [ref=f13e248]
+    - link "Ver Menú Completo" [ref=f13e250] [cursor=pointer]:
+      - /url: /menu
+      - text: Ver Menú Completo
+      - img [aria-hidden] [ref=f13e252]: 
+  - generic [ref=f13e256]:
+    - generic [ref=f13e257]:
+      - img "custom decorated birthday cake with flowers and gold details, fine patisserie, elegant" [ref=f13e259]
+      - img "wedding cake with floral decorations, white and gold, fine patisserie, elegant editorial" [ref=f13e261]
+      - img "pastry chef piping cream on elegant cake, fine pastry making process, editorial photography" [ref=f13e263]
+      - img "beautiful chocolate bonbons and truffles on marble, fine confectionery, editorial photography" [ref=f13e265]
+    - generic [ref=f13e266]:
+      - paragraph [ref=f13e267]: Pedidos Especiales
+      - heading [level=2] [ref=f13e268]:
+        - text: Tu ocasión,nuestra
+        - emphasis [ref=f13e269]: creación
+      - paragraph [ref=f13e270]: Diseñamos pasteles y creaciones personalizadas para bodas, cumpleaños, eventos empresariales y cualquier celebración especial.
+      - paragraph [ref=f13e271]: Cuéntanos tu visión y la haremos realidad con nuestra técnica y dedicación.
+      - generic [ref=f13e272]:
+        - link "Solicitar Pedido" [ref=f13e273] [cursor=pointer]:
+          - /url: /contacto
+          - img [aria-hidden] [ref=f13e275]: 
+          - text: Solicitar Pedido
+        - link "WhatsApp" [ref=f13e277] [cursor=pointer]:
+          - /url: https://wa.me/34627781893
+          - img [aria-hidden] [ref=f13e279]: 
+          - text: WhatsApp
+  - generic [ref=f13e284]:
+    - generic [ref=f13e285]:
+      - paragraph [ref=f13e286]: De tu idea a tu mesa
+      - heading [level=2] [ref=f13e287]:
+        - text: La historia de
+        - emphasis [ref=f13e288]: tu pedido
+      - paragraph [ref=f13e289]: "(Spoiler: tiene final feliz)"
+    - generic [ref=f13e290]:
+      - generic [ref=f13e292]:
+        - generic [ref=f13e293]: "1"
+        - generic [ref=f13e295]:
+          - generic [ref=f13e296]: Capítulo uno
+          - heading [level=3] [ref=f13e298]:
+            - text: Cuéntanos
+            - emphasis [ref=f13e299]: qué sueñas
+          - paragraph [ref=f13e300]: Escríbenos por WhatsApp, por el formulario, por señales de humo... bueno, lo del humo mejor no, que se nos quema el bizcocho.
+          - paragraph [ref=f13e301]: Cuéntanos la ocasión, cuántas personas van, si hay alguna alergia o intolerancia o si simplemente te mereces un capricho (sí, es razón suficiente).
+          - link "Escríbenos por WhatsApp" [ref=f13e303] [cursor=pointer]:
+            - /url: https://wa.me/34627781893
+            - img [aria-hidden] [ref=f13e305]: 
+        - generic [ref=f13e310]:
+          - paragraph [ref=f13e313]: Hola! Necesito una tarta para el cumple de mi madre, somos 15 y le encanta el chocolate 🎂
+          - generic [ref=f13e315]:
+            - paragraph [ref=f13e316]: ¡Hola! 🤩 ¿Tu madre tiene buen gusto, eh? Tengo una idea que le va a encantar... ¿Qué día es?
+            - paragraph [ref=f13e317]: Matizes
+          - paragraph [ref=f13e320]: El sábado 22! ¿Se puede con chocolate negro? 😍
+      - generic [ref=f13e323]:
+        - generic [ref=f13e324]: "2"
+        - generic [ref=f13e328]:
+          - img [aria-hidden] [ref=f13e331]: 
+          - paragraph [ref=f13e335]: "\"Chocolate 70%+ frambuesa+ un toque de sal\""
+          - img [aria-hidden] [ref=f13e339]: 
+          - generic [ref=f13e341]:
+            - generic [ref=f13e342]: Estilo
+            - generic [ref=f13e343]: Vintage
+          - generic [ref=f13e345]:
+            - paragraph [ref=f13e346]: Presupuesto a medida
+            - paragraph [ref=f13e347]: En 48 h
+        - generic [ref=f13e350]:
+          - generic [ref=f13e351]: Capítulo dos
+          - heading [level=3] [ref=f13e353]:
+            - text: Diseñamos
+            - emphasis [ref=f13e354]: juntos
+          - paragraph [ref=f13e355]: "Aquí es donde la magia empieza. Elegimos sabores, tamaños, decoración... y si no tienes ni idea, mejor todavía: nos encanta proponer."
+          - paragraph [ref=f13e356]: "Te enviamos un presupuesto sin compromiso en 48 horas laborables. Sin sorpresas: te decimos el precio antes de reservar. Lo único que querrás repetir es la tarta."
+      - generic [ref=f13e357]:
+        - generic [ref=f13e358]: "3"
+        - generic [ref=f13e360]:
+          - generic [ref=f13e361]: Capítulo tres
+          - heading [level=3] [ref=f13e363]:
+            - text: Manos a
+            - emphasis [ref=f13e364]: la obra
+          - paragraph [ref=f13e365]: Aquí entramos en escena nosotras. Con el diseño ya acordado, el obrador se pone en marcha.
+          - paragraph [ref=f13e366]: Elaboración propia, ingredientes frescos y cada pieza hecha con tiempo, hasta el último detalle.
+          - paragraph [ref=f13e367]:
+            - emphasis [ref=f13e368]: "Dato curioso:"
+            - text: lo probamos todo antes de que salga del obrador. Lo llamamos "control de calidad". Es el mejor trabajo del mundo.
+        - generic [ref=f13e370]:
+          - generic [ref=f13e373]:
+            - img [aria-hidden] [ref=f13e376]: 
+            - paragraph [ref=f13e378]: Matizes
+            - paragraph [ref=f13e379]: Alta pastelería de autor
+            - generic [ref=f13e381]:
+              - generic [ref=f13e382]:
+                - paragraph [ref=f13e383]: Obrador
+                - paragraph [ref=f13e384]: Propio
+              - generic [ref=f13e385]:
+                - paragraph [ref=f13e386]: Proceso
+                - paragraph [ref=f13e387]: Artesanal
+              - generic [ref=f13e388]:
+                - paragraph [ref=f13e389]: Elaboración
+                - paragraph [ref=f13e390]: Propia
+          - paragraph [ref=f13e392]: "\"No hay dos tartas iguales, como no hay dos celebraciones iguales.\""
+      - generic [ref=f13e393]:
+        - generic [ref=f13e394]: "4"
+        - generic [ref=f13e398]:
+          - generic [ref=f13e399]:
+            - img [aria-hidden] [ref=f13e402]: 
+            - generic [ref=f13e404]:
+              - paragraph [ref=f13e405]: Recogida en tienda
+              - paragraph [ref=f13e406]: Vienes, lo recoges y listo. Y probablemente salgas con algo más de lo que venías a buscar. Pasa siempre. Si te apetece un café, lo tomas aquí mismo.
+          - generic [ref=f13e408]:
+            - img [aria-hidden] [ref=f13e411]: 
+            - generic [ref=f13e413]:
+              - paragraph [ref=f13e414]: Entrega a domicilio
+              - paragraph [ref=f13e415]: En Valladolid, te lo llevamos a casa desde 8 €, en la franja horaria que acordemos. Consúltanos según tu pedido.
+          - generic [ref=f13e417]:
+            - img [aria-hidden] [ref=f13e419]: 
+            - paragraph [ref=f13e421]: Embalaje cuidado · Con etiqueta Matizes
+        - generic [ref=f13e424]:
+          - generic [ref=f13e425]: Final feliz
+          - heading [level=3] [ref=f13e427]:
+            - text: Lo recibes
+            - emphasis [ref=f13e428]: (y lo devoras)
+          - paragraph [ref=f13e429]: El gran momento. Recogida en tienda o entrega a domicilio en Valladolid. Lo empaquetamos con mucho cariño.
+          - paragraph [ref=f13e430]:
+            - text: "Aviso legal: no nos hacemos responsables de los ojos en blanco de placer, los silencios largos mientras masticas, ni de que tu cuñado repita tres veces diciendo"
+            - emphasis [ref=f13e431]: "\"es que solo una más\""
+            - text: .
+    - generic [ref=f13e432]:
+      - paragraph [ref=f13e433]: ¿A qué esperas? Esto no se pide solo
+      - link "Empezar mi pedido" [ref=f13e434] [cursor=pointer]:
+        - /url: /contacto
+        - text: Empezar mi pedido
+        - img [aria-hidden] [ref=f13e436]: 
+  - generic [ref=f13e439]:
+    - generic [ref=f13e440]:
+      - paragraph [ref=f13e441]: Opiniones de Google
+      - heading [level=2] [ref=f13e442]:
+        - text: Lo que dicen de
+        - emphasis [ref=f13e443]: nosotros
+    - paragraph [ref=f13e444]: G Consulta las opiniones publicadas por clientes en Google.
+    - region "Reseñas reales de clientes" [ref=f13e445]:
+      - list "Opiniones de clientes en Google" [ref=f13e446]
+    - generic [ref=f13e447]:
+      - link "Ver reseñas en Google" [ref=f13e448] [cursor=pointer]:
+        - /url: https://www.google.com/maps/search/?api=1&query=Matizes%20Pasteler%C3%ADa%20Valladolid&query_place_id=ChIJV3xQEB4TRw0RIU86WohTnT4
+        - img [aria-hidden] [ref=f13e450]: 
+        - text: Ver reseñas en Google
+      - link "Déjanos tu reseña" [ref=f13e452] [cursor=pointer]:
+        - /url: https://search.google.com/local/writereview?placeid=ChIJV3xQEB4TRw0RIU86WohTnT4
+  - generic [ref=f13e454]:
+    - paragraph [ref=f13e455]: Mantente al día
+    - heading [level=2] [ref=f13e456]:
+      - text: Suscríbete y recibe
+      - emphasis [ref=f13e457]: novedades exclusivas
+    - paragraph [ref=f13e458]: Entérate primero de nuevas creaciones, temporadas especiales y promociones únicas.
+    - generic [ref=f13e459]:
+      - generic [ref=f13e460]: Correo electrónico
+      - textbox "Correo electrónico" [ref=f13e461]:
+        - /placeholder: Tu correo electrónico
+      - button "Suscribirse" [ref=f13e462] [cursor=pointer]
+    - paragraph [ref=f13e463]: Sin spam. Cancela cuando quieras.
+  - contentinfo [ref=f13e464]:
+    - generic [ref=f13e465]:
+      - generic [ref=f13e466]:
+        - generic [ref=f13e467]:
+          - link "Matizes" [ref=f13e468] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=f13e469]
+          - paragraph [ref=f13e477]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=f13e478]:
+            - link "Instagram de Matizes" [ref=f13e479] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f13e481]: 
+            - link "Facebook de Matizes" [ref=f13e483] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f13e485]: 
+            - link "TikTok de Matizes" [ref=f13e487] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f13e489]: 
+            - link "WhatsApp de Matizes" [ref=f13e491] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - img [aria-hidden] [ref=f13e493]: 
+        - generic [ref=f13e495]:
+          - heading "Navegación" [level=4] [ref=f13e496]
+          - list [ref=f13e497]:
+            - listitem [ref=f13e498]:
+              - link "Inicio" [ref=f13e499] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f13e500]:
+              - link "Menú" [ref=f13e501] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=f13e502]:
+              - link "Nosotras" [ref=f13e503] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=f13e504]:
+              - link "Blog" [ref=f13e505] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f13e506]:
+              - link "Contacto" [ref=f13e507] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=f13e508]:
+              - link "Carrito" [ref=f13e509] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=f13e510]:
+          - heading "Contacto" [level=4] [ref=f13e511]
+          - list [ref=f13e512]:
+            - listitem [ref=f13e513]:
+              - img [aria-hidden] [ref=f13e515]: 
+              - generic [ref=f13e517]: Calle Colón, 6 · Valladolid
+            - listitem [ref=f13e518]:
+              - img [aria-hidden] [ref=f13e520]: 
+              - link "627 781 893" [ref=f13e522] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=f13e523]:
+              - img [aria-hidden] [ref=f13e525]: 
+              - link "Escríbenos" [ref=f13e527] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=f13e528]:
+        - paragraph [ref=f13e529]:
+          - text: © 2026
+          - img "Matizes" [ref=f13e530]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=f13e538]:
+          - link "Política de Privacidad (próximamente)" [ref=f13e539] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=f13e540] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal
+  - scrollbar "Desplazamiento de la página" [ref=f13e541] [cursor=pointer]

@@ -1,0 +1,130 @@
+- generic [ref=e1]:
+  - dialog "Entrada a Mat!zes" [active] [ref=e2]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Pastelería de autor / Valladolid
+      - img "Matizes — No es repostería. Es vicío" [ref=e8]:
+        - generic [ref=e9]: No es repostería. Es vicío
+      - button "Entrar" [ref=e20] [cursor=pointer]
+  - banner [ref=e25]:
+    - generic [ref=e26]:
+      - button "Abrir menú" [ref=e28] [cursor=pointer]
+      - link "Matizes — Inicio" [ref=e31] [cursor=pointer]:
+        - /url: /
+        - img "Matizes" [ref=e32]
+      - generic [ref=e34]:
+        - link "Favoritos" [ref=e35] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=e39] [cursor=pointer]:
+          - /url: /carrito
+  - main [ref=e47]:
+    - generic [ref=e49]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - paragraph [ref=e52]: Ainara y Eider · Valladolid
+          - heading "Una pastelería hecha de matices" [level=1] [ref=e53]
+        - paragraph [ref=e55]: "Somos Ainara Alonso Treceño y Eider Azofra González. Nos conocimos trabajando en cocina y, con el tiempo, aquella experiencia compartida tomó forma en Mat!zes: un pequeño obrador en Valladolid donde conviven pastelería y café."
+      - generic [ref=e56]:
+        - paragraph [ref=e57]: Sabor
+        - paragraph [ref=e58]: Textura
+        - paragraph [ref=e59]: Decoración
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - paragraph [ref=e63]: El comienzo
+        - heading [level=2] [ref=e64]:
+          - text: De una cocina compartida a nuestro propio
+          - emphasis [ref=e65]: obrador
+      - generic [ref=e66]:
+        - paragraph [ref=e67]: Nos conocimos en Ambivium, en Peñafiel. Ainara trabajó allí durante siete años y Eider, dos años y medio. Éramos distintas, pero esa diferencia también nos ayuda a complementarnos cuando trabajamos juntas.
+        - paragraph [ref=e68]: "Ainara quería volver a estar cerca de su familia y recuperar una idea que llevaba tiempo imaginando: un pequeño obrador propio. Con el apoyo de su padre y la implicación de Eider, esa idea se convirtió en una pastelería en Valladolid."
+        - paragraph [ref=e69]: Hoy trabajamos en Mat!zes, en la calle Colón, cuidando cada elaboración y atendiendo a quienes vienen a compartir un dulce y un café.
+    - generic [ref=e71]:
+      - generic [ref=e72]:
+        - paragraph [ref=e73]: Por qué Mat!zes
+        - heading "El nombre cuenta nuestra forma de crear." [level=2] [ref=e74]
+      - generic [ref=e75]:
+        - paragraph [ref=e76]: Una tarde, hablando de lo que define nuestra pastelería, apareció la palabra «matices». Está en cómo se encuentran los sabores, en las texturas y en la decoración de cada pieza. También queríamos que la experiencia tuviera un buen café al lado.
+        - paragraph [ref=e77]: "Por eso Mat!zes es pastelería y cafetería: un lugar para detenerse un rato, elegir algo de la vitrina y descubrir esos detalles por cuenta propia."
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - paragraph [ref=e81]: Nos encontrarás en Valladolid
+          - heading "Ven a conocer Mat!zes" [level=2] [ref=e82]
+          - paragraph [ref=e83]: Calle Colón, 6 · Valladolid
+        - generic [ref=e84]:
+          - link "Descubre la carta" [ref=e85] [cursor=pointer]:
+            - /url: /menu
+          - link "Cómo llegar y contactar" [ref=e86] [cursor=pointer]:
+            - /url: /contacto
+      - paragraph [ref=e88]:
+        - text: Esta historia parte de una entrevista de Alvar Salvador publicada en
+        - link "EL ESPAÑOL de Castilla y León, el 11 de enero de 2026" [ref=e89] [cursor=pointer]:
+          - /url: https://www.elespanol.com/castilla-y-leon/region/valladolid/20260111/ainara-eider-famoso-restaurante-abrir-pasteleria-valladolid-cake-barato-vale-eur/1003744083105_0.html
+        - text: .
+  - contentinfo [ref=e90]:
+    - generic [ref=e91]:
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - link "Matizes" [ref=e94] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=e95]
+          - paragraph [ref=e103]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=e104]:
+            - link "Instagram de Matizes" [ref=e105] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e106]: 
+            - link "Facebook de Matizes" [ref=e107] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e108]: 
+            - link "TikTok de Matizes" [ref=e109] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e110]: 
+            - link "WhatsApp de Matizes" [ref=e111] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - generic [ref=e112]: 
+        - generic [ref=e113]:
+          - heading "Navegación" [level=4] [ref=e114]
+          - list [ref=e115]:
+            - listitem [ref=e116]:
+              - link "Inicio" [ref=e117] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e118]:
+              - link "Menú" [ref=e119] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e120]:
+              - link "Nosotras" [ref=e121] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=e122]:
+              - link "Blog" [ref=e123] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e124]:
+              - link "Contacto" [ref=e125] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=e126]:
+              - link "Carrito" [ref=e127] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=e128]:
+          - heading "Contacto" [level=4] [ref=e129]
+          - list [ref=e130]:
+            - listitem [ref=e131]:
+              - generic [ref=e132]: 
+              - generic [ref=e133]: Calle Colón, 6 · Valladolid
+            - listitem [ref=e134]:
+              - generic [ref=e135]: 
+              - link "627 781 893" [ref=e136] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=e137]:
+              - generic [ref=e138]: 
+              - link "Escríbenos" [ref=e139] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=e140]:
+        - paragraph [ref=e141]:
+          - text: © 2026
+          - img "Matizes" [ref=e142]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=e150]:
+          - link "Política de Privacidad (próximamente)" [ref=e151] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=e152] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal

@@ -1,0 +1,457 @@
+- generic [active] [ref=f12e1]:
+  - generic [aria-hidden] [ref=f12e2]:
+    - generic [ref=f12e8]: "003"
+    - button [ref=f12e9]: Saltar
+  - banner [ref=f12e10]:
+    - link "ALUNA, ir al inicio" [ref=f12e11]:
+      - /url: "#inicio"
+    - navigation "Principal" [ref=f12e31]:
+      - link "Proyectos" [ref=f12e32]:
+        - /url: proyectos.html
+      - link "Redes sociales" [ref=f12e33]:
+        - /url: "#redes"
+      - link "Servicios" [ref=f12e34]:
+        - /url: "#servicios"
+      - link "Aluna" [ref=f12e35]:
+        - /url: aluna.html
+      - button "Cambiar idioma" [ref=f12e36] [cursor=pointer]:
+        - generic [ref=f12e38]: EN
+        - generic [ref=f12e39]: ES
+      - button "Música" [ref=f12e40]
+      - link "Hablemos" [ref=f12e46]:
+        - /url: "#contacto"
+        - generic [ref=f12e47]:
+          - generic [ref=f12e48]: Hablemos
+          - generic [aria-hidden] [ref=f12e49]: Hablemos
+  - main [ref=f12e50]:
+    - region "Inicio" [ref=f12e51]:
+      - generic [ref=f12e52]:
+        - generic:
+          - link "DOH!, Modern Cookie Lab" [ref=f12e53]:
+            - /url: proyecto.html?p=doh
+          - link "SWAN, Pilates Studio" [ref=f12e54]:
+            - /url: proyecto.html?p=swan
+          - link "PULP PARIS IX, Brand Identity" [ref=f12e55]:
+            - /url: proyecto.html?p=pulp-paris
+          - link "GB ODONTOLOGÍA, Cada sonrisa cuenta una historia":
+            - /url: proyecto.html?p=gb-odontologia
+          - link "THOR, The Cool Pet Club":
+            - /url: proyecto.html?p=thor
+          - link "SEVENTEEN17, Jewelry for a different world":
+            - /url: proyecto.html?p=seventeen17
+          - link "NUA, Skincare":
+            - /url: proyecto.html?p=nua
+          - link "DOH!, Modern Cookie Lab":
+            - /url: proyecto.html?p=doh
+          - link "mǒchá, The Daily Ritual":
+            - /url: proyecto.html?p=mocha
+          - link "PULP PARIS IX, Brand Identity":
+            - /url: proyecto.html?p=pulp-paris
+          - link "SOMOS FANS, Tecnología LED" [ref=f12e56]:
+            - /url: proyecto.html?p=somos-fans
+          - link "THOR, The Cool Pet Club" [ref=f12e57]:
+            - /url: proyecto.html?p=thor
+          - link "MOKA, Coffee & Bakery" [ref=f12e58]:
+            - /url: proyecto.html?p=moka
+          - link "NUA, Skincare" [ref=f12e59]:
+            - /url: proyecto.html?p=nua
+          - link "MORROW, Patisserie & Coffee" [ref=f12e60]:
+            - /url: proyecto.html?p=morrow
+          - link "mǒchá, The Daily Ritual":
+            - /url: proyecto.html?p=mocha
+          - link "PAUSA, Cafetería":
+            - /url: proyecto.html?p=pausa
+          - link "SOMOS FANS, Tecnología LED":
+            - /url: proyecto.html?p=somos-fans
+          - link "SWAN, Pilates Studio":
+            - /url: proyecto.html?p=swan
+          - link "MOKA, Coffee & Bakery":
+            - /url: proyecto.html?p=moka
+          - link "GB ODONTOLOGÍA, Cada sonrisa cuenta una historia":
+            - /url: proyecto.html?p=gb-odontologia
+          - link "MORROW, Patisserie & Coffee":
+            - /url: proyecto.html?p=morrow
+          - link "SEVENTEEN17, Jewelry for a different world" [ref=f12e61]:
+            - /url: proyecto.html?p=seventeen17
+          - link "PAUSA, Cafetería" [ref=f12e62]:
+            - /url: proyecto.html?p=pausa
+      - heading "ALUNA, estudio gráfico. El registro de cómo las ideas se transforman." [level=1] [ref=f12e63]
+      - generic [aria-hidden]:
+        - paragraph:
+          - text: Toda marca
+          - emphasis: empieza
+          - text: como una idea.
+        - paragraph:
+          - text: Una idea
+          - emphasis: que
+          - text: explora.
+        - paragraph: Que evoluciona.
+        - paragraph:
+          - text: Que se
+          - emphasis: transforma.
+        - paragraph:
+          - text: Aluna
+          - emphasis: es el registro
+          - text: de ese viaje.
+      - generic [ref=f12e64]:
+        - generic [ref=f12e65]: Estudio gráficoBuenos Aires
+        - link "Bajar" [ref=f12e66]:
+          - /url: "#aluna"
+    - generic [ref=f12e69]:
+      - paragraph [ref=f12e70]:
+        - generic [ref=f12e71]: Acerca
+        - generic [ref=f12e73]: de
+        - generic [ref=f12e75]: Aluna
+      - paragraph [ref=f12e77]:
+        - generic [ref=f12e78]:
+          - generic [ref=f12e79]: Aluna
+          - generic: Pensamiento creativo
+        - generic [ref=f12e81]: es
+        - generic [ref=f12e84]: el
+        - generic [ref=f12e87]: espacio
+        - generic [ref=f12e90]: donde
+        - generic [ref=f12e93]: las
+        - generic [ref=f12e96]: ideas
+        - generic [ref=f12e99]: comienzan
+        - generic [ref=f12e102]: a
+        - generic [ref=f12e105]: tomar
+        - generic [ref=f12e108]:
+          - generic [ref=f12e109]: forma.
+          - generic: Exploración constante
+        - generic [ref=f12e111]: Una
+        - generic [ref=f12e114]: idea
+        - generic [ref=f12e117]: nace,
+        - generic [ref=f12e120]: explora,
+        - generic [ref=f12e123]:
+          - generic [ref=f12e124]: evoluciona
+          - generic: Diseño más humano
+        - generic [ref=f12e126]: "y"
+        - generic [ref=f12e129]: se
+        - generic [ref=f12e132]: convierte
+        - generic [ref=f12e135]: en
+        - generic [ref=f12e138]: identidad.
+    - generic [ref=f12e142]:
+      - generic [ref=f12e143]: DOH!
+      - generic [ref=f12e147]: MORROW
+      - generic [ref=f12e151]: THOR
+      - generic [ref=f12e155]: SWAN
+      - generic [ref=f12e159]: MǑCHÁ
+      - generic [ref=f12e163]: SEVENTEEN17
+      - generic [ref=f12e167]: MOKA
+      - generic [ref=f12e171]: PULP PARIS IX
+      - generic [ref=f12e175]: PAUSA
+      - generic [ref=f12e179]: NUA
+      - generic [ref=f12e183]: GB ODONTOLOGÍA
+      - generic [ref=f12e187]: SOMOS FANS
+      - generic [ref=f12e191]: SMART RIDER
+      - generic [ref=f12e195]: GULA
+      - generic [ref=f12e199]: TOTAL LOOK
+      - generic [ref=f12e203]: DOH!
+      - generic [ref=f12e207]: MORROW
+      - generic [ref=f12e211]: THOR
+      - generic [ref=f12e215]: SWAN
+      - generic [ref=f12e219]: MǑCHÁ
+      - generic [ref=f12e223]: SEVENTEEN17
+      - generic [ref=f12e227]: MOKA
+      - generic [ref=f12e231]: PULP PARIS IX
+      - generic [ref=f12e235]: PAUSA
+      - generic [ref=f12e239]: NUA
+      - generic [ref=f12e243]: GB ODONTOLOGÍA
+      - generic [ref=f12e247]: SOMOS FANS
+      - generic [ref=f12e251]: SMART RIDER
+      - generic [ref=f12e255]: GULA
+      - generic [ref=f12e259]: TOTAL LOOK
+    - generic [ref=f12e265]:
+      - generic [ref=f12e266]:
+        - heading "Servicios" [level=2] [ref=f12e267]
+        - paragraph [ref=f12e269]: Lo que hacemos para que una idea se convierta en marca.
+      - list [ref=f12e272]:
+        - listitem [ref=f12e273]:
+          - article [ref=f12e274]:
+            - generic [ref=f12e275]: "01"
+            - heading "Branding" [level=3] [ref=f12e276]
+            - paragraph [ref=f12e277]: Creamos identidades visuales que reflejan la esencia de cada marca, construyendo un universo gráfico único, coherente y reconocible.
+        - listitem [ref=f12e278]:
+          - article [ref=f12e279]:
+            - generic [ref=f12e280]: "02"
+            - heading "Redes sociales" [level=3] [ref=f12e281]
+            - paragraph [ref=f12e282]: Diseñamos y planificamos contenido visual que conecta con tu audiencia, comunica la personalidad de tu marca y fortalece su presencia digital.
+        - listitem [ref=f12e283]:
+          - article [ref=f12e284]:
+            - generic [ref=f12e285]: "03"
+            - heading "Naming" [level=3] [ref=f12e286]
+            - paragraph [ref=f12e287]: Desarrollamos nombres con concepto, personalidad y significado, pensados para transmitir la esencia de tu marca desde la primera palabra.
+        - listitem [ref=f12e288]:
+          - article [ref=f12e289]:
+            - generic [ref=f12e290]: "04"
+            - heading "Flyers" [level=3] [ref=f12e291]
+            - paragraph [ref=f12e292]: Diseñamos piezas gráficas creativas y atractivas para comunicar promociones, eventos, lanzamientos o información de manera clara y visual.
+        - listitem [ref=f12e293]:
+          - article [ref=f12e294]:
+            - generic [ref=f12e295]: "05"
+            - heading "Catálogos" [level=3] [ref=f12e296]
+            - paragraph [ref=f12e297]: Organizamos y diseñamos catálogos que presentan tus productos o servicios de forma estética, funcional y alineada con tu identidad.
+        - listitem [ref=f12e298]:
+          - article [ref=f12e299]:
+            - generic [ref=f12e300]: "06"
+            - heading "Edición de videos" [level=3] [ref=f12e301]
+            - paragraph [ref=f12e302]: Transformamos material audiovisual en contenido dinámico y atractivo, pensado para comunicar, conectar y destacar en plataformas digitales.
+    - generic [ref=f12e303]:
+      - generic [ref=f12e304]:
+        - heading "Proyectos destacados" [level=2] [ref=f12e305]
+        - link "Ver todos" [ref=f12e307]:
+          - /url: proyectos.html
+          - generic [ref=f12e308]:
+            - generic [ref=f12e309]: Ver todos
+            - generic [aria-hidden] [ref=f12e310]: Ver todos
+      - generic [ref=f12e311]:
+        - generic [ref=f12e312]:
+          - link "NUA, Skincare NUA — Skincare" [ref=f12e313]:
+            - /url: proyecto.html?p=nua
+            - img "NUA, Skincare" [ref=f12e314]
+            - generic [ref=f12e315]: NUA — Skincare
+          - link "PAUSA, Coffee Shop PAUSA — Coffee Shop" [ref=f12e317]:
+            - /url: proyecto.html?p=pausa
+            - img "PAUSA, Coffee Shop" [ref=f12e318]
+            - generic [ref=f12e319]: PAUSA — Coffee Shop
+          - link "PULP, Waffles & Fruits PULP — Waffles & Fruits" [ref=f12e321]:
+            - /url: proyecto.html?p=pulp-paris
+            - img "PULP, Waffles & Fruits" [ref=f12e322]
+            - generic [ref=f12e323]: PULP — Waffles & Fruits
+          - link "MOKA, Coffee & Bakery MOKA — Coffee & Bakery" [ref=f12e325]:
+            - /url: proyecto.html?p=moka
+            - img "MOKA, Coffee & Bakery" [ref=f12e326]
+            - generic [ref=f12e327]: MOKA — Coffee & Bakery
+          - link "SEVENTEEN17, Jewelry SEVENTEEN17 — Jewelry" [ref=f12e329]:
+            - /url: proyecto.html?p=seventeen17
+            - img "SEVENTEEN17, Jewelry" [ref=f12e330]
+            - generic [ref=f12e331]: SEVENTEEN17 — Jewelry
+          - link "NUA, Skincare NUA — Skincare" [ref=f12e333]:
+            - /url: proyecto.html?p=nua
+            - img "NUA, Skincare" [ref=f12e334]
+            - generic [ref=f12e335]: NUA — Skincare
+          - link "PAUSA, Coffee Shop PAUSA — Coffee Shop" [ref=f12e337]:
+            - /url: proyecto.html?p=pausa
+            - img "PAUSA, Coffee Shop" [ref=f12e338]
+            - generic [ref=f12e339]: PAUSA — Coffee Shop
+          - link "PULP, Waffles & Fruits PULP — Waffles & Fruits" [ref=f12e341]:
+            - /url: proyecto.html?p=pulp-paris
+            - img "PULP, Waffles & Fruits" [ref=f12e342]
+            - generic [ref=f12e343]: PULP — Waffles & Fruits
+          - link "MOKA, Coffee & Bakery MOKA — Coffee & Bakery" [ref=f12e345]:
+            - /url: proyecto.html?p=moka
+            - img "MOKA, Coffee & Bakery" [ref=f12e346]
+            - generic [ref=f12e347]: MOKA — Coffee & Bakery
+          - link "SEVENTEEN17, Jewelry SEVENTEEN17 — Jewelry" [ref=f12e349]:
+            - /url: proyecto.html?p=seventeen17
+            - img "SEVENTEEN17, Jewelry" [ref=f12e350]
+            - generic [ref=f12e351]: SEVENTEEN17 — Jewelry
+        - generic [ref=f12e353]:
+          - link "MǑCHÁ, Matcha MǑCHÁ — Matcha" [ref=f12e354]:
+            - /url: proyecto.html?p=mocha
+            - img "MǑCHÁ, Matcha" [ref=f12e355]
+            - generic [ref=f12e356]: MǑCHÁ — Matcha
+          - link "THOR, Pet Shop THOR — Pet Shop" [ref=f12e358]:
+            - /url: proyecto.html?p=thor
+            - img "THOR, Pet Shop" [ref=f12e359]
+            - generic [ref=f12e360]: THOR — Pet Shop
+          - link "MORROW, Patisserie & Coffee MORROW — Patisserie & Coffee" [ref=f12e362]:
+            - /url: proyecto.html?p=morrow
+            - img "MORROW, Patisserie & Coffee" [ref=f12e363]
+            - generic [ref=f12e364]: MORROW — Patisserie & Coffee
+          - link "DŌH!, Modern Cookie Lab DŌH! — Modern Cookie Lab" [ref=f12e366]:
+            - /url: proyecto.html?p=doh
+            - img "DŌH!, Modern Cookie Lab" [ref=f12e367]
+            - generic [ref=f12e368]: DŌH! — Modern Cookie Lab
+          - link "MǑCHÁ, Matcha MǑCHÁ — Matcha" [ref=f12e370]:
+            - /url: proyecto.html?p=mocha
+            - img "MǑCHÁ, Matcha" [ref=f12e371]
+            - generic [ref=f12e372]: MǑCHÁ — Matcha
+          - link "THOR, Pet Shop THOR — Pet Shop" [ref=f12e374]:
+            - /url: proyecto.html?p=thor
+            - img "THOR, Pet Shop" [ref=f12e375]
+            - generic [ref=f12e376]: THOR — Pet Shop
+          - link "MORROW, Patisserie & Coffee MORROW — Patisserie & Coffee" [ref=f12e378]:
+            - /url: proyecto.html?p=morrow
+            - img "MORROW, Patisserie & Coffee" [ref=f12e379]
+            - generic [ref=f12e380]: MORROW — Patisserie & Coffee
+          - link "DŌH!, Modern Cookie Lab DŌH! — Modern Cookie Lab" [ref=f12e382]:
+            - /url: proyecto.html?p=doh
+            - img "DŌH!, Modern Cookie Lab" [ref=f12e383]
+            - generic [ref=f12e384]: DŌH! — Modern Cookie Lab
+    - generic [ref=f12e386]:
+      - generic [ref=f12e387]:
+        - heading "Redes sociales" [level=2] [ref=f12e388]
+        - paragraph [ref=f12e390]: Publicaciones e historias diseñadas para que cada marca hable todos los días.
+      - paragraph [ref=f12e391]:
+        - generic [ref=f12e392]: Publicaciones
+      - generic [ref=f12e394]:
+        - figure "GB Odontología 1 / 9" [ref=f12e395]:
+          - button "Ver otra publicación de GB Odontología" [ref=f12e396]
+          - generic [ref=f12e397]:
+            - generic [ref=f12e398]: GB Odontología
+            - generic [ref=f12e399]: 1 / 9
+        - figure "Somos Fans 1 / 3" [ref=f12e400]:
+          - button "Ver otra publicación de Somos Fans" [ref=f12e401]
+          - generic [ref=f12e402]:
+            - generic [ref=f12e403]: Somos Fans
+            - generic [ref=f12e404]: 1 / 3
+        - figure "PULP 1 / 4" [ref=f12e405]:
+          - button "Ver otra publicación de PULP" [ref=f12e406]
+          - generic [ref=f12e407]:
+            - generic [ref=f12e408]: PULP
+            - generic [ref=f12e409]: 1 / 4
+        - figure "Smart Rider 1 / 5" [ref=f12e410]:
+          - button "Ver otra publicación de Smart Rider" [ref=f12e411]
+          - generic [ref=f12e412]:
+            - generic [ref=f12e413]: Smart Rider
+            - generic [ref=f12e414]: 1 / 5
+      - paragraph [ref=f12e415]:
+        - generic [ref=f12e416]: Historias
+      - generic [ref=f12e418]:
+        - figure "GB Odontología 1 / 4" [ref=f12e419]:
+          - button "Ver otra historia de GB Odontología" [ref=f12e420]
+          - generic [ref=f12e421]:
+            - generic [ref=f12e422]: GB Odontología
+            - generic [ref=f12e423]: 1 / 4
+        - figure "Smart Rider 1 / 3" [ref=f12e424]:
+          - button "Ver otra historia de Smart Rider" [ref=f12e425]
+          - generic [ref=f12e426]:
+            - generic [ref=f12e427]: Smart Rider
+            - generic [ref=f12e428]: 1 / 3
+    - generic [ref=f12e429]:
+      - generic [ref=f12e430]:
+        - heading "Videos" [level=2] [ref=f12e431]
+        - paragraph [ref=f12e433]: Reels y piezas en movimiento que cuentan la marca.
+      - generic [ref=f12e434]:
+        - button "Ver video Presentación" [ref=f12e435]:
+          - generic [ref=f12e440]:
+            - generic [ref=f12e441]: Presentación
+            - generic [ref=f12e442]: GB Odontología
+        - button "Ver video Prevención" [ref=f12e443]:
+          - generic [ref=f12e448]:
+            - generic [ref=f12e449]: Prevención
+            - generic [ref=f12e450]: GB Odontología
+        - button "Ver video Blanqueamiento" [ref=f12e451]:
+          - generic [ref=f12e456]:
+            - generic [ref=f12e457]: Blanqueamiento
+            - generic [ref=f12e458]: GB Odontología
+        - button "Ver video Turnos libres · Animación" [ref=f12e459]:
+          - generic [ref=f12e464]:
+            - generic [ref=f12e465]: Turnos libres · Animación
+            - generic [ref=f12e466]: GB Odontología
+        - button "Ver video Inauguración" [ref=f12e467]:
+          - generic [ref=f12e472]:
+            - generic [ref=f12e473]: Inauguración
+            - generic [ref=f12e474]: Total Look
+        - button "Ver video Invitación · Animación" [ref=f12e475]:
+          - generic [ref=f12e480]:
+            - generic [ref=f12e481]: Invitación · Animación
+            - generic [ref=f12e482]: Total Look
+        - button "Ver video Nuevos básicos" [ref=f12e483]:
+          - generic [ref=f12e488]:
+            - generic [ref=f12e489]: Nuevos básicos
+            - generic [ref=f12e490]: Total Look
+        - button "Ver video Save the date · Animación" [ref=f12e491]:
+          - generic [ref=f12e496]:
+            - generic [ref=f12e497]: Save the date · Animación
+            - generic [ref=f12e498]: Total Look
+    - generic [ref=f12e499]:
+      - heading "Testimonios" [level=2] [ref=f12e501]
+      - list [ref=f12e503]:
+        - listitem [ref=f12e504]:
+          - figure [ref=f12e505]:
+            - generic [ref=f12e508]:
+              - generic [aria-hidden] [ref=f12e509]: “
+              - blockquote [ref=f12e510]: I love it, thank you so much!
+              - generic [ref=f12e511]:
+                - generic [ref=f12e512]: Cliente
+                - generic [ref=f12e513]: PULP
+        - listitem [ref=f12e514]:
+          - figure [ref=f12e515]:
+            - generic [ref=f12e518]:
+              - generic [aria-hidden] [ref=f12e519]: “
+              - blockquote [ref=f12e520]: Agos, nos encantó el trabajo! De verdad superó las expectativas que teníamos y estamos muy felices. Estamos muy agradecidos con tu responsabilidad y profesionalismo, vamos a seguir trabajando juntos!
+              - generic [ref=f12e521]:
+                - generic [ref=f12e522]: Cliente
+                - generic [ref=f12e523]: Smart Rider
+        - listitem [ref=f12e524]:
+          - figure [ref=f12e525]:
+            - generic [ref=f12e528]:
+              - generic [aria-hidden] [ref=f12e529]: “
+              - blockquote [ref=f12e530]: Agos necesito volver a felicitarte por tu trabajo!
+              - generic [ref=f12e531]:
+                - generic [ref=f12e532]: Cliente
+                - generic [ref=f12e533]: Total Look
+        - listitem [ref=f12e534]:
+          - figure [ref=f12e535]:
+            - generic [ref=f12e538]:
+              - generic [aria-hidden] [ref=f12e539]: “
+              - blockquote [ref=f12e540]: Naaaaaa un espectáculo. Posta impresionante, no lo puedo creer.
+              - generic [ref=f12e541]:
+                - generic [ref=f12e542]: Cliente
+                - generic [ref=f12e543]: GB Odontología General
+    - generic [ref=f12e545]:
+      - paragraph [ref=f12e546]:
+        - generic [ref=f12e547]: ¿Tenés
+        - generic [ref=f12e549]: una
+        - generic [ref=f12e551]: idea?
+      - link "HABLEMOS" [ref=f12e553]:
+        - /url: "#contacto"
+      - paragraph [ref=f12e554]:
+        - generic [ref=f12e555]: Contame
+        - generic [ref=f12e557]: qué
+        - generic [ref=f12e559]: tenés
+        - generic [ref=f12e561]: en
+        - generic [ref=f12e563]: mente
+        - generic [ref=f12e565]: "y"
+        - generic [ref=f12e567]: la
+        - generic [ref=f12e569]: transformamos
+        - generic [ref=f12e571]: juntos.
+  - contentinfo [ref=f12e573]:
+    - generic [ref=f12e574]:
+      - generic [ref=f12e575]:
+        - paragraph [ref=f12e576]:
+          - generic [ref=f12e577]: El
+          - generic [ref=f12e579]: registro
+          - generic [ref=f12e581]: de
+          - generic [ref=f12e583]: cómo
+          - generic [ref=f12e585]: las
+          - generic [ref=f12e587]: ideas
+          - generic [ref=f12e589]: se
+          - generic [ref=f12e591]: transforman.
+        - link "Hablemos" [ref=f12e593]:
+          - /url: "#"
+          - generic [ref=f12e594]:
+            - generic [ref=f12e595]: Hablemos
+            - generic [aria-hidden] [ref=f12e596]: Hablemos
+      - navigation "Menú" [ref=f12e597]:
+        - paragraph [ref=f12e598]: Menú
+        - link "Proyectos" [ref=f12e599]:
+          - /url: proyectos.html
+        - link "Redes sociales" [ref=f12e600]:
+          - /url: "#redes"
+        - link "Servicios" [ref=f12e601]:
+          - /url: "#servicios"
+        - link "Aluna" [ref=f12e602]:
+          - /url: aluna.html
+      - generic [ref=f12e603]:
+        - paragraph [ref=f12e604]: Redes
+        - link "Instagram" [ref=f12e605]:
+          - /url: https://www.instagram.com/alunadg/
+        - link "Behance" [ref=f12e608]:
+          - /url: https://www.behance.net/agostinavidela3
+        - link "WhatsApp" [ref=f12e611]:
+          - /url: https://wa.me/5491134019321
+    - paragraph [ref=f12e615]: Buenos Aires,Argentina
+    - paragraph [ref=f12e616]: © 2026 Aluna — Estudio gráfico
+    - img "aluna" [ref=f12e618]
+    - paragraph [aria-hidden]: Pasá el mouse por el logo
+  - option "¿Qué estás buscando?" [selected]
+  - option "Branding"
+  - option "Redes sociales"
+  - option "Naming"
+  - option "Flyers"
+  - option "Catálogos"
+  - option "Edición de videos"
+  - option "Otro"

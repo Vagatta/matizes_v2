@@ -1,0 +1,10 @@
+[     108ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?keyboard-test=1:3320
+[     149ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[  655089ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?keyboard-test=1:3249
+[  655150ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[  674821ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?keyboard-test=1:3249
+[  674939ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 1156383ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?keyboard-test=1:3299
+[ 1156532ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 1173793ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?keyboard-test=1:3299
+[ 1173867ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1

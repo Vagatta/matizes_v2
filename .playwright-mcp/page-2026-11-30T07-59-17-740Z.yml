@@ -1,0 +1,160 @@
+- generic [active] [ref=f1e1]:
+  - banner [ref=f1e2]:
+    - button "Abrir navegación" [ref=f1e3] [cursor=pointer]
+    - link "Mat!zes, inicio" [ref=f1e6] [cursor=pointer]:
+      - /url: /
+      - img "Matizes" [ref=f1e7]
+    - generic [ref=f1e15]:
+      - link "Favoritos" [ref=f1e16] [cursor=pointer]:
+        - /url: /favoritos
+        - generic [ref=f1e19]: Guardados
+      - link "Bolsa" [ref=f1e20] [cursor=pointer]:
+        - /url: /carrito
+  - main [ref=f1e25]:
+    - region "La pausa sabe mejor." [ref=f1e26]:
+      - generic [ref=f1e27]:
+        - generic [ref=f1e28]:
+          - link "Mat!zes" [ref=f1e29] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=f1e30]
+          - paragraph [ref=f1e32]: Pastelería de autor · Valladolid
+          - heading "La pausa sabe mejor." [level=1] [ref=f1e33]
+          - paragraph [ref=f1e34]: Una carta para dejarse llevar, compartir algo rico y alargar un poco la sobremesa.
+          - link "Descubrir la carta" [ref=f1e35] [cursor=pointer]:
+            - /url: /menu
+        - figure "Una invitación a elegir sin prisa." [ref=f1e36]:
+          - img "Tarta de chocolate presentada en un plato" [ref=f1e37]
+          - generic [aria-hidden] [ref=f1e39]: Hechopara ti
+    - region "Pequeñas cosas, grandes pausas." [ref=f1e41]:
+      - generic [ref=f1e42]:
+        - paragraph [ref=f1e43]: Vitrina abierta
+        - heading "Pequeñas cosas, grandes pausas." [level=2] [ref=f1e44]
+        - paragraph [ref=f1e45]: Un paseo visual por el mundo de la pastelería y el café. Las fotos son editoriales; consulta la carta para conocer la oferta disponible.
+        - generic [ref=f1e46]:
+          - figure "Hojaldre dorado, una pausa lenta." [ref=f1e47]:
+            - img "Croissants recién horneados en una bandeja" [ref=f1e48]
+          - figure "Un mostrador para mirar de cerca." [ref=f1e50]:
+            - img "Selección de pastelería en una vitrina" [ref=f1e51]
+          - figure "Café, conversación y tiempo." [ref=f1e53]:
+            - img "Preparación de café en una barra" [ref=f1e54]
+    - generic [ref=f1e57]:
+      - generic [ref=f1e58]:
+        - generic [ref=f1e59]:
+          - paragraph [ref=f1e60]: Una primera elección
+          - heading "Del obrador a tu mesa." [level=2] [ref=f1e61]
+        - link "Ver toda la carta ↗" [ref=f1e62] [cursor=pointer]:
+          - /url: /menu
+      - generic [ref=f1e63]:
+        - article [ref=f1e64]:
+          - generic [aria-hidden] [ref=f1e65]: ✳
+          - generic [ref=f1e66]:
+            - link [ref=f1e67] [cursor=pointer]:
+              - /url: /productos/roll-canela
+              - heading "Roll de Canela" [level=3] [ref=f1e68]
+            - paragraph [ref=f1e69]: Viennoiserie
+          - generic [ref=f1e70]: 2,00 €
+          - generic [ref=f1e71]:
+            - button "Guardar Roll de Canela" [ref=f1e72] [cursor=pointer]
+            - button "Añadir Roll de Canela a la bolsa" [ref=f1e75] [cursor=pointer]
+        - article [ref=f1e79]:
+          - generic [aria-hidden] [ref=f1e80]: ✳
+          - generic [ref=f1e81]:
+            - link [ref=f1e82] [cursor=pointer]:
+              - /url: /productos/cheesecake-roll
+              - heading "Cheesecake Roll" [level=3] [ref=f1e83]
+            - paragraph [ref=f1e84]: Viennoiserie
+          - generic [ref=f1e85]: 3,50 €
+          - generic [ref=f1e86]:
+            - button "Guardar Cheesecake Roll" [ref=f1e87] [cursor=pointer]
+            - button "Añadir Cheesecake Roll a la bolsa" [ref=f1e90] [cursor=pointer]
+        - article [ref=f1e94]:
+          - generic [aria-hidden] [ref=f1e95]: ✳
+          - generic [ref=f1e96]:
+            - link [ref=f1e97] [cursor=pointer]:
+              - /url: /productos/tiramisu-roll
+              - heading "Tiramisú Roll" [level=3] [ref=f1e98]
+            - paragraph [ref=f1e99]: Viennoiserie
+          - generic [ref=f1e100]: 3,50 €
+          - generic [ref=f1e101]:
+            - button "Guardar Tiramisú Roll" [ref=f1e102] [cursor=pointer]
+            - button "Añadir Tiramisú Roll a la bolsa" [ref=f1e105] [cursor=pointer]
+        - article [ref=f1e109]:
+          - generic [aria-hidden] [ref=f1e110]: ✳
+          - generic [ref=f1e111]:
+            - link [ref=f1e112] [cursor=pointer]:
+              - /url: /productos/croissant-pequeno
+              - heading "Croissant Pequeño" [level=3] [ref=f1e113]
+            - paragraph [ref=f1e114]: Viennoiserie
+          - generic [ref=f1e115]: 1,50 €
+          - generic [ref=f1e116]:
+            - button "Guardar Croissant Pequeño" [ref=f1e117] [cursor=pointer]
+            - button "Añadir Croissant Pequeño a la bolsa" [ref=f1e120] [cursor=pointer]
+        - article [ref=f1e124]:
+          - generic [aria-hidden] [ref=f1e125]: ✳
+          - generic [ref=f1e126]:
+            - link [ref=f1e127] [cursor=pointer]:
+              - /url: /productos/croissant-mediano
+              - heading "Croissant Mediano" [level=3] [ref=f1e128]
+            - paragraph [ref=f1e129]: Viennoiserie
+          - generic [ref=f1e130]: 2,00 €
+          - generic [ref=f1e131]:
+            - button "Guardar Croissant Mediano" [ref=f1e132] [cursor=pointer]
+            - button "Añadir Croissant Mediano a la bolsa" [ref=f1e135] [cursor=pointer]
+    - generic [ref=f1e140]:
+      - generic [ref=f1e141]:
+        - paragraph [ref=f1e142]: Nos vemos en Valladolid
+        - heading "Hay sitio para una pausa." [level=2] [ref=f1e143]
+        - paragraph [ref=f1e144]: Pásate por Mat!zes, elige algo de la vitrina y acompáñalo con un café. También puedes escribirnos para consultar encargos.
+        - link "Cómo llegar" [ref=f1e145] [cursor=pointer]:
+          - /url: /contacto
+      - img "Barra de cafetería con una cafetera espresso" [ref=f1e146]
+    - generic [ref=f1e148]:
+      - paragraph [ref=f1e149]: Para celebrar
+      - heading "Un encargo a tu medida." [level=2] [ref=f1e150]
+      - paragraph [ref=f1e151]: Cuéntanos qué ocasión tienes en mente y consulta con el equipo las opciones disponibles.
+      - link "Consultar un encargo" [ref=f1e152] [cursor=pointer]:
+        - /url: /contacto
+  - contentinfo [ref=f1e153]:
+    - generic [ref=f1e154]:
+      - generic [ref=f1e155]:
+        - link "Mat!zes, inicio" [ref=f1e156] [cursor=pointer]:
+          - /url: /
+          - img "Matizes" [ref=f1e157]
+        - paragraph [ref=f1e165]: Una pausa dulce, en el centro de Valladolid.
+      - generic [ref=f1e166]:
+        - paragraph [ref=f1e167]: Sigue el antojo
+        - generic [ref=f1e168]:
+          - link "La carta" [ref=f1e169] [cursor=pointer]:
+            - /url: /menu
+          - link "Visítanos" [ref=f1e170] [cursor=pointer]:
+            - /url: /contacto
+          - link "Tu bolsa" [ref=f1e171] [cursor=pointer]:
+            - /url: /carrito
+      - generic [ref=f1e172]:
+        - paragraph [ref=f1e173]: Encuéntranos
+        - generic [ref=f1e174]:
+          - link "Calle Colón 6, Valladolid" [ref=f1e175] [cursor=pointer]:
+            - /url: https://maps.google.com/?q=Calle+Col%C3%B3n+6+Valladolid
+          - link "+34 627 781 893" [ref=f1e176] [cursor=pointer]:
+            - /url: tel:+34627781893
+    - generic [ref=f1e177]:
+      - generic [ref=f1e178]: © 2026 Mat!zes
+      - generic [ref=f1e179]:
+        - text: "Imágenes editoriales:"
+        - link "Rawpixel, CC0" [ref=f1e180] [cursor=pointer]:
+          - /url: https://www.rawpixel.com/image/5968565/freshly-baked-pastries
+        - text: ;
+        - link "Joanbanjo, CC BY-SA 4.0" [ref=f1e181] [cursor=pointer]:
+          - /url: https://commons.wikimedia.org/wiki/File:Croissants_d%27una_pastisseria_del_carrer_de_l%27arquebisbe_Mayoral,_Val%C3%A8ncia.jpg
+        - text: ;
+        - link "avlxyz, CC BY-SA 2.0" [ref=f1e182] [cursor=pointer]:
+          - /url: https://www.flickr.com/photos/10559879@N00/4105638342
+        - text: ;
+        - link "kurmanstaff, CC BY 2.0" [ref=f1e183] [cursor=pointer]:
+          - /url: https://www.flickr.com/photos/62558987@N07/11741396156
+        - text: .
+  - generic [ref=f1e186]:
+    - button "Menu" [ref=f1e187]
+    - button "Inspect" [ref=f1e193]
+    - button "Audit" [ref=f1e197]
+    - button "Settings" [ref=f1e202]

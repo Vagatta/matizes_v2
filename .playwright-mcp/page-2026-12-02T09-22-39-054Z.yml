@@ -1,0 +1,181 @@
+- generic [active] [ref=f3e1]:
+  - banner [ref=f3e2]:
+    - generic [ref=f3e3]:
+      - button "Abrir menú" [ref=f3e5] [cursor=pointer]
+      - link "Matizes — Inicio" [ref=f3e8] [cursor=pointer]:
+        - /url: /
+        - img "Matizes" [ref=f3e9]
+      - generic [ref=f3e11]:
+        - link "Favoritos" [ref=f3e12] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=f3e16] [cursor=pointer]:
+          - /url: /carrito
+  - generic [ref=f3e26]:
+    - paragraph [ref=f3e27]: Pedidos especiales y consultas
+    - heading [level=1] [ref=f3e28]:
+      - text: Hablemos de
+      - emphasis [ref=f3e29]: tu pedido
+    - paragraph [ref=f3e30]: Cuéntanos qué tienes en mente y te ayudaremos a darle forma.
+    - link "Cuéntanos tu idea" [ref=f3e31] [cursor=pointer]:
+      - /url: "#contact-form"
+      - text: Cuéntanos tu idea
+      - img [aria-hidden] [ref=f3e33]: 
+  - generic [ref=f3e37]:
+    - generic [ref=f3e38]:
+      - heading [level=2] [ref=f3e39]:
+        - text: Hablemos de
+        - emphasis [ref=f3e40]: tu idea
+      - paragraph [ref=f3e41]: Cuéntanos la ocasión, la fecha y qué tienes en mente. Con esos detalles podremos orientarte mejor.
+      - generic [ref=f3e42]:
+        - generic [ref=f3e43]:
+          - generic [ref=f3e44]:
+            - generic [ref=f3e45]: Nombre *
+            - textbox "Nombre" [ref=f3e46]:
+              - /placeholder: Tu nombre…
+          - generic [ref=f3e47]:
+            - generic [ref=f3e48]: Apellidos *
+            - textbox "Apellidos" [ref=f3e49]:
+              - /placeholder: Tus apellidos…
+        - generic [ref=f3e50]:
+          - generic [ref=f3e51]:
+            - generic [ref=f3e52]: Correo electrónico *
+            - textbox "Correo electrónico" [ref=f3e53]:
+              - /placeholder: nombre@correo.com…
+          - generic [ref=f3e54]:
+            - generic [ref=f3e55]: Teléfono (opcional)
+            - textbox "Teléfono (opcional)" [ref=f3e56]:
+              - /placeholder: +34 600 000 000…
+        - generic [ref=f3e57]:
+          - generic [ref=f3e58]: ¿En qué podemos ayudarte?
+          - combobox "¿En qué podemos ayudarte?" [ref=f3e59]:
+            - option "Selecciona una opción" [selected]
+            - option "Pedido especial"
+            - option "Evento o boda"
+            - option "Consulta general"
+            - option "Colaboración"
+            - option "Otro"
+        - generic [ref=f3e60]:
+          - generic [ref=f3e61]: Fecha del evento (si la sabes)
+          - textbox "Fecha del evento (si la sabes)" [ref=f3e62]
+        - generic [ref=f3e63]:
+          - generic [ref=f3e64]: Cuéntanos un poco más *
+          - textbox "Cuéntanos un poco más" [ref=f3e65]:
+            - /placeholder: La ocasión, el número de personas, sabores que te gustan…
+        - generic [ref=f3e66]:
+          - checkbox "Acepto el Aviso de Privacidad y autorizo el uso de mis datos para responder a mi consulta." [ref=f3e67]
+          - generic [ref=f3e68]:
+            - text: Acepto el
+            - link "Aviso de Privacidad" [ref=f3e69] [cursor=pointer]:
+              - /url: "#"
+            - text: y autorizo el uso de mis datos para responder a mi consulta.
+        - button "Enviar consulta" [ref=f3e70] [cursor=pointer]:
+          - text: Enviar consulta
+          - generic [aria-hidden] [ref=f3e71]: ↗
+    - generic [ref=f3e72]:
+      - complementary [ref=f3e73]:
+        - generic [ref=f3e74]:
+          - heading [level=3] [ref=f3e75]:
+            - text: ¿Prefieres
+            - emphasis [ref=f3e76]: WhatsApp
+            - text: "?"
+          - paragraph [ref=f3e77]: Escríbenos directamente y cuéntanos qué necesitas. Te ayudamos a valorar tu pedido.
+        - generic [ref=f3e78]:
+          - link "Iniciar conversación" [ref=f3e79] [cursor=pointer]:
+            - /url: https://wa.me/34627781893
+            - img [aria-hidden] [ref=f3e81]: 
+            - text: Iniciar conversación
+          - generic [ref=f3e83]:
+            - link "Calle Colón, 6 · Valladolid" [ref=f3e84] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Calle+Col%C3%B3n+6,+Valladolid
+            - link "627 781 893" [ref=f3e85] [cursor=pointer]:
+              - /url: tel:+34627781893
+      - region "Antes de hacer tu pedido" [ref=f3e86]:
+        - paragraph [ref=f3e87]: Preguntas frecuentes
+        - heading [level=2] [ref=f3e88]:
+          - text: Antes de hacer tu
+          - emphasis [ref=f3e89]: pedido
+        - paragraph [ref=f3e90]: Aquí tienes algunas respuestas útiles. Si tu pregunta es más concreta, cuéntanosla directamente.
+        - generic [ref=f3e91]:
+          - group [ref=f3e92]:
+            - generic "¿Con cuánto tiempo debo hacer mi pedido especial?" [ref=f3e93] [cursor=pointer]
+          - group [ref=f3e97]:
+            - generic "¿Hacen entregas a domicilio?" [ref=f3e98] [cursor=pointer]
+          - group [ref=f3e102]:
+            - generic "¿Tienen opciones para personas con alergias?" [ref=f3e103] [cursor=pointer]
+          - group [ref=f3e107]:
+            - generic "¿Puedo personalizar el diseño de mi pastel?" [ref=f3e108] [cursor=pointer]
+          - group [ref=f3e112]:
+            - generic "¿Cuándo sabré el precio de mi pedido?" [ref=f3e113] [cursor=pointer]
+  - contentinfo [ref=f3e117]:
+    - generic [ref=f3e118]:
+      - generic [ref=f3e119]:
+        - generic [ref=f3e120]:
+          - link "Matizes" [ref=f3e121] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=f3e122]
+          - paragraph [ref=f3e130]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=f3e131]:
+            - link "Instagram de Matizes" [ref=f3e132] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f3e134]: 
+            - link "Facebook de Matizes" [ref=f3e136] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f3e138]: 
+            - link "TikTok de Matizes" [ref=f3e140] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f3e142]: 
+            - link "WhatsApp de Matizes" [ref=f3e144] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - img [aria-hidden] [ref=f3e146]: 
+        - generic [ref=f3e148]:
+          - heading "Navegación" [level=4] [ref=f3e149]
+          - list [ref=f3e150]:
+            - listitem [ref=f3e151]:
+              - link "Inicio" [ref=f3e152] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f3e153]:
+              - link "Menú" [ref=f3e154] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=f3e155]:
+              - link "Nosotras" [ref=f3e156] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=f3e157]:
+              - link "Blog" [ref=f3e158] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f3e159]:
+              - link "Contacto" [ref=f3e160] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=f3e161]:
+              - link "Carrito" [ref=f3e162] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=f3e163]:
+          - heading "Contacto" [level=4] [ref=f3e164]
+          - list [ref=f3e165]:
+            - listitem [ref=f3e166]:
+              - img [aria-hidden] [ref=f3e168]: 
+              - generic [ref=f3e170]: Calle Colón, 6 · Valladolid
+            - listitem [ref=f3e171]:
+              - img [aria-hidden] [ref=f3e173]: 
+              - link "627 781 893" [ref=f3e175] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=f3e176]:
+              - img [aria-hidden] [ref=f3e178]: 
+              - link "Escríbenos" [ref=f3e180] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=f3e181]:
+        - paragraph [ref=f3e182]:
+          - text: © 2026
+          - img "Matizes" [ref=f3e183]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=f3e191]:
+          - link "Política de Privacidad (próximamente)" [ref=f3e192] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=f3e193] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal
+  - generic [ref=f3e196]:
+    - button "Menu" [ref=f3e197]
+    - button "Inspect" [ref=f3e203]
+    - button "Audit" [ref=f3e207]
+    - button "Settings" [ref=f3e212]

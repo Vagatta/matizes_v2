@@ -1,0 +1,2122 @@
+{
+ "url": "http://localhost:4321/contacto",
+ "at": "2026-11-25T08:48:22.499Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.31,
+    0.15,
+    0.72,
+    0.75
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 10,
+    "transitions": 2,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 2739,
+     "screens": 3,
+     "words": 246,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 19,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "M",
+     "words": 1,
+     "chars": 1,
+     "lines": 1,
+     "size": 259.2,
+     "vw": 18,
+     "font": "Cormorant Garamond",
+     "weight": 400,
+     "tracking": 0,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "right",
+     "widthRatio": 0.38,
+     "top": 80,
+     "tag": "div",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cuéntanos qué tienes en mente",
+     "words": 5,
+     "lines": 2,
+     "size": 72,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "M",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 259.2,
+      "vw": 18,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.38,
+      "top": 80,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.53,
+      "top": 213,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "M",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 240,
+      "vw": 16.7,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.12,
+      "top": 685,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "Hablemos de tu idea",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.47,
+      "top": 758,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "También estamos al otro lado de WhatsApp",
+      "words": 7,
+      "chars": 40,
+      "lines": 3,
+      "size": 36,
+      "vw": 2.5,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.19,
+      "top": 801,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Antes de hacer tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.25,
+      "top": 1889,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 6,
+     "maxLines": 3,
+     "over2Lines": 1,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      16,
+      18,
+      36,
+      48,
+      72,
+      240,
+      259
+     ],
+     "sizeCount": 10,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 7.1
+     },
+     "measureChars": 84,
+     "max": {
+      "size": 259.2,
+      "vw": 18,
+      "font": "Cormorant Garamond",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.048,
+     "microSamples": [
+      "Pedidos · celebraciones · consultas",
+      "Pedidos personalizados",
+      "¿Lo hablamos?",
+      "Resolvemos tus dudas",
+      "Navegación",
+      "Contacto"
+     ],
+     "upperShare": 0.08,
+     "centerShare": 0.01,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Pedidos · celebraciones · consultas",
+      "above": "Cuéntanos qué tienes en mente",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 176
+     },
+     {
+      "text": "Pedidos personalizados",
+      "above": "Hablemos de tu idea",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 725
+     },
+     {
+      "text": "¿Lo hablamos?",
+      "above": "También estamos al otro lado de WhatsApp",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 765
+     },
+     {
+      "text": "Resolvemos tus dudas",
+      "above": "Antes de hacer tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 1857
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#820057",
+       "top": 80,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#faf8f4",
+       "top": 629,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 2278,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4b5563",
+       "share": 0.53
+      },
+      {
+       "color": "#820057",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.15
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.07
+      },
+      {
+       "color": "#9ca3af",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Pedidos personalizados",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "tu idea",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 48,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Resolvemos tus dudas",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "pedido",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 48,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "© 2026 Pastelería Fina. Todos los derech",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      },
+      {
+       "text": "Política de Privacidad",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 3,
+     "heroLabels": [
+      "CUÉNTANOS TU IDEA ↓"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 8,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 1440px",
+      "div.pointer-events-none.absolute 547px",
+      "details.faq-item.border-b 673px",
+      "details.faq-item.border-b 673px",
+      "details.faq-item.border-b 673px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 8,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 2739,
+    "margins": {
+     "left": 120,
+     "right": 156
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 80,
+      "height": 549,
+      "words": 35,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Cuéntanos qué",
+       "size": 72,
+       "tag": "h1"
+      },
+      "left": 120,
+      "right": 758,
+      "textLeft": 120,
+      "textRight": 758,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact-form.scroll-mt-24.bg-cream",
+      "tag": "section",
+      "top": 629,
+      "height": 1132,
+      "words": 98,
+      "media": 0,
+      "middle": 209,
+      "heading": {
+       "text": "Hablemos de",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 161,
+      "textLeft": 120,
+      "textRight": 161,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-16.lg:py-24",
+      "tag": "section",
+      "top": 1761,
+      "height": 517,
+      "words": 189,
+      "media": 0,
+      "middle": 175,
+      "heading": {
+       "text": "Antes de hacer tu",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 156,
+      "textLeft": 120,
+      "textRight": 156,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 2278,
+      "height": 461,
+      "words": 38,
+      "media": 0,
+      "middle": 240,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 120,
+      "textRight": 120,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "size": 72,
+      "top": 213,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 120,
+      "n": 8
+     },
+     {
+      "x": 647,
+      "n": 5
+     },
+     {
+      "x": 1003,
+      "n": 3
+     },
+     {
+      "x": 375,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.33,
+    "voidBox": {
+     "x": 720,
+     "y": 120,
+     "w": 720,
+     "h": 600
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 4,
+   "filled": [
+    0.27,
+    0.32,
+    0.59,
+    0.79
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 10,
+    "transitions": 2,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 3277,
+     "screens": 3.2,
+     "words": 240,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 19,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Cuéntanos qué tienes en mente",
+     "words": 5,
+     "chars": 29,
+     "lines": 2,
+     "size": 60,
+     "vw": 7.8,
+     "font": "Cormorant Garamond",
+     "weight": 300,
+     "tracking": 0,
+     "leading": 1,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 165,
+     "mixedFonts": [
+      "Cormorant Garamond",
+      "Cormorant Garamond italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cuéntanos qué tienes en mente",
+     "words": 5,
+     "lines": 2,
+     "size": 60,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 60,
+      "vw": 7.8,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 165,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Hablemos de tu idea",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 618,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 240,
+      "vw": 31.3,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.23,
+      "top": 1530,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "También estamos al otro lado de WhatsApp",
+      "words": 7,
+      "chars": 40,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 1646,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Antes de hacer tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 2094,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      16,
+      36,
+      60,
+      240
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 10.1
+     },
+     "measureChars": 84,
+     "max": {
+      "size": 240,
+      "vw": 31.3,
+      "font": "Cormorant Garamond",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.049,
+     "microSamples": [
+      "Pedidos · celebraciones · consultas",
+      "Pedidos personalizados",
+      "¿Lo hablamos?",
+      "Resolvemos tus dudas",
+      "Navegación",
+      "Contacto"
+     ],
+     "upperShare": 0.07,
+     "centerShare": 0.01,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Pedidos · celebraciones · consultas",
+      "above": "Cuéntanos qué tienes en mente",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 128
+     },
+     {
+      "text": "Pedidos personalizados",
+      "above": "Hablemos de tu idea",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 585
+     },
+     {
+      "text": "¿Lo hablamos?",
+      "above": "También estamos al otro lado de WhatsApp",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1610
+     },
+     {
+      "text": "Resolvemos tus dudas",
+      "above": "Antes de hacer tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 2062
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#820057",
+       "top": 64,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#faf8f4",
+       "top": 521,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 2720,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4b5563",
+       "share": 0.52
+      },
+      {
+       "color": "#820057",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.15
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.07
+      },
+      {
+       "color": "#9ca3af",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Pedidos personalizados",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "tu idea",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Resolvemos tus dudas",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "pedido",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "© 2026 Pastelería Fina. Todos los derech",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      },
+      {
+       "text": "Política de Privacidad",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 3,
+     "heroLabels": [
+      "CUÉNTANOS TU IDEA ↓"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 768px",
+      "details.faq-item.border-b 720px",
+      "details.faq-item.border-b 720px",
+      "details.faq-item.border-b 720px",
+      "details.faq-item.border-b 720px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 brands",
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 3277,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 64,
+      "height": 457,
+      "words": 35,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Cuéntanos qué",
+       "size": 60,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 210,
+      "textLeft": 24,
+      "textRight": 210,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact-form.scroll-mt-24.bg-cream",
+      "tag": "section",
+      "top": 521,
+      "height": 1477,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Hablemos de",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-16.lg:py-24",
+      "tag": "section",
+      "top": 1998,
+      "height": 723,
+      "words": 189,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Antes de hacer tu",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 106,
+      "textLeft": 24,
+      "textRight": 106,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 2720,
+      "height": 557,
+      "words": 38,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "size": 60,
+      "top": 165,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 12
+     },
+     {
+      "x": 64,
+      "n": 2
+     },
+     {
+      "x": 215,
+      "n": 1
+     },
+     {
+      "x": 244,
+      "n": 1
+     },
+     {
+      "x": 278,
+      "n": 1
+     },
+     {
+      "x": 526,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 5,
+   "filled": [
+    0.52,
+    0.33,
+    0.73,
+    0.71,
+    0.96
+   ],
+   "motion": {
+    "elements": 12,
+    "css": 10,
+    "transitions": 2,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 4019,
+     "screens": 4.8,
+     "words": 240,
+     "img": 0,
+     "video": 0,
+     "canvas": 0,
+     "svg": 19,
+     "sections": 3,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 0,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Cuéntanos qué tienes en mente",
+     "words": 5,
+     "chars": 29,
+     "lines": 2,
+     "size": 48,
+     "vw": 12.3,
+     "font": "Cormorant Garamond",
+     "weight": 300,
+     "tracking": 0,
+     "leading": 0.98,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.88,
+     "top": 165,
+     "mixedFonts": [
+      "Cormorant Garamond",
+      "Cormorant Garamond italic"
+     ],
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Cuéntanos qué tienes en mente",
+     "words": 5,
+     "lines": 2,
+     "size": 48,
+     "font": "Cormorant Garamond"
+    },
+    "headings": [
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "words": 5,
+      "chars": 29,
+      "lines": 2,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 0.98,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 165,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Hablemos de tu idea",
+      "words": 4,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 686,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "M",
+      "words": 1,
+      "chars": 1,
+      "lines": 1,
+      "size": 240,
+      "vw": 61.5,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.45,
+      "top": 1827,
+      "tag": "div",
+      "kind": "heading"
+     },
+     {
+      "text": "También estamos al otro lado de WhatsApp",
+      "words": 7,
+      "chars": 40,
+      "lines": 2,
+      "size": 30,
+      "vw": 7.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 1935,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Antes de hacer tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.25,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2483,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 5,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 4
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.95,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.05,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      11,
+      12,
+      14,
+      16,
+      30,
+      36,
+      48,
+      240
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 16,
+      "leading": 1.63,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 10.1
+     },
+     "measureChars": 43,
+     "max": {
+      "size": 240,
+      "vw": 61.5,
+      "font": "Cormorant Garamond",
+      "text": "M"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 6,
+     "microLabelShare": 0.049,
+     "microSamples": [
+      "Pedidos · celebraciones · consultas",
+      "Pedidos personalizados",
+      "¿Lo hablamos?",
+      "Resolvemos tus dudas",
+      "Navegación",
+      "Contacto"
+     ],
+     "upperShare": 0.07,
+     "centerShare": 0.01,
+     "smallText": 6
+    },
+    "eyebrows": [
+     {
+      "text": "Pedidos · celebraciones · consultas",
+      "above": "Cuéntanos qué tienes en mente",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 128
+     },
+     {
+      "text": "Pedidos personalizados",
+      "above": "Hablemos de tu idea",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 653
+     },
+     {
+      "text": "¿Lo hablamos?",
+      "above": "También estamos al otro lado de WhatsApp",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 12,
+      "top": 1899
+     },
+     {
+      "text": "Resolvemos tus dudas",
+      "above": "Antes de hacer tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 2450
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#820057",
+       "top": 64,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#faf8f4",
+       "top": 589,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 3207,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4b5563",
+       "share": 0.52
+      },
+      {
+       "color": "#820057",
+       "share": 0.18
+      },
+      {
+       "color": "#ffffff",
+       "share": 0.15
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.07
+      },
+      {
+       "color": "#9ca3af",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Pedidos personalizados",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "tu idea",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Resolvemos tus dudas",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "pedido",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "© 2026 Pastelería Fina. Todos los derech",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      },
+      {
+       "text": "Política de Privacidad",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#4b5563",
+       "bg": "#111827"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 3,
+     "inHero": 1,
+     "radius": 0,
+     "height": 56,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 3,
+     "heroLabels": [
+      "CUÉNTANOS TU IDEA ↓"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 390px",
+      "details.faq-item.border-b 342px",
+      "details.faq-item.border-b 342px",
+      "details.faq-item.border-b 342px",
+      "details.faq-item.border-b 342px"
+     ],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 0,
+     "boxRadius": 0,
+     "squareMedia": 0,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 brands",
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 4019,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section.relative.overflow-hidden",
+      "tag": "section",
+      "top": 64,
+      "height": 525,
+      "words": 35,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Cuéntanos qué",
+       "size": 48,
+       "tag": "h1"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact-form.scroll-mt-24.bg-cream",
+      "tag": "section",
+      "top": 589,
+      "height": 1797,
+      "words": 98,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Hablemos de",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 42,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section.py-16.lg:py-24",
+      "tag": "section",
+      "top": 2386,
+      "height": 821,
+      "words": 171,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Antes de hacer tu",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 30,
+      "textLeft": 24,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 3207,
+      "height": 812,
+      "words": 38,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 24,
+      "right": 61,
+      "textLeft": 24,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Cuéntanos qué tienes en mente",
+      "size": 48,
+      "top": 165,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 12
+     },
+     {
+      "x": 56,
+      "n": 2
+     },
+     {
+      "x": 200,
+      "n": 2
+     },
+     {
+      "x": 215,
+      "n": 1
+     },
+     {
+      "x": 278,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 18,
+    "bodySize": 16,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "FAIL",
+   "id": "headline-lines",
+   "width": 1440,
+   "message": "1 headline(s) wrap past two lines at 1440px: \"También estamos al otro lado de WhatsApp\" → 3 lines (7 words, 36px)",
+   "fix": "Cut words first (a headline is a title, not a sentence). Then give it a wider measure. Lower the size only as a last resort and never below the scale you chose. A real statement paragraph belongs in a <p> or <blockquote> at 36px or less."
+  },
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "4 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "4 eyebrow/kicker label(s) above headings: \"Pedidos · celebraciones · consultas\" above \"Cuéntanos qué tienes en mente\"; \"Pedidos personalizados\" above \"Hablemos de tu idea\"; \"¿Lo hablamos?\" above \"También estamos al otro lado de WhatsApp\"; \"Resolvemos tus dudas\" above \"Antes de hacer tu pedido\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "6 tiny uppercase letter-spaced labels (e.g. \"Pedidos · celebraciones · consultas\", \"Pedidos personalizados\", \"¿Lo hablamos?\", \"Resolvemos tus dudas\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "8 thin rule(s)/divider line(s): header#header.fixed.top-0 1440px | div.pointer-events-none.absolute 547px | details.faq-item.border-b 673px | details.faq-item.border-b 673px",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf8f4, section #faf8f4).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"Pedidos personalizados\" 2.2:1 (#c9a84c on #faf8f4); \"tu idea\" 2.2:1 (#c9a84c on #faf8f4); \"Resolvemos tus dudas\" 2.2:1 (#c9a84c on #faf8f4); \"pedido\" 2.2:1 (#c9a84c on #faf8f4)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "10 different font sizes (11, 12, 14, 16, 18, 36, 48, 72, 240, 259).",
+   "fix": "A page needs about five: display, heading, lead, body, small."
+  },
+  {
+   "level": "FAIL",
+   "id": "few-pictures",
+   "width": 1440,
+   "message": "Only 0 picture(s) on the page (0 photographs, footage or raster images, 0 interface fragments). Drawings in SVG do not count.",
+   "fix": "Find real pictures of the subject's world with scripts/assets.mjs (photographs, archival images, maps, engravings, footage), download them to assets/ and give them room: a hero picture, one per section that has a subject, a full-width band. At least four, usually six to twelve."
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "6 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "dev-server",
+   "width": 1440,
+   "message": "This page is served by a development server (Vite, webpack or Next in dev mode).",
+   "fix": "Run the last gate on the production build too (vite build && vite preview, next build && next start, or the built index.html): minifiers and bundlers change the CSS a visitor receives.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "late-title",
+   "width": 1440,
+   "message": "The title is not readable 1.2s after the page loaded (something lies over it).",
+   "fix": "Put the headline in the HTML, painted on the first frame; the load sequence only adds arrival and is settled by 1.2s (references/motion.md, \"Load sequence in 1.2 seconds\"). No preloader, no gate, no waiting for the load event.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "off-centre",
+   "width": 1440,
+   "message": "The margins differ: 120px on the left, 156px on the right, at 1440px.",
+   "fix": "Put the navigation and the content on one pair of margins; check for padding on one side only, a scrollbar gutter, or a header on another inset than the page."
+  },
+  {
+   "level": "WARN",
+   "id": "hero-void",
+   "width": 1440,
+   "message": "33% of the first screen is one empty block (720×600px at 720,120).",
+   "fix": "Place the void on purpose or fill it: move the picture, the film or one fact into it, grow the headline to meet it, or shrink the screen to its content. A void reads as placed only when something closes it on the far side and it is the screen's one rest."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"Cuéntanos qué tienes en mente\" (screen 1, 100% hidden); \"Hablemos de tu idea\" (screen 1, 100% hidden); \"También estamos al otro lado de WhatsApp\" (screen 1, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "still-page",
+   "width": 1440,
+   "message": "Little motion: 12 element(s) moved while the page loaded and scrolled.",
+   "fix": "Give every section an entrance for its parts (not one fade of the whole block) and add one moving picture: a looping clip or a slow move on a photograph."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\desktop-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\tablet-page-01.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\contact\\inspect\\mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+- generic [ref=e1]:
+  - dialog "Entrada a Mat!zes" [active] [ref=e2]:
+    - generic [ref=e5]:
+      - paragraph [ref=e6]: Pastelería de autor / Valladolid
+      - img "Matizes — No es repostería. Es vicío" [ref=e8]:
+        - generic [ref=e9]: No es repostería. Es vicío
+      - button "Entrar" [ref=e20] [cursor=pointer]
+  - banner [ref=e25]:
+    - generic [ref=e26]:
+      - navigation [ref=e27]:
+        - link "Inicio" [ref=e28] [cursor=pointer]:
+          - /url: /
+        - link "Menú" [ref=e29] [cursor=pointer]:
+          - /url: /menu
+        - link "Nosotras" [ref=e30] [cursor=pointer]:
+          - /url: /nosotras
+        - link "Favoritos" [ref=e31] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Blog" [ref=e32] [cursor=pointer]:
+          - /url: /blog
+        - link "Contacto" [ref=e33] [cursor=pointer]:
+          - /url: /contacto
+      - generic [ref=e34]:
+        - link "Favoritos" [ref=e35] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=e39] [cursor=pointer]:
+          - /url: /carrito
+  - generic [ref=e49]:
+    - paragraph [ref=e50]: Pedidos especiales y consultas
+    - heading [level=1] [ref=e51]:
+      - text: Hablemos de
+      - emphasis [ref=e52]: tu pedido
+    - paragraph [ref=e54]: Cuéntanos qué tienes en mente y te ayudaremos a darle forma.
+    - link "Cuéntanos tu idea" [ref=e55] [cursor=pointer]:
+      - /url: "#contact-form"
+      - text: Cuéntanos tu idea
+      - img [aria-hidden] [ref=e57]: 
+  - generic [ref=e61]:
+    - generic [ref=e62]:
+      - heading [level=2] [ref=e63]:
+        - text: Hablemos de
+        - emphasis [ref=e64]: tu idea
+      - paragraph [ref=e65]: Cuéntanos la ocasión, la fecha y qué tienes en mente. Con esos detalles podremos orientarte mejor.
+      - generic [ref=e66]:
+        - generic [ref=e67]:
+          - generic [ref=e68]:
+            - generic [ref=e69]: Nombre *
+            - textbox "Nombre" [ref=e70]:
+              - /placeholder: Tu nombre…
+          - generic [ref=e71]:
+            - generic [ref=e72]: Apellidos *
+            - textbox "Apellidos" [ref=e73]:
+              - /placeholder: Tus apellidos…
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - generic [ref=e76]: Correo electrónico *
+            - textbox "Correo electrónico" [ref=e77]:
+              - /placeholder: nombre@correo.com…
+          - generic [ref=e78]:
+            - generic [ref=e79]: Teléfono (opcional)
+            - textbox "Teléfono (opcional)" [ref=e80]:
+              - /placeholder: +34 600 000 000…
+        - generic [ref=e81]:
+          - generic [ref=e82]: ¿En qué podemos ayudarte?
+          - combobox "¿En qué podemos ayudarte?" [ref=e83]:
+            - option "Selecciona una opción" [selected]
+            - option "Pedido especial"
+            - option "Evento o boda"
+            - option "Consulta general"
+            - option "Colaboración"
+            - option "Otro"
+        - generic [ref=e84]:
+          - generic [ref=e85]: Fecha del evento (si la sabes)
+          - textbox "Fecha del evento (si la sabes)" [ref=e86]
+        - generic [ref=e87]:
+          - generic [ref=e88]: Cuéntanos un poco más *
+          - textbox "Cuéntanos un poco más" [ref=e89]:
+            - /placeholder: La ocasión, el número de personas, sabores que te gustan…
+        - generic [ref=e90]:
+          - checkbox "Acepto el Aviso de Privacidad y autorizo el uso de mis datos para responder a mi consulta." [ref=e91]
+          - generic [ref=e92]:
+            - text: Acepto el
+            - link "Aviso de Privacidad" [ref=e93] [cursor=pointer]:
+              - /url: "#"
+            - text: y autorizo el uso de mis datos para responder a mi consulta.
+        - button "Enviar consulta" [ref=e94] [cursor=pointer]:
+          - text: Enviar consulta
+          - generic [aria-hidden] [ref=e95]: ↗
+    - generic [ref=e96]:
+      - complementary [ref=e97]:
+        - generic [ref=e98]:
+          - heading [level=3] [ref=e99]:
+            - text: ¿Prefieres
+            - emphasis [ref=e100]: WhatsApp
+            - text: "?"
+          - paragraph [ref=e101]: Escríbenos directamente y cuéntanos qué necesitas. Te ayudamos a valorar tu pedido.
+        - generic [ref=e102]:
+          - link "Iniciar conversación" [ref=e103] [cursor=pointer]:
+            - /url: https://wa.me/34627781893
+            - img [aria-hidden] [ref=e105]: 
+            - text: Iniciar conversación
+          - generic [ref=e107]:
+            - link "Calle Colón, 6 · Valladolid" [ref=e108] [cursor=pointer]:
+              - /url: https://maps.google.com/?q=Calle+Col%C3%B3n+6,+Valladolid
+            - link "627 781 893" [ref=e109] [cursor=pointer]:
+              - /url: tel:+34627781893
+      - region "Antes de hacer tu pedido" [ref=e110]:
+        - paragraph [ref=e111]: Preguntas frecuentes
+        - heading [level=2] [ref=e112]:
+          - text: Antes de hacer tu
+          - emphasis [ref=e113]: pedido
+        - paragraph [ref=e114]: Aquí tienes algunas respuestas útiles. Si tu pregunta es más concreta, cuéntanosla directamente.
+        - link "Ir al formulario" [ref=e115] [cursor=pointer]:
+          - /url: "#contact-form"
+          - text: Ir al formulario
+          - generic [aria-hidden] [ref=e116]: ↗
+        - generic [ref=e117]:
+          - group [ref=e118]:
+            - generic "¿Con cuánto tiempo debo hacer mi pedido especial?" [ref=e119] [cursor=pointer]
+          - group [ref=e123]:
+            - generic "¿Hacen entregas a domicilio?" [ref=e124] [cursor=pointer]
+          - group [ref=e128]:
+            - generic "¿Tienen opciones para personas con alergias?" [ref=e129] [cursor=pointer]
+          - group [ref=e133]:
+            - generic "¿Puedo personalizar el diseño de mi pastel?" [ref=e134] [cursor=pointer]
+          - group [ref=e138]:
+            - generic "¿Cuándo sabré el precio de mi pedido?" [ref=e139] [cursor=pointer]
+  - contentinfo [ref=e143]:
+    - generic [ref=e144]:
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - link "Matizes" [ref=e147] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=e148]
+          - paragraph [ref=e156]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=e157]:
+            - link "Instagram de Matizes" [ref=e158] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=e160]: 
+            - link "Facebook de Matizes" [ref=e162] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=e164]: 
+            - link "TikTok de Matizes" [ref=e166] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=e168]: 
+            - link "WhatsApp de Matizes" [ref=e170] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - img [aria-hidden] [ref=e172]: 
+        - generic [ref=e174]:
+          - heading "Navegación" [level=4] [ref=e175]
+          - list [ref=e176]:
+            - listitem [ref=e177]:
+              - link "Inicio" [ref=e178] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e179]:
+              - link "Menú" [ref=e180] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=e181]:
+              - link "Nosotras" [ref=e182] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=e183]:
+              - link "Blog" [ref=e184] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e185]:
+              - link "Contacto" [ref=e186] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=e187]:
+              - link "Carrito" [ref=e188] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=e189]:
+          - heading "Contacto" [level=4] [ref=e190]
+          - list [ref=e191]:
+            - listitem [ref=e192]:
+              - img [aria-hidden] [ref=e194]: 
+              - generic [ref=e196]: Calle Colón, 6 · Valladolid
+            - listitem [ref=e197]:
+              - img [aria-hidden] [ref=e199]: 
+              - link "627 781 893" [ref=e201] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=e202]:
+              - img [aria-hidden] [ref=e204]: 
+              - link "Escríbenos" [ref=e206] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=e207]:
+        - paragraph [ref=e208]:
+          - text: © 2026
+          - img "Matizes" [ref=e209]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=e217]:
+          - link "Política de Privacidad (próximamente)" [ref=e218] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=e219] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal

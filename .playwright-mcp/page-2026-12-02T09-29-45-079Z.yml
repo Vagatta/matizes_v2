@@ -1,0 +1,574 @@
+- generic [active] [ref=f4e1]:
+  - banner [ref=f4e2]:
+    - generic [ref=f4e3]:
+      - button "Abrir menú" [ref=f4e5] [cursor=pointer]
+      - link "Matizes — Inicio" [ref=f4e8] [cursor=pointer]:
+        - /url: /
+        - img "Matizes" [ref=f4e9]
+      - generic [ref=f4e11]:
+        - link "Favoritos" [ref=f4e12] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=f4e16] [cursor=pointer]:
+          - /url: /carrito
+  - generic [ref=f4e29]:
+    - paragraph [ref=f4e30]: Explora nuestra oferta
+    - heading [level=1] [ref=f4e31]:
+      - text: Carta de
+      - emphasis [ref=f4e32]: Creaciones
+    - paragraph [ref=f4e33]: Descubre nuestra selección completa de viennoiserie, cakes de autor, cheesecakes, cookies gourmet, creaciones individuales y tartas artesanales.
+  - generic [ref=f4e36]:
+    - link "Viennoiserie" [ref=f4e37] [cursor=pointer]:
+      - /url: "#viennoiserie"
+    - link "Cakes de Autor" [ref=f4e38] [cursor=pointer]:
+      - /url: "#cakes-autor"
+    - link "Cheesecakes" [ref=f4e39] [cursor=pointer]:
+      - /url: "#cheesecakes"
+    - link "Cookies" [ref=f4e40] [cursor=pointer]:
+      - /url: "#cookies"
+    - link "Creaciones" [ref=f4e41] [cursor=pointer]:
+      - /url: "#creaciones"
+    - link "Tartas" [ref=f4e42] [cursor=pointer]:
+      - /url: "#tartas"
+  - generic [ref=f4e44]:
+    - generic [ref=f4e45]:
+      - heading [level=2] [ref=f4e47]:
+        - text: Viennoiser
+        - emphasis [ref=f4e48]: ie
+      - paragraph [ref=f4e49]: 6 creaciones
+    - generic [ref=f4e50]:
+      - link "Roll de Canela Añadir a favoritos Viennoiserie Roll de Canela Tradicional roll de canela con masa estilo brioche y glaseado de queso crema. 2,00 € Agregar" [ref=f4e51] [cursor=pointer]:
+        - /url: /productos/roll-canela
+        - generic [ref=f4e52]:
+          - img "Roll de Canela" [ref=f4e53]
+          - button "Añadir a favoritos" [ref=f4e54]
+        - generic [ref=f4e57]:
+          - paragraph [ref=f4e58]: Viennoiserie
+          - heading "Roll de Canela" [level=3] [ref=f4e59]
+          - paragraph [ref=f4e60]: Tradicional roll de canela con masa estilo brioche y glaseado de queso crema.
+          - generic [ref=f4e61]:
+            - generic [ref=f4e62]: 2,00 €
+            - button "Agregar" [ref=f4e63]:
+              - img [aria-hidden] [ref=f4e65]: 
+              - text: Agregar
+      - link "Cheesecake Roll Favorito Añadir a favoritos Viennoiserie Cheesecake Roll Masa estilo brioche con relleno de tarta de queso y fresa ácida, y un glaseado de queso crema y fresa. 3,50 € Agregar" [ref=f4e67] [cursor=pointer]:
+        - /url: /productos/cheesecake-roll
+        - generic [ref=f4e68]:
+          - img "Cheesecake Roll" [ref=f4e69]
+          - generic [ref=f4e70]: Favorito
+          - button "Añadir a favoritos" [ref=f4e71]
+        - generic [ref=f4e74]:
+          - paragraph [ref=f4e75]: Viennoiserie
+          - heading "Cheesecake Roll" [level=3] [ref=f4e76]
+          - paragraph [ref=f4e77]: Masa estilo brioche con relleno de tarta de queso y fresa ácida, y un glaseado de queso crema y fresa.
+          - generic [ref=f4e78]:
+            - generic [ref=f4e79]: 3,50 €
+            - button "Agregar" [ref=f4e80]:
+              - img [aria-hidden] [ref=f4e82]: 
+              - text: Agregar
+      - link "Tiramisú Roll Nuevo Añadir a favoritos Viennoiserie Tiramisú Roll Masa estilo brioche con relleno de café y chocolate capuchino, almíbar de nuestro café y cubierto de crema de mascarpone y cacao. 3,50 € Agregar" [ref=f4e84] [cursor=pointer]:
+        - /url: /productos/tiramisu-roll
+        - generic [ref=f4e85]:
+          - img "Tiramisú Roll" [ref=f4e86]
+          - generic [ref=f4e87]: Nuevo
+          - button "Añadir a favoritos" [ref=f4e88]
+        - generic [ref=f4e91]:
+          - paragraph [ref=f4e92]: Viennoiserie
+          - heading "Tiramisú Roll" [level=3] [ref=f4e93]
+          - paragraph [ref=f4e94]: Masa estilo brioche con relleno de café y chocolate capuchino, almíbar de nuestro café y cubierto de crema de mascarpone y cacao.
+          - generic [ref=f4e95]:
+            - generic [ref=f4e96]: 3,50 €
+            - button "Agregar" [ref=f4e97]:
+              - img [aria-hidden] [ref=f4e99]: 
+              - text: Agregar
+      - link "Croissant Pequeño Añadir a favoritos Viennoiserie Croissant Pequeño Croissant 100% mantequilla artesanal. 1,50 € Agregar" [ref=f4e101] [cursor=pointer]:
+        - /url: /productos/croissant-pequeno
+        - generic [ref=f4e102]:
+          - img "Croissant Pequeño" [ref=f4e103]
+          - button "Añadir a favoritos" [ref=f4e104]
+        - generic [ref=f4e107]:
+          - paragraph [ref=f4e108]: Viennoiserie
+          - heading "Croissant Pequeño" [level=3] [ref=f4e109]
+          - paragraph [ref=f4e110]: Croissant 100% mantequilla artesanal.
+          - generic [ref=f4e111]:
+            - generic [ref=f4e112]: 1,50 €
+            - button "Agregar" [ref=f4e113]:
+              - img [aria-hidden] [ref=f4e115]: 
+              - text: Agregar
+      - link "Croissant Mediano Clásico Añadir a favoritos Viennoiserie Croissant Mediano Croissant 100% mantequilla artesanal. 2,00 € Agregar" [ref=f4e117] [cursor=pointer]:
+        - /url: /productos/croissant-mediano
+        - generic [ref=f4e118]:
+          - img "Croissant Mediano" [ref=f4e119]
+          - generic [ref=f4e120]: Clásico
+          - button "Añadir a favoritos" [ref=f4e121]
+        - generic [ref=f4e124]:
+          - paragraph [ref=f4e125]: Viennoiserie
+          - heading "Croissant Mediano" [level=3] [ref=f4e126]
+          - paragraph [ref=f4e127]: Croissant 100% mantequilla artesanal.
+          - generic [ref=f4e128]:
+            - generic [ref=f4e129]: 2,00 €
+            - button "Agregar" [ref=f4e130]:
+              - img [aria-hidden] [ref=f4e132]: 
+              - text: Agregar
+      - link "Cubisant Estrella Añadir a favoritos Viennoiserie Cubisant Masa de croissant rellena de... 4,50 € Agregar" [ref=f4e134] [cursor=pointer]:
+        - /url: /productos/cubisant
+        - generic [ref=f4e135]:
+          - img "Cubisant" [ref=f4e136]
+          - generic [ref=f4e137]: Estrella
+          - button "Añadir a favoritos" [ref=f4e138]
+        - generic [ref=f4e141]:
+          - paragraph [ref=f4e142]: Viennoiserie
+          - heading "Cubisant" [level=3] [ref=f4e143]
+          - paragraph [ref=f4e144]: Masa de croissant rellena de...
+          - generic [ref=f4e145]:
+            - generic [ref=f4e146]: 4,50 €
+            - button "Agregar" [ref=f4e147]:
+              - img [aria-hidden] [ref=f4e149]: 
+              - text: Agregar
+  - generic [ref=f4e152]:
+    - generic [ref=f4e153]:
+      - heading [level=2] [ref=f4e155]:
+        - text: Cakes de
+        - emphasis [ref=f4e156]: Autor
+      - paragraph [ref=f4e157]: 4 creaciones
+    - generic [ref=f4e158]:
+      - link "Brownie Favorito Añadir a favoritos Cakes de Autor Brownie Brownie de chocolate 70% con praliné de avellanas. 2,00 € Agregar" [ref=f4e159] [cursor=pointer]:
+        - /url: /productos/brownie
+        - generic [ref=f4e160]:
+          - img "Brownie" [ref=f4e161]
+          - generic [ref=f4e162]: Favorito
+          - button "Añadir a favoritos" [ref=f4e163]
+        - generic [ref=f4e166]:
+          - paragraph [ref=f4e167]: Cakes de Autor
+          - heading "Brownie" [level=3] [ref=f4e168]
+          - paragraph [ref=f4e169]: Brownie de chocolate 70% con praliné de avellanas.
+          - generic [ref=f4e170]:
+            - generic [ref=f4e171]: 2,00 €
+            - button "Agregar" [ref=f4e172]:
+              - img [aria-hidden] [ref=f4e174]: 
+              - text: Agregar
+      - link "Carrot Cake Añadir a favoritos Cakes de Autor Carrot Cake Bizcocho de zanahoria, chocolate caramelo y mousse de vainilla. 1,80 € Agregar" [ref=f4e176] [cursor=pointer]:
+        - /url: /productos/carrot-cake
+        - generic [ref=f4e177]:
+          - img "Carrot Cake" [ref=f4e178]
+          - button "Añadir a favoritos" [ref=f4e179]
+        - generic [ref=f4e182]:
+          - paragraph [ref=f4e183]: Cakes de Autor
+          - heading "Carrot Cake" [level=3] [ref=f4e184]
+          - paragraph [ref=f4e185]: Bizcocho de zanahoria, chocolate caramelo y mousse de vainilla.
+          - generic [ref=f4e186]:
+            - generic [ref=f4e187]: 1,80 €
+            - button "Agregar" [ref=f4e188]:
+              - img [aria-hidden] [ref=f4e190]: 
+              - text: Agregar
+      - link "Cake de Naranja Nuevo Añadir a favoritos Cakes de Autor Cake de Naranja Bizcocho de naranja y tamarindo, chocolate blanco y chantilly cítrica. 2,00 € Agregar" [ref=f4e192] [cursor=pointer]:
+        - /url: /productos/cake-naranja
+        - generic [ref=f4e193]:
+          - img "Cake de Naranja" [ref=f4e194]
+          - generic [ref=f4e195]: Nuevo
+          - button "Añadir a favoritos" [ref=f4e196]
+        - generic [ref=f4e199]:
+          - paragraph [ref=f4e200]: Cakes de Autor
+          - heading "Cake de Naranja" [level=3] [ref=f4e201]
+          - paragraph [ref=f4e202]: Bizcocho de naranja y tamarindo, chocolate blanco y chantilly cítrica.
+          - generic [ref=f4e203]:
+            - generic [ref=f4e204]: 2,00 €
+            - button "Agregar" [ref=f4e205]:
+              - img [aria-hidden] [ref=f4e207]: 
+              - text: Agregar
+      - link "Cake Café, Higos y Miel Añadir a favoritos Cakes de Autor Cake Café, Higos y Miel Bizcocho de café y miel de castaño, mermelada de higos y chantilly de haba tonka. 2,00 € Agregar" [ref=f4e209] [cursor=pointer]:
+        - /url: /productos/cake-cafe-higos
+        - generic [ref=f4e210]:
+          - img "Cake Café, Higos y Miel" [ref=f4e211]
+          - button "Añadir a favoritos" [ref=f4e212]
+        - generic [ref=f4e215]:
+          - paragraph [ref=f4e216]: Cakes de Autor
+          - heading "Cake Café, Higos y Miel" [level=3] [ref=f4e217]
+          - paragraph [ref=f4e218]: Bizcocho de café y miel de castaño, mermelada de higos y chantilly de haba tonka.
+          - generic [ref=f4e219]:
+            - generic [ref=f4e220]: 2,00 €
+            - button "Agregar" [ref=f4e221]:
+              - img [aria-hidden] [ref=f4e223]: 
+              - text: Agregar
+  - generic [ref=f4e226]:
+    - generic [ref=f4e227]:
+      - heading [level=2] [ref=f4e229]:
+        - text: Cheese
+        - emphasis [ref=f4e230]: cakes
+      - paragraph [ref=f4e231]: 2 creaciones
+    - generic [ref=f4e232]:
+      - link "Tarta de Queso de Cabra Estrella Añadir a favoritos Cheesecakes Tarta de Queso de Cabra Tarta de queso de cabra artesanal, cremosa y con carácter propio. 5,00 € Agregar" [ref=f4e233] [cursor=pointer]:
+        - /url: /productos/tarta-queso-cabra
+        - generic [ref=f4e234]:
+          - img "Tarta de Queso de Cabra" [ref=f4e235]
+          - generic [ref=f4e236]: Estrella
+          - button "Añadir a favoritos" [ref=f4e237]
+        - generic [ref=f4e240]:
+          - paragraph [ref=f4e241]: Cheesecakes
+          - heading "Tarta de Queso de Cabra" [level=3] [ref=f4e242]
+          - paragraph [ref=f4e243]: Tarta de queso de cabra artesanal, cremosa y con carácter propio.
+          - generic [ref=f4e244]:
+            - generic [ref=f4e245]: 5,00 €
+            - button "Agregar" [ref=f4e246]:
+              - img [aria-hidden] [ref=f4e248]: 
+              - text: Agregar
+      - link "Mini Tarta de Queso de Cabra Añadir a favoritos Cheesecakes Mini Tarta de Queso de Cabra Versión individual de nuestra tarta de queso de cabra. 1,50 € Agregar" [ref=f4e250] [cursor=pointer]:
+        - /url: /productos/mini-tarta-queso-cabra
+        - generic [ref=f4e251]:
+          - img "Mini Tarta de Queso de Cabra" [ref=f4e252]
+          - button "Añadir a favoritos" [ref=f4e253]
+        - generic [ref=f4e256]:
+          - paragraph [ref=f4e257]: Cheesecakes
+          - heading "Mini Tarta de Queso de Cabra" [level=3] [ref=f4e258]
+          - paragraph [ref=f4e259]: Versión individual de nuestra tarta de queso de cabra.
+          - generic [ref=f4e260]:
+            - generic [ref=f4e261]: 1,50 €
+            - button "Agregar" [ref=f4e262]:
+              - img [aria-hidden] [ref=f4e264]: 
+              - text: Agregar
+  - generic [ref=f4e267]:
+    - generic [ref=f4e268]:
+      - heading [level=2] [ref=f4e270]:
+        - text: Cookies
+        - emphasis [ref=f4e271]: Gourmet
+      - paragraph [ref=f4e272]: 5 creaciones
+    - generic [ref=f4e273]:
+      - link "Cookie Mantequilla Salada Añadir a favoritos Cookies Gourmet Cookie Mantequilla Salada Cookie artesanal de mantequilla salada, crujiente por fuera y tierna por dentro. 2,00 € Agregar" [ref=f4e274] [cursor=pointer]:
+        - /url: /productos/cookie-mantequilla-salada
+        - generic [ref=f4e275]:
+          - img "Cookie Mantequilla Salada" [ref=f4e276]
+          - button "Añadir a favoritos" [ref=f4e277]
+        - generic [ref=f4e280]:
+          - paragraph [ref=f4e281]: Cookies Gourmet
+          - heading "Cookie Mantequilla Salada" [level=3] [ref=f4e282]
+          - paragraph [ref=f4e283]: Cookie artesanal de mantequilla salada, crujiente por fuera y tierna por dentro.
+          - generic [ref=f4e284]:
+            - generic [ref=f4e285]: 2,00 €
+            - button "Agregar" [ref=f4e286]:
+              - img [aria-hidden] [ref=f4e288]: 
+              - text: Agregar
+      - link "Cookie Chocolate Blanco y Arándanos Añadir a favoritos Cookies Gourmet Cookie Chocolate Blanco y Arándanos Cookie con trozos de chocolate blanco y arándanos deshidratados. 2,00 € Agregar" [ref=f4e290] [cursor=pointer]:
+        - /url: /productos/cookie-choco-blanco-arandanos
+        - generic [ref=f4e291]:
+          - img "Cookie Chocolate Blanco y Arándanos" [ref=f4e292]
+          - button "Añadir a favoritos" [ref=f4e293]
+        - generic [ref=f4e296]:
+          - paragraph [ref=f4e297]: Cookies Gourmet
+          - heading "Cookie Chocolate Blanco y Arándanos" [level=3] [ref=f4e298]
+          - paragraph [ref=f4e299]: Cookie con trozos de chocolate blanco y arándanos deshidratados.
+          - generic [ref=f4e300]:
+            - generic [ref=f4e301]: 2,00 €
+            - button "Agregar" [ref=f4e302]:
+              - img [aria-hidden] [ref=f4e304]: 
+              - text: Agregar
+      - link "Cookie Café, Avellana y Cacao Añadir a favoritos Cookies Gourmet Cookie Café, Avellana y Cacao Cookie con café de especialidad, avellanas tostadas y cacao puro. 2,00 € Agregar" [ref=f4e306] [cursor=pointer]:
+        - /url: /productos/cookie-cafe-avellana
+        - generic [ref=f4e307]:
+          - img "Cookie Café, Avellana y Cacao" [ref=f4e308]
+          - button "Añadir a favoritos" [ref=f4e309]
+        - generic [ref=f4e312]:
+          - paragraph [ref=f4e313]: Cookies Gourmet
+          - heading "Cookie Café, Avellana y Cacao" [level=3] [ref=f4e314]
+          - paragraph [ref=f4e315]: Cookie con café de especialidad, avellanas tostadas y cacao puro.
+          - generic [ref=f4e316]:
+            - generic [ref=f4e317]: 2,00 €
+            - button "Agregar" [ref=f4e318]:
+              - img [aria-hidden] [ref=f4e320]: 
+              - text: Agregar
+      - link "Cookie de Chocolate Clásico Añadir a favoritos Cookies Gourmet Cookie de Chocolate Cookie clásica de chocolate con trozos generosos de chocolate negro. 2,00 € Agregar" [ref=f4e322] [cursor=pointer]:
+        - /url: /productos/cookie-chocolate
+        - generic [ref=f4e323]:
+          - img "Cookie de Chocolate" [ref=f4e324]
+          - generic [ref=f4e325]: Clásico
+          - button "Añadir a favoritos" [ref=f4e326]
+        - generic [ref=f4e329]:
+          - paragraph [ref=f4e330]: Cookies Gourmet
+          - heading "Cookie de Chocolate" [level=3] [ref=f4e331]
+          - paragraph [ref=f4e332]: Cookie clásica de chocolate con trozos generosos de chocolate negro.
+          - generic [ref=f4e333]:
+            - generic [ref=f4e334]: 2,00 €
+            - button "Agregar" [ref=f4e335]:
+              - img [aria-hidden] [ref=f4e337]: 
+              - text: Agregar
+      - link "Pack Regalo Cookies Regalo Añadir a favoritos Cookies Gourmet Pack Regalo Cookies Caja de mini cookies o caja de cookies, perfecta para regalar. 10,00 € Agregar" [ref=f4e339] [cursor=pointer]:
+        - /url: /productos/pack-cookies-regalo
+        - generic [ref=f4e340]:
+          - img "Pack Regalo Cookies" [ref=f4e341]
+          - generic [ref=f4e342]: Regalo
+          - button "Añadir a favoritos" [ref=f4e343]
+        - generic [ref=f4e346]:
+          - paragraph [ref=f4e347]: Cookies Gourmet
+          - heading "Pack Regalo Cookies" [level=3] [ref=f4e348]
+          - paragraph [ref=f4e349]: Caja de mini cookies o caja de cookies, perfecta para regalar.
+          - generic [ref=f4e350]:
+            - generic [ref=f4e351]: 10,00 €
+            - button "Agregar" [ref=f4e352]:
+              - img [aria-hidden] [ref=f4e354]: 
+              - text: Agregar
+  - generic [ref=f4e357]:
+    - generic [ref=f4e358]:
+      - heading [level=2] [ref=f4e360]:
+        - text: Creaciones
+        - emphasis [ref=f4e361]: Individuales
+      - paragraph [ref=f4e362]: 7 creaciones
+    - generic [ref=f4e363]:
+      - link "Todo al Verde Añadir a favoritos Creaciones Individuales Todo al Verde Mousse de Riesling, gelée de flor de saúco, cremoso de albahaca, bizcocho de té matcha y crujiente de chocolate limón. 4,50 € Agregar" [ref=f4e364] [cursor=pointer]:
+        - /url: /productos/todo-al-verde
+        - generic [ref=f4e365]:
+          - img "Todo al Verde" [ref=f4e366]
+          - button "Añadir a favoritos" [ref=f4e367]
+        - generic [ref=f4e370]:
+          - paragraph [ref=f4e371]: Creaciones Individuales
+          - heading "Todo al Verde" [level=3] [ref=f4e372]
+          - paragraph [ref=f4e373]: Mousse de Riesling, gelée de flor de saúco, cremoso de albahaca, bizcocho de té matcha y crujiente de chocolate limón.
+          - generic [ref=f4e374]:
+            - generic [ref=f4e375]: 4,50 €
+            - button "Agregar" [ref=f4e376]:
+              - img [aria-hidden] [ref=f4e378]: 
+              - text: Agregar
+      - link "Flor de la Pasión Estrella Añadir a favoritos Creaciones Individuales Flor de la Pasión Mousse de fruta de la pasión, cremoso de guayaba rosa, gelée de fruta de la pasión y crujiente de chocolate caramelo. 6,00 € Agregar" [ref=f4e380] [cursor=pointer]:
+        - /url: /productos/flor-de-la-pasion
+        - generic [ref=f4e381]:
+          - img "Flor de la Pasión" [ref=f4e382]
+          - generic [ref=f4e383]: Estrella
+          - button "Añadir a favoritos" [ref=f4e384]
+        - generic [ref=f4e387]:
+          - paragraph [ref=f4e388]: Creaciones Individuales
+          - heading "Flor de la Pasión" [level=3] [ref=f4e389]
+          - paragraph [ref=f4e390]: Mousse de fruta de la pasión, cremoso de guayaba rosa, gelée de fruta de la pasión y crujiente de chocolate caramelo.
+          - generic [ref=f4e391]:
+            - generic [ref=f4e392]: 6,00 €
+            - button "Agregar" [ref=f4e393]:
+              - img [aria-hidden] [ref=f4e395]: 
+              - text: Agregar
+      - link "Silvestre Añadir a favoritos Creaciones Individuales Silvestre Crema de mascarpone, gelée de fresas, cremoso de frambuesas, frutos rojos naturales y crujiente de chocolate rubí. 5,00 € Agregar" [ref=f4e397] [cursor=pointer]:
+        - /url: /productos/silvestre
+        - generic [ref=f4e398]:
+          - img "Silvestre" [ref=f4e399]
+          - button "Añadir a favoritos" [ref=f4e400]
+        - generic [ref=f4e403]:
+          - paragraph [ref=f4e404]: Creaciones Individuales
+          - heading "Silvestre" [level=3] [ref=f4e405]
+          - paragraph [ref=f4e406]: Crema de mascarpone, gelée de fresas, cremoso de frambuesas, frutos rojos naturales y crujiente de chocolate rubí.
+          - generic [ref=f4e407]:
+            - generic [ref=f4e408]: 5,00 €
+            - button "Agregar" [ref=f4e409]:
+              - img [aria-hidden] [ref=f4e411]: 
+              - text: Agregar
+      - link "Calendario Azteca Favorito Añadir a favoritos Creaciones Individuales Calendario Azteca Ganache de chocolate amargo, núcleo líquido de cacao y palomita salada, bizcocho húmedo de cacao y sablé de cacao. 5,00 € Agregar" [ref=f4e413] [cursor=pointer]:
+        - /url: /productos/calendario-azteca
+        - generic [ref=f4e414]:
+          - img "Calendario Azteca" [ref=f4e415]
+          - generic [ref=f4e416]: Favorito
+          - button "Añadir a favoritos" [ref=f4e417]
+        - generic [ref=f4e420]:
+          - paragraph [ref=f4e421]: Creaciones Individuales
+          - heading "Calendario Azteca" [level=3] [ref=f4e422]
+          - paragraph [ref=f4e423]: Ganache de chocolate amargo, núcleo líquido de cacao y palomita salada, bizcocho húmedo de cacao y sablé de cacao.
+          - generic [ref=f4e424]:
+            - generic [ref=f4e425]: 5,00 €
+            - button "Agregar" [ref=f4e426]:
+              - img [aria-hidden] [ref=f4e428]: 
+              - text: Agregar
+      - link "Corazones Rojos Añadir a favoritos Creaciones Individuales Corazones Rojos Mousse de lichis, cremoso de rosas, gelée de lichis y bizcocho de frambuesas. 4,80 € Agregar" [ref=f4e430] [cursor=pointer]:
+        - /url: /productos/corazones-rojos
+        - generic [ref=f4e431]:
+          - img "Corazones Rojos" [ref=f4e432]
+          - button "Añadir a favoritos" [ref=f4e433]
+        - generic [ref=f4e436]:
+          - paragraph [ref=f4e437]: Creaciones Individuales
+          - heading "Corazones Rojos" [level=3] [ref=f4e438]
+          - paragraph [ref=f4e439]: Mousse de lichis, cremoso de rosas, gelée de lichis y bizcocho de frambuesas.
+          - generic [ref=f4e440]:
+            - generic [ref=f4e441]: 4,80 €
+            - button "Agregar" [ref=f4e442]:
+              - img [aria-hidden] [ref=f4e444]: 
+              - text: Agregar
+      - link "Cacahuete, Miel y Sal Nuevo Añadir a favoritos Creaciones Individuales Cacahuete, Miel y Sal Mousse de chocolate con leche-caramelo y praliné de cacahuetes eagle, núcleo líquido de caramelo y miel, financier de cacahuetes y crujiente de chocolate y praliné. 5,50 € Agregar" [ref=f4e446] [cursor=pointer]:
+        - /url: /productos/cacahuete-miel-sal
+        - generic [ref=f4e447]:
+          - img "Cacahuete, Miel y Sal" [ref=f4e448]
+          - generic [ref=f4e449]: Nuevo
+          - button "Añadir a favoritos" [ref=f4e450]
+        - generic [ref=f4e453]:
+          - paragraph [ref=f4e454]: Creaciones Individuales
+          - heading "Cacahuete, Miel y Sal" [level=3] [ref=f4e455]
+          - paragraph [ref=f4e456]: Mousse de chocolate con leche-caramelo y praliné de cacahuetes eagle, núcleo líquido de caramelo y miel, financier de cacahuetes y crujiente de chocolate y praliné.
+          - generic [ref=f4e457]:
+            - generic [ref=f4e458]: 5,50 €
+            - button "Agregar" [ref=f4e459]:
+              - img [aria-hidden] [ref=f4e461]: 
+              - text: Agregar
+      - link "Flor de Vainilla Añadir a favoritos Creaciones Individuales Flor de Vainilla Mousse de vainilla natural, toffee montado, cremoso de praliné, joconda de vainilla y sablé de vainilla. 4,20 € Agregar" [ref=f4e463] [cursor=pointer]:
+        - /url: /productos/flor-de-vainilla
+        - generic [ref=f4e464]:
+          - img "Flor de Vainilla" [ref=f4e465]
+          - button "Añadir a favoritos" [ref=f4e466]
+        - generic [ref=f4e469]:
+          - paragraph [ref=f4e470]: Creaciones Individuales
+          - heading "Flor de Vainilla" [level=3] [ref=f4e471]
+          - paragraph [ref=f4e472]: Mousse de vainilla natural, toffee montado, cremoso de praliné, joconda de vainilla y sablé de vainilla.
+          - generic [ref=f4e473]:
+            - generic [ref=f4e474]: 4,20 €
+            - button "Agregar" [ref=f4e475]:
+              - img [aria-hidden] [ref=f4e477]: 
+              - text: Agregar
+  - generic [ref=f4e483]:
+    - generic [ref=f4e484]:
+      - heading [level=2] [ref=f4e485]:
+        - text: Nuestras
+        - emphasis [ref=f4e486]: Tartas
+      - paragraph [ref=f4e487]: Elaboradas por encargo. Todos los sabores disponibles en varios tamaños.
+    - generic [ref=f4e488]:
+      - generic [ref=f4e489]:
+        - heading "Tartas de Creaciones" [level=3] [ref=f4e490]
+        - paragraph [ref=f4e491]: Disponibles en los sabores de nuestras Creaciones Individuales
+        - generic [ref=f4e493]:
+          - paragraph [ref=f4e494]: Elige entre Lima, Chocolate, Mascarpone o Vainilla
+          - generic [ref=f4e495]:
+            - generic [ref=f4e496]:
+              - generic [ref=f4e497]: Mediana6-8 raciones
+              - generic [ref=f4e498]: 35,00 €
+            - generic [ref=f4e499]:
+              - generic [ref=f4e500]: Grande10-12 raciones
+              - generic [ref=f4e501]: 45,00 €
+      - generic [ref=f4e502]:
+        - heading "Carrot Cake" [level=3] [ref=f4e503]
+        - generic [ref=f4e506]:
+          - generic [ref=f4e507]:
+            - generic [ref=f4e508]: Pequeño4-6 raciones
+            - generic [ref=f4e509]: 18,00 €
+          - generic [ref=f4e510]:
+            - generic [ref=f4e511]: Mediana6-8 raciones
+            - generic [ref=f4e512]: 22,00 €
+          - generic [ref=f4e513]:
+            - generic [ref=f4e514]: Grande10-12 raciones
+            - generic [ref=f4e515]: 25,00 €
+      - generic [ref=f4e516]:
+        - heading "Brownie" [level=3] [ref=f4e517]
+        - generic [ref=f4e520]:
+          - generic [ref=f4e521]:
+            - generic [ref=f4e522]: Pequeño4-6 raciones
+            - generic [ref=f4e523]: 20,00 €
+          - generic [ref=f4e524]:
+            - generic [ref=f4e525]: Mediana6-8 raciones
+            - generic [ref=f4e526]: 25,00 €
+          - generic [ref=f4e527]:
+            - generic [ref=f4e528]: Grande10-12 raciones
+            - generic [ref=f4e529]: 30,00 €
+      - generic [ref=f4e530]:
+        - heading "Red Velvet" [level=3] [ref=f4e531]
+        - generic [ref=f4e534]:
+          - generic [ref=f4e535]:
+            - generic [ref=f4e536]: Pequeño4-6 raciones
+            - generic [ref=f4e537]: 20,00 €
+          - generic [ref=f4e538]:
+            - generic [ref=f4e539]: Mediana6-8 raciones
+            - generic [ref=f4e540]: 25,00 €
+          - generic [ref=f4e541]:
+            - generic [ref=f4e542]: Grande10-12 raciones
+            - generic [ref=f4e543]: 30,00 €
+      - generic [ref=f4e544]:
+        - heading "Sacher" [level=3] [ref=f4e545]
+        - generic [ref=f4e548]:
+          - generic [ref=f4e549]:
+            - generic [ref=f4e550]: Pequeño4-6 raciones
+            - generic [ref=f4e551]: 30,00 €
+          - generic [ref=f4e552]:
+            - generic [ref=f4e553]: Mediana6-8 raciones
+            - generic [ref=f4e554]: 35,00 €
+          - generic [ref=f4e555]:
+            - generic [ref=f4e556]: Grande10-12 raciones
+            - generic [ref=f4e557]: 45,00 €
+  - generic [ref=f4e560]:
+    - generic [ref=f4e561]:
+      - heading [level=2] [ref=f4e562]:
+        - text: ¿Buscas algo
+        - emphasis [ref=f4e563]: especial?
+      - paragraph [ref=f4e564]: Diseñamos creaciones personalizadas para bodas, eventos y celebraciones únicas. Cuéntanos tu visión y la convertiremos en una obra de sabor.
+      - generic [ref=f4e565]:
+        - link "Solicitar Pedido" [ref=f4e566] [cursor=pointer]:
+          - /url: /contacto
+          - img [aria-hidden] [ref=f4e568]: 
+          - text: Solicitar Pedido
+        - link "WhatsApp" [ref=f4e570] [cursor=pointer]:
+          - /url: https://wa.me/34627781893
+          - img [aria-hidden] [ref=f4e572]: 
+          - text: WhatsApp
+    - generic [ref=f4e574]:
+      - img "pastel de boda de dos pisos con flores rosas" [ref=f4e576]
+      - img "pastelero decorando un pastel artesanal" [ref=f4e578]
+      - img "pastel personalizado con detalles dorados" [ref=f4e580]
+      - img "bombones y chocolates artesanales" [ref=f4e582]
+  - contentinfo [ref=f4e583]:
+    - generic [ref=f4e584]:
+      - generic [ref=f4e585]:
+        - generic [ref=f4e586]:
+          - link "Matizes" [ref=f4e587] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=f4e588]
+          - paragraph [ref=f4e596]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=f4e597]:
+            - link "Instagram de Matizes" [ref=f4e598] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f4e600]: 
+            - link "Facebook de Matizes" [ref=f4e602] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f4e604]: 
+            - link "TikTok de Matizes" [ref=f4e606] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f4e608]: 
+            - link "WhatsApp de Matizes" [ref=f4e610] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - img [aria-hidden] [ref=f4e612]: 
+        - generic [ref=f4e614]:
+          - heading "Navegación" [level=4] [ref=f4e615]
+          - list [ref=f4e616]:
+            - listitem [ref=f4e617]:
+              - link "Inicio" [ref=f4e618] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f4e619]:
+              - link "Menú" [ref=f4e620] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=f4e621]:
+              - link "Nosotras" [ref=f4e622] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=f4e623]:
+              - link "Blog" [ref=f4e624] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f4e625]:
+              - link "Contacto" [ref=f4e626] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=f4e627]:
+              - link "Carrito" [ref=f4e628] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=f4e629]:
+          - heading "Contacto" [level=4] [ref=f4e630]
+          - list [ref=f4e631]:
+            - listitem [ref=f4e632]:
+              - img [aria-hidden] [ref=f4e634]: 
+              - generic [ref=f4e636]: Calle Colón, 6 · Valladolid
+            - listitem [ref=f4e637]:
+              - img [aria-hidden] [ref=f4e639]: 
+              - link "627 781 893" [ref=f4e641] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=f4e642]:
+              - img [aria-hidden] [ref=f4e644]: 
+              - link "Escríbenos" [ref=f4e646] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=f4e647]:
+        - paragraph [ref=f4e648]:
+          - text: © 2026
+          - img "Matizes" [ref=f4e649]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=f4e657]:
+          - link "Política de Privacidad (próximamente)" [ref=f4e658] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=f4e659] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal
+  - generic [ref=f4e662]:
+    - button "Menu" [ref=f4e663]
+    - button "Inspect" [ref=f4e669]
+    - button "Audit" [ref=f4e673]
+    - button "Settings" [ref=f4e678]

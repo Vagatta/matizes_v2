@@ -1,0 +1,228 @@
+- generic [active] [ref=f5e1]:
+  - banner [ref=f5e2]:
+    - generic [ref=f5e3]:
+      - button "Abrir menú" [ref=f5e5] [cursor=pointer]
+      - link "Matizes — Inicio" [ref=f5e8] [cursor=pointer]:
+        - /url: /
+        - img "Matizes" [ref=f5e9]
+      - generic [ref=f5e11]:
+        - link "Favoritos" [ref=f5e12] [cursor=pointer]:
+          - /url: /favoritos
+        - link "Carrito" [ref=f5e16] [cursor=pointer]:
+          - /url: /carrito
+  - generic [ref=f5e26]:
+    - generic [ref=f5e27]:
+      - generic [ref=f5e28]:
+        - img "Roll de Canela" [ref=f5e29]
+        - button "Añadir a favoritos" [ref=f5e30] [cursor=pointer]
+      - generic [ref=f5e33]:
+        - button [ref=f5e34] [cursor=pointer]:
+          - img "Roll de Canela 1" [ref=f5e35]
+        - button [ref=f5e36] [cursor=pointer]:
+          - img "Roll de Canela 2" [ref=f5e37]
+        - button [ref=f5e38] [cursor=pointer]:
+          - img "Roll de Canela 3" [ref=f5e39]
+        - button [ref=f5e40] [cursor=pointer]:
+          - img "Roll de Canela 4" [ref=f5e41]
+    - generic [ref=f5e42]:
+      - paragraph [ref=f5e44]: Viennoiserie · Colección Principal
+      - heading "Roll de Canela" [level=1] [ref=f5e45]
+      - paragraph [ref=f5e48]: Elaboración diaria · Disponible hoy
+      - generic [ref=f5e49]: 2,00 €
+      - paragraph [ref=f5e51]: Tradicional roll de canela con masa estilo brioche y glaseado de queso crema.
+      - generic [ref=f5e52]:
+        - paragraph [ref=f5e53]: Tamaño
+        - generic [ref=f5e54]:
+          - button "Individual 1 persona" [ref=f5e55] [cursor=pointer]:
+            - generic [ref=f5e56]: Individual
+            - generic [ref=f5e57]: 1 persona
+          - button "Mediano 6-8 personas" [ref=f5e58] [cursor=pointer]:
+            - generic [ref=f5e59]: Mediano
+            - generic [ref=f5e60]: 6-8 personas
+          - button "Grande 10-12 personas" [ref=f5e61] [cursor=pointer]:
+            - generic [ref=f5e62]: Grande
+            - generic [ref=f5e63]: 10-12 personas
+          - button "Especial A medida" [ref=f5e64] [cursor=pointer]:
+            - generic [ref=f5e65]: Especial
+            - generic [ref=f5e66]: A medida
+      - generic [ref=f5e67]:
+        - generic [ref=f5e68]:
+          - button [ref=f5e69] [cursor=pointer]:
+            - img [aria-hidden] [ref=f5e71]: 
+          - textbox [ref=f5e73]: "1"
+          - button [ref=f5e74] [cursor=pointer]:
+            - img [aria-hidden] [ref=f5e76]: +
+        - button "Añadir al carrito" [ref=f5e78] [cursor=pointer]:
+          - img [aria-hidden] [ref=f5e80]: 
+          - text: Añadir al carrito
+        - button "Añadir a favoritos" [ref=f5e82] [cursor=pointer]
+      - generic [ref=f5e85]:
+        - generic [ref=f5e86]:
+          - img [aria-hidden] [ref=f5e88]: 
+          - paragraph [ref=f5e90]: Envío el mismo día
+        - generic [ref=f5e91]:
+          - img [aria-hidden] [ref=f5e93]: 
+          - paragraph [ref=f5e95]: Ingredientes naturales
+        - generic [ref=f5e96]:
+          - img [aria-hidden] [ref=f5e98]: 
+          - paragraph [ref=f5e100]: Elaboración artesanal
+  - generic [ref=f5e102]:
+    - generic [ref=f5e104]:
+      - button "Descripción" [ref=f5e105] [cursor=pointer]
+      - button "Ingredientes" [ref=f5e106] [cursor=pointer]
+      - button "Info & Cuidados" [ref=f5e107] [cursor=pointer]
+    - generic [ref=f5e109]:
+      - generic [ref=f5e110]:
+        - paragraph [ref=f5e111]: La historia del pastel
+        - heading [level=2] [ref=f5e112]:
+          - text: Una creación
+          - emphasis [ref=f5e113]: artesanal
+        - paragraph [ref=f5e114]: Nuestro roll de canela artesanal, elaborado con masa estilo brioche laminada a mano, rellena de mantequilla con canela Ceilán y coronada con un generoso glaseado de queso crema.
+        - generic [ref=f5e115]:
+          - generic [ref=f5e116]:
+            - img [aria-hidden] [ref=f5e118]: 
+            - text: "Tiempo de elaboración: 24h"
+          - generic [ref=f5e120]:
+            - img [aria-hidden] [ref=f5e122]: 
+            - text: Consumir en 48h
+          - generic [ref=f5e124]:
+            - img [aria-hidden] [ref=f5e126]: 
+            - text: Conservar refrigerado
+      - generic [ref=f5e128]:
+        - generic [ref=f5e129]:
+          - img "Elaboración" [ref=f5e130]
+          - img "Detalle" [ref=f5e131]
+        - generic [ref=f5e132]:
+          - paragraph [ref=f5e133]: Elaboración
+          - paragraph [ref=f5e134]: Artesanal
+    - text:      
+  - generic [ref=f5e136]:
+    - generic [ref=f5e137]:
+      - generic [ref=f5e138]:
+        - paragraph [ref=f5e139]: También te puede gustar
+        - heading [level=2] [ref=f5e140]:
+          - text: Creaciones
+          - emphasis [ref=f5e141]: similares
+      - link "Ver todo el menú" [ref=f5e142] [cursor=pointer]:
+        - /url: /
+        - text: Ver todo el menú
+        - img [aria-hidden] [ref=f5e144]: 
+    - generic [ref=f5e146]:
+      - link "Cheesecake Roll Favorito Añadir a favoritos Viennoiserie Cheesecake Roll Masa estilo brioche con relleno de tarta de queso y fresa ácida, y un glaseado de queso crema y fresa. 3,50 € Agregar" [ref=f5e147] [cursor=pointer]:
+        - /url: /productos/cheesecake-roll
+        - generic [ref=f5e148]:
+          - img "Cheesecake Roll" [ref=f5e149]
+          - generic [ref=f5e150]: Favorito
+          - button "Añadir a favoritos" [ref=f5e151]
+        - generic [ref=f5e154]:
+          - paragraph [ref=f5e155]: Viennoiserie
+          - heading "Cheesecake Roll" [level=3] [ref=f5e156]
+          - paragraph [ref=f5e157]: Masa estilo brioche con relleno de tarta de queso y fresa ácida, y un glaseado de queso crema y fresa.
+          - generic [ref=f5e158]:
+            - generic [ref=f5e159]: 3,50 €
+            - button "Agregar" [ref=f5e160]:
+              - img [aria-hidden] [ref=f5e162]: 
+              - text: Agregar
+      - link "Tiramisú Roll Nuevo Añadir a favoritos Viennoiserie Tiramisú Roll Masa estilo brioche con relleno de café y chocolate capuchino, almíbar de nuestro café y cubierto de crema de mascarpone y cacao. 3,50 € Agregar" [ref=f5e164] [cursor=pointer]:
+        - /url: /productos/tiramisu-roll
+        - generic [ref=f5e165]:
+          - img "Tiramisú Roll" [ref=f5e166]
+          - generic [ref=f5e167]: Nuevo
+          - button "Añadir a favoritos" [ref=f5e168]
+        - generic [ref=f5e171]:
+          - paragraph [ref=f5e172]: Viennoiserie
+          - heading "Tiramisú Roll" [level=3] [ref=f5e173]
+          - paragraph [ref=f5e174]: Masa estilo brioche con relleno de café y chocolate capuchino, almíbar de nuestro café y cubierto de crema de mascarpone y cacao.
+          - generic [ref=f5e175]:
+            - generic [ref=f5e176]: 3,50 €
+            - button "Agregar" [ref=f5e177]:
+              - img [aria-hidden] [ref=f5e179]: 
+              - text: Agregar
+      - link "Croissant Mediano Clásico Añadir a favoritos Viennoiserie Croissant Mediano Croissant 100% mantequilla artesanal. 2,00 € Agregar" [ref=f5e181] [cursor=pointer]:
+        - /url: /productos/croissant-mediano
+        - generic [ref=f5e182]:
+          - img "Croissant Mediano" [ref=f5e183]
+          - generic [ref=f5e184]: Clásico
+          - button "Añadir a favoritos" [ref=f5e185]
+        - generic [ref=f5e188]:
+          - paragraph [ref=f5e189]: Viennoiserie
+          - heading "Croissant Mediano" [level=3] [ref=f5e190]
+          - paragraph [ref=f5e191]: Croissant 100% mantequilla artesanal.
+          - generic [ref=f5e192]:
+            - generic [ref=f5e193]: 2,00 €
+            - button "Agregar" [ref=f5e194]:
+              - img [aria-hidden] [ref=f5e196]: 
+              - text: Agregar
+  - contentinfo [ref=f5e198]:
+    - generic [ref=f5e199]:
+      - generic [ref=f5e200]:
+        - generic [ref=f5e201]:
+          - link "Matizes" [ref=f5e202] [cursor=pointer]:
+            - /url: /
+            - img "Matizes" [ref=f5e203]
+          - paragraph [ref=f5e211]: Pastelería fina artesanal. Cada creación es una experiencia de sabor, textura y elegancia.
+          - generic [ref=f5e212]:
+            - link "Instagram de Matizes" [ref=f5e213] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f5e215]: 
+            - link "Facebook de Matizes" [ref=f5e217] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f5e219]: 
+            - link "TikTok de Matizes" [ref=f5e221] [cursor=pointer]:
+              - /url: "#"
+              - img [aria-hidden] [ref=f5e223]: 
+            - link "WhatsApp de Matizes" [ref=f5e225] [cursor=pointer]:
+              - /url: https://wa.me/34627781893
+              - img [aria-hidden] [ref=f5e227]: 
+        - generic [ref=f5e229]:
+          - heading "Navegación" [level=4] [ref=f5e230]
+          - list [ref=f5e231]:
+            - listitem [ref=f5e232]:
+              - link "Inicio" [ref=f5e233] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f5e234]:
+              - link "Menú" [ref=f5e235] [cursor=pointer]:
+                - /url: /menu
+            - listitem [ref=f5e236]:
+              - link "Nosotras" [ref=f5e237] [cursor=pointer]:
+                - /url: /nosotras
+            - listitem [ref=f5e238]:
+              - link "Blog" [ref=f5e239] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=f5e240]:
+              - link "Contacto" [ref=f5e241] [cursor=pointer]:
+                - /url: /contacto
+            - listitem [ref=f5e242]:
+              - link "Carrito" [ref=f5e243] [cursor=pointer]:
+                - /url: /carrito
+        - generic [ref=f5e244]:
+          - heading "Contacto" [level=4] [ref=f5e245]
+          - list [ref=f5e246]:
+            - listitem [ref=f5e247]:
+              - img [aria-hidden] [ref=f5e249]: 
+              - generic [ref=f5e251]: Calle Colón, 6 · Valladolid
+            - listitem [ref=f5e252]:
+              - img [aria-hidden] [ref=f5e254]: 
+              - link "627 781 893" [ref=f5e256] [cursor=pointer]:
+                - /url: tel:+34627781893
+            - listitem [ref=f5e257]:
+              - img [aria-hidden] [ref=f5e259]: 
+              - link "Escríbenos" [ref=f5e261] [cursor=pointer]:
+                - /url: /contacto
+      - generic [ref=f5e262]:
+        - paragraph [ref=f5e263]:
+          - text: © 2026
+          - img "Matizes" [ref=f5e264]
+          - text: Pastelería Fina. Todos los derechos reservados.
+        - generic [ref=f5e272]:
+          - link "Política de Privacidad (próximamente)" [ref=f5e273] [cursor=pointer]:
+            - /url: "#"
+            - text: Política de Privacidad
+          - link "Aviso Legal (próximamente)" [ref=f5e274] [cursor=pointer]:
+            - /url: "#"
+            - text: Aviso Legal
+  - generic [ref=f5e277]:
+    - button "Menu" [ref=f5e278]
+    - button "Inspect" [ref=f5e284]
+    - button "Audit" [ref=f5e288]
+    - button "Settings" [ref=f5e293]

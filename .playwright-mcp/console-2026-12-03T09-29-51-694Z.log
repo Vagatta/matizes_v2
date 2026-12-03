@@ -1,0 +1,4 @@
+[     589ms] [LOG] %c%s color: red; background: yellow; font-size: 24px; ADVERTENCIA @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.ConsentUi.es.jrPEQxBSAgg.2018.O/am=AAAAAAAAMgE/d=1/excm=_b,_tp,mainview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlGTI5wNMxmyuZw_89IZ0q_fL9JIfA/dti=1/m=_b,_tp:312
+[     590ms] [LOG] %c%s font-size: 18px; Si utilizas esta consola, otras personas podrían hacerse pasar por ti y robarte datos mediante un ataque Self-XSS.
+No escribas ni pegues ningún código que no entiendas. @ https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.ConsentUi.es.jrPEQxBSAgg.2018.O/am=AAAAAAAAMgE/d=1/excm=_b,_tp,mainview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlGTI5wNMxmyuZw_89IZ0q_fL9JIfA/dti=1/m=_b,_tp:312
+[    8306ms] [WARNING] The powerPreference option is currently ignored when calling requestAdapter() on Windows. See https://crbug.com/369219127 @ :1

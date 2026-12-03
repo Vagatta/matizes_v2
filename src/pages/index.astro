@@ -1069,6 +1069,7 @@ const schema = {
       }
     }
     .reviews-summary[hidden],
+    .reviews-empty-state[hidden],
     .reviews-controls[hidden] {
       display: none !important;
     }
@@ -1173,6 +1174,7 @@ const schema = {
       flex: 0 0 auto;
       color: #820057;
       border-color: rgba(130, 0, 87, 0.28);
+      background: transparent;
     }
     .reviews-controls button:hover:not(:disabled) {
       color: #faf8f4;
@@ -1624,18 +1626,22 @@ const schema = {
         id="reviews-summary"
         class="reviews-summary flex items-center justify-center gap-3 mb-10"
         aria-live="polite"
-        hidden
       >
         <span
           id="reviews-rating"
           class="font-serif text-5xl font-light text-purple"
-          aria-label="Valoración de Google"
-          hidden
-        ></span>
+          aria-label="Valoración de Google: 4,9 sobre 5"
+        >4,9</span>
         <div>
-          <div class="flex gap-1 mb-1" id="reviews-stars" aria-hidden="true"></div>
+          <div class="flex gap-1 mb-1" id="reviews-stars" aria-hidden="true">
+            {
+              [1, 2, 3, 4, 5].map(() => (
+                <i class="fa-solid fa-star text-gold text-base" aria-hidden="true" />
+              ))
+            }
+          </div>
           <p class="text-xs text-gray-400 tracking-widest uppercase">
-            <span id="reviews-count">Opiniones de Google</span>
+            <span id="reviews-count">Valoración en Google</span>
           </p>
         </div>
       </div>
@@ -1643,6 +1649,7 @@ const schema = {
         id="reviews-status"
         class="reviews-empty-state text-center text-sm text-gray-600 mb-8"
         aria-live="polite"
+        hidden
       >
         Consulta las opiniones publicadas por clientes en Google.
       </p>
@@ -1657,7 +1664,104 @@ const schema = {
           role="list"
           aria-label="Opiniones de clientes en Google"
           tabindex="0"
-        ></div>
+        >
+          <article
+            class="testimonial-card review-card bg-cream p-8 flex flex-col"
+            role="listitem"
+            data-review-author="Paola Lopez Chinchilla"
+            data-review-rating="5"
+            data-review-source="Google"
+          >
+            <div class="flex gap-1 mb-5" role="img" aria-label="5 de 5 estrellas">
+              {[1, 2, 3, 4, 5].map(() => <i class="fa-solid fa-star text-gold text-sm" aria-hidden="true" />)}
+            </div>
+            <p class="review-card__quote font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">
+              Una parada obligatoria si estás en Valladolid. El matcha estaba buenísimo, se nota la calidad y estaba delicioso. Sin duda, volveré a repetir. Muy recomendable. 💚…
+            </p>
+            <footer class="flex items-center gap-3 pt-4 border-t border-gold/15">
+              <div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                <span class="text-gold text-xs font-bold tracking-wide">PL</span>
+              </div>
+              <div>
+                <p class="text-purple font-medium text-sm">Paola Lopez Chinchilla</p>
+                <p class="text-gray-400 text-xs tracking-wide">Google · 5 estrellas</p>
+              </div>
+              <i class="fa-brands fa-google text-gray-300 ml-auto text-lg" aria-hidden="true"></i>
+            </footer>
+          </article>
+          <article
+            class="testimonial-card review-card bg-cream p-8 flex flex-col"
+            role="listitem"
+            data-review-author="Inés"
+            data-review-rating="5"
+            data-review-source="Google"
+          >
+            <div class="flex gap-1 mb-5" role="img" aria-label="5 de 5 estrellas">
+              {[1, 2, 3, 4, 5].map(() => <i class="fa-solid fa-star text-gold text-sm" aria-hidden="true" />)}
+            </div>
+            <p class="review-card__quote font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">
+              el matcha estaba buenisimo, de los mejores de Valladolid sin duda. La chica que nos atendió era super maja también. 100% recomendable este sitio
+            </p>
+            <footer class="flex items-center gap-3 pt-4 border-t border-gold/15">
+              <div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                <span class="text-gold text-xs font-bold tracking-wide">I</span>
+              </div>
+              <div>
+                <p class="text-purple font-medium text-sm">Inés</p>
+                <p class="text-gray-400 text-xs tracking-wide">Google · 5 estrellas</p>
+              </div>
+              <i class="fa-brands fa-google text-gray-300 ml-auto text-lg" aria-hidden="true"></i>
+            </footer>
+          </article>
+          <article
+            class="testimonial-card review-card bg-cream p-8 flex flex-col"
+            role="listitem"
+            data-review-author="Jon Mikel García Zurutuza"
+            data-review-rating="5"
+            data-review-source="Google"
+          >
+            <div class="flex gap-1 mb-5" role="img" aria-label="5 de 5 estrellas">
+              {[1, 2, 3, 4, 5].map(() => <i class="fa-solid fa-star text-gold text-sm" aria-hidden="true" />)}
+            </div>
+            <p class="review-card__quote font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">
+              Café, postres y calidad de servicio insuperables. Muchas gracias por vuestra dedicación, seguid asii!!
+            </p>
+            <footer class="flex items-center gap-3 pt-4 border-t border-gold/15">
+              <div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                <span class="text-gold text-xs font-bold tracking-wide">JM</span>
+              </div>
+              <div>
+                <p class="text-purple font-medium text-sm">Jon Mikel García Zurutuza</p>
+                <p class="text-gray-400 text-xs tracking-wide">Google · 5 estrellas</p>
+              </div>
+              <i class="fa-brands fa-google text-gray-300 ml-auto text-lg" aria-hidden="true"></i>
+            </footer>
+          </article>
+          <article
+            class="testimonial-card review-card bg-cream p-8 flex flex-col"
+            role="listitem"
+            data-review-author="pedro luis lafuente"
+            data-review-rating="5"
+            data-review-source="Google"
+          >
+            <div class="flex gap-1 mb-5" role="img" aria-label="5 de 5 estrellas">
+              {[1, 2, 3, 4, 5].map(() => <i class="fa-solid fa-star text-gold text-sm" aria-hidden="true" />)}
+            </div>
+            <p class="review-card__quote font-serif text-lg text-gray-700 italic font-light leading-relaxed mb-6 flex-grow">
+              Sitio muy agradable para una parada a media tarde, servicio amable y 2 ricos matchas: matcha maracuyá y matcha fruta de dragón.
+            </p>
+            <footer class="flex items-center gap-3 pt-4 border-t border-gold/15">
+              <div class="w-10 h-10 rounded-full bg-purple flex items-center justify-center flex-shrink-0" aria-hidden="true">
+                <span class="text-gold text-xs font-bold tracking-wide">PL</span>
+              </div>
+              <div>
+                <p class="text-purple font-medium text-sm">pedro luis lafuente</p>
+                <p class="text-gray-400 text-xs tracking-wide">Google · 5 estrellas</p>
+              </div>
+              <i class="fa-brands fa-google text-gray-300 ml-auto text-lg" aria-hidden="true"></i>
+            </footer>
+          </article>
+        </div>
         <div id="reviews-controls" class="reviews-controls" role="group" aria-label="Controles de reseñas" hidden>
           <button id="reviews-prev" type="button" aria-label="Reseña anterior" aria-controls="reviews-grid" disabled>
             <svg viewBox="0 0 20 20" fill="none" aria-hidden="true">
@@ -1780,6 +1884,7 @@ const schema = {
       });
       window.addEventListener("resize", scheduleReviewControlUpdate, { passive: true });
 
+      scheduleReviewControlUpdate();
       if (!endpoint) return;
 
       function initials(name) {

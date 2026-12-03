@@ -1,0 +1,2 @@
+[     333ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/:3358
+[     597ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1

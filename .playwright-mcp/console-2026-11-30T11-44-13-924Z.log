@@ -1,0 +1,12 @@
+[     172ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3308
+[     238ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[  982481ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3302
+[  982527ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 8348183ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3302
+[ 8348350ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 8356781ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3302
+[ 8356849ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 8361961ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3302
+[ 8362050ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1
+[ 8368023ms] [INFO] Images loaded lazily and replaced with placeholders. Load events are deferred. See https://go.microsoft.com/fwlink/?linkid=2048113 @ http://localhost:4321/?button-alignment=checked:3302
+[ 8368087ms] [ERROR] Failed to load resource: net::ERR_NAME_NOT_RESOLVED @ https://matizes-google-reviews.tusubdominio.workers.dev/:1

@@ -1,0 +1,3438 @@
+{
+ "url": "http://localhost:4324/",
+ "at": "2026-12-01T08:39:46.607Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 11,
+   "filled": [
+    0.98,
+    0.14,
+    1,
+    1,
+    0.67,
+    0.26,
+    0.29,
+    0.34,
+    0.81,
+    1,
+    1
+   ],
+   "motion": {
+    "elements": 48,
+    "css": 11,
+    "transitions": 37,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 9005,
+     "screens": 10,
+     "words": 780,
+     "img": 24,
+     "video": 0,
+     "canvas": 0,
+     "svg": 54,
+     "sections": 10,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 20,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "photo-1569864358642-9d1684040f43?q=80&w=800&auto",
+      "photo-1551024506-0bccd828d307?q=80&w=600&auto=fo",
+      "photo-1565958011703-44f9829ba187?q=80&w=800&auto",
+      "1c4c05253a-2bef564969f2e25e9664.png",
+      "539421df68-00b49ff082bf978c1d2a.png",
+      "9197ec4187-479ef001cb267f16f8b5.png",
+      "96fb75ed41-f75b3674eca840ad9ed0.png",
+      "be0ca15106-b7cbc54a3b2af8cf47a6.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🎂",
+      "🤩",
+      "😍"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "No es repostería. Es vicio.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 72,
+     "vw": 5,
+     "font": "Cormorant Garamond",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.32,
+     "top": 360,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": null,
+    "headings": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 72,
+      "vw": 5,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.32,
+      "top": 360,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Todo está en los matices",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.39,
+      "top": 1054,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestras Estrellas",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.2,
+      "top": 1756,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Categorías del Menú",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 3158,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tu ocasión, nuestra creación",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 60,
+      "vw": 4.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.39,
+      "top": 4245,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "La historia de tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.66,
+      "top": 4959,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cuéntanos qué sueñas",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 5245,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Diseñamos juntos",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 5795,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Manos a la obra",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "right",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 6323,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lo recibes (y lo devoras)",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 30,
+      "vw": 2.1,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.2,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.26,
+      "top": 6834,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lo que dicen de nosotros",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.83,
+      "top": 7579,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,9",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.04,
+      "top": 7667,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Suscríbete y recibe novedades exclusivas",
+      "words": 5,
+      "chars": 40,
+      "lines": 2,
+      "size": 48,
+      "vw": 3.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.48,
+      "top": 8130,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 4,
+     "mixedFontHeadings": 11
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      30,
+      48,
+      60,
+      72
+     ],
+     "sizeCount": 14,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 4.8
+     },
+     "measureChars": 54,
+     "max": {
+      "size": 72,
+      "vw": 5,
+      "font": "Cormorant Garamond",
+      "text": "No es repostería."
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.071,
+     "microSamples": [
+      "Nuestra Filosofía",
+      "Pedidos Especiales",
+      "De tu idea a tu mesa",
+      "Capítulo uno",
+      "Matizes",
+      "Estilo"
+     ],
+     "upperShare": 0.16,
+     "centerShare": 0.16,
+     "smallText": 31
+    },
+    "eyebrows": [
+     {
+      "text": "Nuestra Filosofía",
+      "above": "Todo está en los matices",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 1017
+     },
+     {
+      "text": "Pedidos Especiales",
+      "above": "Tu ocasión, nuestra creación",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 4208
+     },
+     {
+      "text": "De tu idea a tu mesa",
+      "above": "La historia de tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 4926
+     },
+     {
+      "text": "Capítulo uno",
+      "above": "Cuéntanos qué sueñas",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 5214
+     },
+     {
+      "text": "Capítulo dos",
+      "above": "Diseñamos juntos",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 5765
+     },
+     {
+      "text": "Capítulo tres",
+      "above": "Manos a la obra",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 6293
+     },
+     {
+      "text": "Final feliz",
+      "above": "Lo recibes (y lo devoras)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 6804
+     },
+     {
+      "text": "Opiniones de Google",
+      "above": "Lo que dicen de nosotros",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 7546
+     },
+     {
+      "text": "Mantente al día",
+      "above": "Suscríbete y recibe novedades exclusivas",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 8094
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf8f4",
+       "top": 0,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f3efe8",
+       "top": 1644,
+       "hsl": {
+        "h": 38,
+        "s": 0.31,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#820057",
+       "top": 3046,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 8508,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#4b5563",
+       "share": 0.26
+      },
+      {
+       "color": "#61595c",
+       "share": 0.26
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.12
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.12
+      },
+      {
+       "color": "#820057",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Estrellas",
+       "ratio": 2,
+       "need": 3,
+       "size": 48,
+       "fg": "#c9a84c",
+       "bg": "#f3efe8"
+      },
+      {
+       "text": "Nuestra Filosofía",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "matices",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 60,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Pedidos Especiales",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "creación",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 60,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "De tu idea a tu mesa",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 1,
+     "radius": 0,
+     "height": 32,
+     "withShadow": 1,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 12,
+     "heroLabels": [
+      "Descubrir Colección"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 13,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.stitch-card-1.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px",
+      "div.stitch-card-2.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px",
+      "div.stitch-card-3.absolute → rgba(30, 27, 24, 0.12) 0px 2px 8px 0px",
+      "a.card-hover.bg-cream → rgba(130, 0, 87, 0.07) 0px 1px 0px 0px"
+     ],
+     "gradients": 1,
+     "scrims": 6,
+     "gradientSamples": [
+      "div.absolute.inset-0 → radial-gradient(circle, rgb(201, 168, 76) 1px, rgba(0, 0, 0, 0) 1px)"
+     ],
+     "gradientText": 0,
+     "hairlines": 8,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 1440px",
+      "div.bg-cream-dark.px-6 374px",
+      "div.border-t.border-white/10 1200px",
+      "div.absolute.top-0 1440px rule",
+      "div.absolute.bottom-0 1440px rule"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 19,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1870
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.08
+     }
+    ],
+    "nav": {
+     "links": 9,
+     "fixed": true,
+     "height": 81,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 brands",
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 9005,
+    "margins": {
+     "left": 120,
+     "right": 120
+    },
+    "sections": [
+     {
+      "sel": "section#hero-stitch.hero-active.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 13,
+      "media": 3,
+      "middle": 194,
+      "heading": {
+       "text": "No es repostería.",
+       "size": 72,
+       "tag": "h1"
+      },
+      "left": 144,
+      "right": 116,
+      "textLeft": 144,
+      "textRight": 856,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#brand-statement.py-20.lg:py-28",
+      "tag": "section",
+      "top": 900,
+      "height": 744,
+      "words": 73,
+      "media": 1,
+      "middle": 86,
+      "heading": {
+       "text": "Todo está en los",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 120,
+      "textRight": 120,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured-products.py-20.lg:py-28",
+      "tag": "section",
+      "top": 1644,
+      "height": 1402,
+      "words": 144,
+      "media": 6,
+      "middle": 32,
+      "heading": {
+       "text": "Nuestras",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 120,
+      "textRight": 139,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#categories.py-20.lg:py-28",
+      "tag": "section",
+      "top": 3046,
+      "height": 968,
+      "words": 16,
+      "media": 6,
+      "middle": 28,
+      "heading": {
+       "text": "Categorías del",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 140,
+      "textRight": 386,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#special-order.py-20.lg:py-28",
+      "tag": "section",
+      "top": 4014,
+      "height": 784,
+      "words": 41,
+      "media": 4,
+      "middle": 64,
+      "heading": {
+       "text": "Tu ocasión,",
+       "size": 60,
+       "tag": "h2"
+      },
+      "left": 120,
+      "right": 125,
+      "textLeft": 752,
+      "textRight": 125,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#como-funciona.py-24.lg:py-32",
+      "tag": "section",
+      "top": 4798,
+      "height": 2635,
+      "words": 394,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "La historia de",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 249,
+      "right": 250,
+      "textLeft": 249,
+      "textRight": 250,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#testimonials.py-20.lg:py-28",
+      "tag": "section",
+      "top": 7434,
+      "height": 548,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Lo que dicen de",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 498,
+      "right": 498,
+      "textLeft": 498,
+      "textRight": 498,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter-cta.py-20.lg:py-28",
+      "tag": "section",
+      "top": 7982,
+      "height": 527,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Suscríbete y recibe",
+       "size": 48,
+       "tag": "h2"
+      },
+      "left": 400,
+      "right": 400,
+      "textLeft": 400,
+      "textRight": 400,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 8508,
+      "height": 497,
+      "words": 45,
+      "media": 0,
+      "middle": 240,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 120,
+      "right": 120,
+      "textLeft": 120,
+      "textRight": 120,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 6004,
+      "height": 288
+     }
+    ],
+    "h1s": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "size": 72,
+      "top": 360,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 140,
+      "n": 7
+     },
+     {
+      "x": 120,
+      "n": 6
+     },
+     {
+      "x": 549,
+      "n": 6
+     },
+     {
+      "x": 816,
+      "n": 6
+     },
+     {
+      "x": 959,
+      "n": 6
+     },
+     {
+      "x": 752,
+      "n": 4
+     },
+     {
+      "x": 941,
+      "n": 2
+     },
+     {
+      "x": 279,
+      "n": 1
+     },
+     {
+      "x": 920,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 39,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0.18,
+    "voidBox": {
+     "x": 0,
+     "y": 660,
+     "w": 960,
+     "h": 240
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 10,
+   "filled": [
+    0.99,
+    1,
+    0.18,
+    1,
+    0.47,
+    0.69,
+    0.63,
+    0.58,
+    0.84,
+    1
+   ],
+   "motion": {
+    "elements": 48,
+    "css": 11,
+    "transitions": 37,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 10032,
+     "screens": 9.8,
+     "words": 770,
+     "img": 24,
+     "video": 0,
+     "canvas": 0,
+     "svg": 54,
+     "sections": 10,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 19,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "photo-1569864358642-9d1684040f43?q=80&w=800&auto",
+      "photo-1565958011703-44f9829ba187?q=80&w=800&auto",
+      "1c4c05253a-2bef564969f2e25e9664.png",
+      "539421df68-00b49ff082bf978c1d2a.png",
+      "9197ec4187-479ef001cb267f16f8b5.png",
+      "96fb75ed41-f75b3674eca840ad9ed0.png",
+      "be0ca15106-b7cbc54a3b2af8cf47a6.png",
+      "7438793c2a-f6fd1c1966279610809f.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🎂",
+      "🤩",
+      "😍"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "No es repostería. Es vicio.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 40,
+     "vw": 5.2,
+     "font": "Cormorant Garamond",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "left",
+     "widthRatio": 0.36,
+     "top": 312,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": null,
+    "headings": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.36,
+      "top": 312,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Todo está en los matices",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.44,
+      "top": 877,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestras Estrellas",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.28,
+      "top": 1527,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Categorías del Menú",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 3261,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tu ocasión, nuestra creación",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.44,
+      "top": 4397,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "La historia de tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 5029,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Lo que dicen de nosotros",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 8601,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,9",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 6.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.07,
+      "top": 8681,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Suscríbete y recibe novedades exclusivas",
+      "words": 5,
+      "chars": 40,
+      "lines": 2,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 9081,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 9,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 0,
+     "centered": 4,
+     "medianWords": 5,
+     "mixedFontHeadings": 7
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      36,
+      40,
+      48
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 4.8
+     },
+     "measureChars": 103,
+     "max": {
+      "size": 48,
+      "vw": 6.3,
+      "font": "Cormorant Garamond",
+      "text": "4,9"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.071,
+     "microSamples": [
+      "Nuestra Filosofía",
+      "Pedidos Especiales",
+      "De tu idea a tu mesa",
+      "Capítulo uno",
+      "Matizes",
+      "Estilo"
+     ],
+     "upperShare": 0.15,
+     "centerShare": 0.16,
+     "smallText": 31
+    },
+    "eyebrows": [
+     {
+      "text": "Nuestra Filosofía",
+      "above": "Todo está en los matices",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 840
+     },
+     {
+      "text": "Pedidos Especiales",
+      "above": "Tu ocasión, nuestra creación",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 4360
+     },
+     {
+      "text": "De tu idea a tu mesa",
+      "above": "La historia de tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 4996
+     },
+     {
+      "text": "Opiniones de Google",
+      "above": "Lo que dicen de nosotros",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 8568
+     },
+     {
+      "text": "Mantente al día",
+      "above": "Suscríbete y recibe novedades exclusivas",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 9044
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf8f4",
+       "top": 0,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f3efe8",
+       "top": 1447,
+       "hsl": {
+        "h": 38,
+        "s": 0.31,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#820057",
+       "top": 3181,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 9407,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#61595c",
+       "share": 0.26
+      },
+      {
+       "color": "#4b5563",
+       "share": 0.25
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.12
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.12
+      },
+      {
+       "color": "#820057",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Estrellas",
+       "ratio": 2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#f3efe8"
+      },
+      {
+       "text": "Nuestra Filosofía",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "matices",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Pedidos Especiales",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "creación",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "De tu idea a tu mesa",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 1,
+     "radius": 0,
+     "height": 32,
+     "withShadow": 1,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 12,
+     "heroLabels": [
+      "Descubrir Colección"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 9,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.stitch-card-1.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px",
+      "div.stitch-card-2.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px",
+      "div.stitch-card-3.absolute → rgba(30, 27, 24, 0.12) 0px 2px 8px 0px",
+      "a.card-hover.bg-cream → rgba(130, 0, 87, 0.07) 0px 1px 0px 0px"
+     ],
+     "gradients": 1,
+     "scrims": 6,
+     "gradientSamples": [
+      "div.absolute.inset-0 → radial-gradient(circle, rgb(201, 168, 76) 1px, rgba(0, 0, 0, 0) 1px)"
+     ],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 768px",
+      "div.bg-cream-dark.px-6 718px",
+      "div.border-t.border-white/10 720px",
+      "div.absolute.top-0 768px rule",
+      "div.absolute.bottom-0 768px rule"
+     ],
+     "outlinedBoxes": 11,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 13,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 1612
+      }
+     ]
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 brands",
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 10032,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section#hero-stitch.hero-active.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 760,
+      "words": 13,
+      "media": 2,
+      "middle": 152,
+      "heading": {
+       "text": "No es repostería.",
+       "size": 40,
+       "tag": "h1"
+      },
+      "left": 32,
+      "right": 15,
+      "textLeft": 32,
+      "textRight": 492,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#brand-statement.py-20.lg:py-28",
+      "tag": "section",
+      "top": 760,
+      "height": 687,
+      "words": 73,
+      "media": 1,
+      "middle": 53,
+      "heading": {
+       "text": "Todo está en los",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured-products.py-20.lg:py-28",
+      "tag": "section",
+      "top": 1447,
+      "height": 1734,
+      "words": 144,
+      "media": 6,
+      "middle": 24,
+      "heading": {
+       "text": "Nuestras",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 43,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#categories.py-20.lg:py-28",
+      "tag": "section",
+      "top": 3181,
+      "height": 1095,
+      "words": 16,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Categorías del",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 44,
+      "textRight": 216,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#special-order.py-20.lg:py-28",
+      "tag": "section",
+      "top": 4276,
+      "height": 624,
+      "words": 41,
+      "media": 4,
+      "middle": 40,
+      "heading": {
+       "text": "Tu ocasión,",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 36,
+      "textLeft": 404,
+      "textRight": 36,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#como-funciona.py-24.lg:py-32",
+      "tag": "section",
+      "top": 4900,
+      "height": 3588,
+      "words": 394,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "La historia de",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 26,
+      "textLeft": 24,
+      "textRight": 26,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#testimonials.py-20.lg:py-28",
+      "tag": "section",
+      "top": 8488,
+      "height": 476,
+      "words": 28,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "4,9",
+       "size": 48,
+       "tag": "span"
+      },
+      "left": 211,
+      "right": 207,
+      "textLeft": 211,
+      "textRight": 207,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter-cta.py-20.lg:py-28",
+      "tag": "section",
+      "top": 8964,
+      "height": 443,
+      "words": 26,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Suscríbete y recibe",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 99,
+      "right": 99,
+      "textLeft": 99,
+      "textRight": 99,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 9407,
+      "height": 625,
+      "words": 45,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 24,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "size": 40,
+      "top": 312,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 21
+     },
+     {
+      "x": 44,
+      "n": 8
+     },
+     {
+      "x": 404,
+      "n": 7
+     },
+     {
+      "x": 420,
+      "n": 6
+     },
+     {
+      "x": 124,
+      "n": 3
+     },
+     {
+      "x": 107,
+      "n": 1
+     },
+     {
+      "x": 143,
+      "n": 1
+     },
+     {
+      "x": 505,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 48,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 12,
+   "filled": [
+    0.83,
+    0.85,
+    0.06,
+    1,
+    1,
+    1,
+    1,
+    0.59,
+    0.57,
+    0.68,
+    0.69,
+    0.71
+   ],
+   "motion": {
+    "elements": 48,
+    "css": 11,
+    "transitions": 37,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 12763,
+     "screens": 15.1,
+     "words": 770,
+     "img": 24,
+     "video": 0,
+     "canvas": 0,
+     "svg": 54,
+     "sections": 10,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 0,
+     "uiAbuse": false,
+     "realPictures": 20,
+     "videoCount": 0,
+     "uiPictures": 0,
+     "pictureSamples": [
+      "photo-1569864358642-9d1684040f43?q=80&w=800&auto",
+      "photo-1551024506-0bccd828d307?q=80&w=600&auto=fo",
+      "photo-1565958011703-44f9829ba187?q=80&w=800&auto",
+      "1c4c05253a-2bef564969f2e25e9664.png",
+      "539421df68-00b49ff082bf978c1d2a.png",
+      "9197ec4187-479ef001cb267f16f8b5.png",
+      "96fb75ed41-f75b3674eca840ad9ed0.png",
+      "be0ca15106-b7cbc54a3b2af8cf47a6.png"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [
+      "🎂",
+      "🤩",
+      "😍"
+     ],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "No es repostería. Es vicio.",
+     "words": 5,
+     "chars": 27,
+     "lines": 2,
+     "size": 43.2,
+     "vw": 11.1,
+     "font": "Cormorant Garamond",
+     "weight": 500,
+     "tracking": -0.025,
+     "leading": 0.95,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "center",
+     "position": "center",
+     "widthRatio": 0.68,
+     "top": 158,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": null,
+    "headings": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "words": 5,
+      "chars": 27,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 11.1,
+      "font": "Cormorant Garamond",
+      "weight": 500,
+      "tracking": -0.025,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.68,
+      "top": 158,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "Todo está en los matices",
+      "words": 5,
+      "chars": 24,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 961,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Nuestras Estrellas",
+      "words": 2,
+      "chars": 18,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2079,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "2,00 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 2592,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "5,00 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 3092,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "1,80 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 3570,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "6,00 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 4070,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "5,00 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 4547,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "4,50 €",
+      "words": 2,
+      "chars": 6,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.15,
+      "top": 5048,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Categorías del Menú",
+      "words": 3,
+      "chars": 19,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 5264,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Tu ocasión, nuestra creación",
+      "words": 4,
+      "chars": 28,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 6300,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "La historia de tu pedido",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": -0.035,
+      "leading": 1.04,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 7433,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Cuéntanos qué sueñas",
+      "words": 3,
+      "chars": 20,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 8010,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Diseñamos juntos",
+      "words": 2,
+      "chars": 16,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 8858,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Matizes",
+      "words": 1,
+      "chars": 7,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 400,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": true,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.71,
+      "top": 9255,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Manos a la obra",
+      "words": 4,
+      "chars": 15,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 9557,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lo recibes (y lo devoras)",
+      "words": 5,
+      "chars": 25,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.33,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 10335,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Lo que dicen de nosotros",
+      "words": 5,
+      "chars": 24,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 10961,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "4,9",
+      "words": 1,
+      "chars": 3,
+      "lines": 1,
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.14,
+      "top": 11019,
+      "tag": "span",
+      "kind": "heading"
+     },
+     {
+      "text": "Suscríbete y recibe novedades exclusivas",
+      "words": 5,
+      "chars": 40,
+      "lines": 2,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Cormorant Garamond",
+      "weight": 300,
+      "tracking": 0,
+      "leading": 1.11,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "center",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 11503,
+      "mixedFonts": [
+       "Cormorant Garamond",
+       "Cormorant Garamond italic"
+      ],
+      "tag": "h2",
+      "kind": "heading"
+     }
+    ],
+    "headingSummary": {
+     "count": 20,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 1,
+     "centered": 6,
+     "medianWords": 2,
+     "mixedFontHeadings": 11
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Jost",
+       "share": 0.88,
+       "mono": false
+      },
+      {
+       "family": "Cormorant Garamond",
+       "share": 0.12,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      16,
+      18,
+      20,
+      24,
+      36,
+      43,
+      48
+     ],
+     "sizeCount": 13,
+     "notLoaded": [],
+     "body": {
+      "font": "Jost",
+      "size": 14,
+      "leading": 1.63,
+      "weight": 300,
+      "tracking": 0,
+      "contrast": 4.8
+     },
+     "measureChars": 49,
+     "max": {
+      "size": 48,
+      "vw": 12.3,
+      "font": "Cormorant Garamond",
+      "text": "4,9"
+     },
+     "monoShare": 0,
+     "monoProseShare": 0,
+     "monoFamilies": [],
+     "monoSamples": [],
+     "microLabels": 21,
+     "microLabelShare": 0.071,
+     "microSamples": [
+      "Nuestra Filosofía",
+      "Pedidos Especiales",
+      "De tu idea a tu mesa",
+      "Capítulo uno",
+      "Matizes",
+      "Estilo"
+     ],
+     "upperShare": 0.15,
+     "centerShare": 0.17,
+     "smallText": 31
+    },
+    "eyebrows": [
+     {
+      "text": "Nuestra Filosofía",
+      "above": "Todo está en los matices",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 924
+     },
+     {
+      "text": "Pedidos Especiales",
+      "above": "Tu ocasión, nuestra creación",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 6263
+     },
+     {
+      "text": "De tu idea a tu mesa",
+      "above": "La historia de tu pedido",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 7400
+     },
+     {
+      "text": "Capítulo uno",
+      "above": "Cuéntanos qué sueñas",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 7980
+     },
+     {
+      "text": "Capítulo dos",
+      "above": "Diseñamos juntos",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 8828
+     },
+     {
+      "text": "Capítulo tres",
+      "above": "Manos a la obra",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 9527
+     },
+     {
+      "text": "Final feliz",
+      "above": "Lo recibes (y lo devoras)",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 9.6,
+      "top": 10304
+     },
+     {
+      "text": "Opiniones de Google",
+      "above": "Lo que dicen de nosotros",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 10928
+     },
+     {
+      "text": "Mantente al día",
+      "above": "Suscríbete y recibe novedades exclusivas",
+      "upper": true,
+      "tracked": true,
+      "mono": false,
+      "pill": false,
+      "size": 11.2,
+      "top": 11467
+     }
+    ],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#faf8f4",
+     "bodyBgHsl": {
+      "h": 40,
+      "s": 0.37,
+      "l": 0.97
+     },
+     "dark": false,
+     "sectionBgs": [
+      {
+       "color": "#faf8f4",
+       "top": 0,
+       "hsl": {
+        "h": 40,
+        "s": 0.37,
+        "l": 0.97
+       }
+      },
+      {
+       "color": "#f3efe8",
+       "top": 1999,
+       "hsl": {
+        "h": 38,
+        "s": 0.31,
+        "l": 0.93
+       }
+      },
+      {
+       "color": "#fffdfa",
+       "top": 2213,
+       "hsl": {
+        "h": 36,
+        "s": 1,
+        "l": 0.99
+       }
+      },
+      {
+       "color": "#820057",
+       "top": 5184,
+       "hsl": {
+        "h": 320,
+        "s": 1,
+        "l": 0.25
+       }
+      },
+      {
+       "color": "#111827",
+       "top": 11883,
+       "hsl": {
+        "h": 221,
+        "s": 0.39,
+        "l": 0.11
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#61595c",
+       "share": 0.26
+      },
+      {
+       "color": "#4b5563",
+       "share": 0.25
+      },
+      {
+       "color": "#c9a84c",
+       "share": 0.12
+      },
+      {
+       "color": "#6b7280",
+       "share": 0.12
+      },
+      {
+       "color": "#820057",
+       "share": 0.12
+      }
+     ],
+     "button": {
+      "bg": "#c9a84c",
+      "hsl": {
+       "h": 44,
+       "s": 0.54,
+       "l": 0.54
+      },
+      "fg": "#820057"
+     },
+     "lowContrast": [
+      {
+       "text": "Estrellas",
+       "ratio": 2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#f3efe8"
+      },
+      {
+       "text": "Nuestra Filosofía",
+       "ratio": 2.2,
+       "need": 4.5,
+       "size": 11.2,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "matices",
+       "ratio": 2.2,
+       "need": 3,
+       "size": 36,
+       "fg": "#c9a84c",
+       "bg": "#faf8f4"
+      },
+      {
+       "text": "Viennoiserie",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#c9a84c",
+       "bg": "#fffdfa"
+      },
+      {
+       "text": "Creaciones Individuales",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#c9a84c",
+       "bg": "#fffdfa"
+      },
+      {
+       "text": "Cakes de Autor",
+       "ratio": 2.3,
+       "need": 4.5,
+       "size": 12,
+       "fg": "#c9a84c",
+       "bg": "#fffdfa"
+      }
+     ]
+    },
+    "buttons": {
+     "count": 14,
+     "inHero": 1,
+     "radius": 0,
+     "height": 32,
+     "withShadow": 1,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 12,
+     "heroLabels": [
+      "Descubrir Colección"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 9,
+     "shadowOverlay": 0,
+     "shadowSamples": [
+      "div.row-span-2.h-full → rgba(30, 27, 24, 0.08) 0px 4px 16px 0px",
+      "div.h-full.bg-white → rgba(30, 27, 24, 0.08) 0px 4px 16px 0px",
+      "div.h-full.overflow-hidden → rgba(30, 27, 24, 0.14) 0px 4px 16px 0px",
+      "a.card-hover.bg-cream → rgba(130, 0, 87, 0.07) 0px 1px 0px 0px"
+     ],
+     "gradients": 1,
+     "scrims": 6,
+     "gradientSamples": [
+      "div.absolute.inset-0 → radial-gradient(circle, rgb(201, 168, 76) 1px, rgba(0, 0, 0, 0) 1px)"
+     ],
+     "gradientText": 0,
+     "hairlines": 7,
+     "hairlineSamples": [
+      "header#header.fixed.top-0 390px",
+      "div.bg-cream-dark.px-6 340px",
+      "div.border-t.border-white/10 342px",
+      "div.absolute.top-0 390px rule",
+      "div.absolute.bottom-0 390px rule"
+     ],
+     "outlinedBoxes": 9,
+     "dashed": 0,
+     "blurred": 1,
+     "roundedBoxes": 2,
+     "boxRadius": 99,
+     "squareMedia": 7,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": [
+      {
+       "count": 6,
+       "iconTopped": false,
+       "rounded": false,
+       "top": 2213
+      }
+     ]
+    },
+    "heroMedia": [
+     {
+      "type": "img",
+      "ratio": 0.18
+     },
+     {
+      "type": "img",
+      "ratio": 0.09
+     },
+     {
+      "type": "img",
+      "ratio": 0.09
+     }
+    ],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 65,
+     "floatingPill": false,
+     "blur": true
+    },
+    "fontsLoaded": [
+     "font awesome 6 brands",
+     "font awesome 6 free",
+     "cormorant garamond",
+     "jost"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 12763,
+    "margins": {
+     "left": 24,
+     "right": 24
+    },
+    "sections": [
+     {
+      "sel": "section#hero-stitch.hero-active.relative",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 13,
+      "media": 3,
+      "middle": 0,
+      "heading": {
+       "text": "No es repostería.",
+       "size": 43,
+       "tag": "h1"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 63,
+      "textRight": 63,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#brand-statement.py-20.lg:py-28",
+      "tag": "section",
+      "top": 844,
+      "height": 1155,
+      "words": 73,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Todo está en los",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 30,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#featured-products.py-20.lg:py-28",
+      "tag": "section",
+      "top": 1999,
+      "height": 3185,
+      "words": 144,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Nuestras",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 54,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#categories.py-20.lg:py-28",
+      "tag": "section",
+      "top": 5184,
+      "height": 999,
+      "words": 16,
+      "media": 6,
+      "middle": 0,
+      "heading": {
+       "text": "Categorías del",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 44,
+      "textRight": 67,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#special-order.py-20.lg:py-28",
+      "tag": "section",
+      "top": 6183,
+      "height": 1121,
+      "words": 41,
+      "media": 4,
+      "middle": 0,
+      "heading": {
+       "text": "Tu ocasión,",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 24,
+      "textLeft": 24,
+      "textRight": 38,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#como-funciona.py-24.lg:py-32",
+      "tag": "section",
+      "top": 7304,
+      "height": 3522,
+      "words": 383,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "La historia de",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 24,
+      "right": 29,
+      "textLeft": 24,
+      "textRight": 29,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#testimonials.py-20.lg:py-28",
+      "tag": "section",
+      "top": 10826,
+      "height": 539,
+      "words": 13,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "4,9",
+       "size": 48,
+       "tag": "span"
+      },
+      "left": 48,
+      "right": 48,
+      "textLeft": 48,
+      "textRight": 48,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#newsletter-cta.py-20.lg:py-28",
+      "tag": "section",
+      "top": 11365,
+      "height": 519,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.bg-gray-900.text-white",
+      "tag": "footer",
+      "top": 11883,
+      "height": 880,
+      "words": 45,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Navegación",
+       "size": 12,
+       "tag": "h4"
+      },
+      "left": 24,
+      "right": 61,
+      "textLeft": 24,
+      "textRight": 61,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 10560,
+      "height": 452
+     },
+     {
+      "top": 11148,
+      "height": 796
+     }
+    ],
+    "h1s": [
+     {
+      "text": "No es repostería. Es vicio.",
+      "size": 43,
+      "top": 158,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 24,
+      "n": 23
+     },
+     {
+      "x": 44,
+      "n": 14
+     },
+     {
+      "x": 124,
+      "n": 4
+     },
+     {
+      "x": 225,
+      "n": 3
+     },
+     {
+      "x": 107,
+      "n": 1
+     },
+     {
+      "x": 143,
+      "n": 1
+     }
+    ],
+    "leftBlocks": 46,
+    "bodySize": 14,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "mixed-font-headline",
+   "width": 1440,
+   "message": "11 headline(s) switch typeface or to italic mid-line (the \"one italic serif word\" move).",
+   "fix": "Set the whole headline in one face. Emphasis comes from the words.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "eyebrow",
+   "width": 1440,
+   "message": "9 eyebrow/kicker label(s) above headings: \"Nuestra Filosofía\" above \"Todo está en los matices\"; \"Pedidos Especiales\" above \"Tu ocasión, nuestra creación\"; \"De tu idea a tu mesa\" above \"La historia de tu pedido\"; \"Capítulo uno\" above \"Cuéntanos qué sueñas\"; \"Capítulo dos\" above \"Diseñamos juntos\"",
+   "fix": "Delete them. If the label carried real information, fold it into the headline or the supporting sentence.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "micro-label",
+   "width": 1440,
+   "message": "21 tiny uppercase letter-spaced labels (e.g. \"Nuestra Filosofía\", \"Pedidos Especiales\", \"De tu idea a tu mesa\", \"Capítulo uno\").",
+   "fix": "Use sentence-case text at a readable size, or delete the label.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "emoji",
+   "width": 1440,
+   "message": "Emoji in the page: 🎂 🤩 😍",
+   "fix": "Remove. Use words or real imagery.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "gradient",
+   "width": 1440,
+   "message": "1 gradient fill(s): div.absolute.inset-0 → radial-gradient(circle, rgb(201, 168, 76) 1px, rgba(0, 0, 0, 0) 1px)",
+   "fix": "Use a flat colour or a real image. The only gradient allowed by default is a neutral scrim over a photo for legibility.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "shadow",
+   "width": 1440,
+   "message": "13 box-shadow(s) on elements at rest: div.stitch-card-1.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px | div.stitch-card-2.absolute → rgba(30, 27, 24, 0.05) 0px 1px 2px 0px | div.stitch-card-3.absolute → rgba(30, 27, 24, 0.12) 0px 2px 8px 0px",
+   "fix": "Remove. Separate surfaces with a tone step or space. Shadows are for things that really float (menus, dialogs, sticky bars).",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "button-fx",
+   "width": 1440,
+   "message": "Buttons with shadow/glow.",
+   "fix": "Flat fill, one colour.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "hairline",
+   "width": 1440,
+   "message": "8 thin rule(s)/divider line(s): header#header.fixed.top-0 1440px | div.bg-cream-dark.px-6 374px | div.border-t.border-white/10 1200px | div.absolute.top-0 1440px rule",
+   "fix": "Delete. Separate with space, a tone change, or scale. Lines are only for real tables and form fields.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "outlined-box",
+   "width": 1440,
+   "message": "9 boxes drawn with a 1px outline.",
+   "fix": "Define a surface by its fill (one tone step from the page) or leave the content unboxed.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (page background #faf8f4, section #faf8f4, section #f3efe8).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "contrast",
+   "width": 1440,
+   "message": "Unreadable text: \"Estrellas\" 2:1 (#c9a84c on #f3efe8); \"Nuestra Filosofía\" 2.2:1 (#c9a84c on #faf8f4); \"matices\" 2.2:1 (#c9a84c on #faf8f4); \"Pedidos Especiales\" 2.2:1 (#c9a84c on #faf8f4)",
+   "fix": "Raise contrast to at least 4.5:1 for text, 3:1 for large display.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "size-count",
+   "width": 1440,
+   "message": "14 different font sizes (8, 9, 10, 11, 12, 14, 16, 18, 20, 24, 30, 48, 60, 72).",
+   "fix": "A page needs about five: display, heading, lead, body, small.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "body-size",
+   "width": 1440,
+   "message": "Body text is 14px (the size most of the running text is set in).",
+   "fix": "Body copy 16–20px. Map small sizes from blueprints onto your body step.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "grey-body",
+   "width": 1440,
+   "message": "The running text is a soft grey on its ground (4.8:1).",
+   "fix": "Set body copy in the full ink (7:1 or more). Keep the muted ink for secondary notes; pages read thin and unfinished when everything is grey.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "FAIL",
+   "id": "small-text",
+   "width": 1440,
+   "message": "31 text blocks under 13px.",
+   "fix": "Nothing meant to be read goes below 13px.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "FAIL",
+   "id": "late-title",
+   "width": 1440,
+   "message": "The title is not readable 1.2s after the page loaded (it has no size yet).",
+   "fix": "Put the headline in the HTML, painted on the first frame; the load sequence only adds arrival and is settled by 1.2s (references/motion.md, \"Load sequence in 1.2 seconds\"). No preloader, no gate, no waiting for the load event.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "ragged-edges",
+   "width": 1440,
+   "message": "Left-aligned text starts at 9 different lines (140px, 120px, 549px, 816px, 959px, 752px, 941px); the three most used hold only 49% of it.",
+   "fix": "Pick two or three anchor lines from the grid and start every heading and paragraph on one of them."
+  },
+  {
+   "level": "FAIL",
+   "id": "covered-text",
+   "width": 1440,
+   "message": "Large text lies under another element at some scroll position: \"No es repostería.\" (screen 1, 100% hidden); \"Es vicio.\" (screen 1, 100% hidden); \"Todo está en los matices\" (screen 2, 100% hidden); \"Nuestras Estrellas\" (screen 2, 100% hidden)",
+   "fix": "Nothing may sit on top of a headline or statement. Move the picture, shorten the pinned run, or raise the text above it (z-index) and give it a ground.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "measure",
+   "width": 768,
+   "message": "Longest paragraph runs about 103 characters per line.",
+   "fix": "Cap paragraphs at 45–75 characters (max-width: 60ch)."
+  },
+  {
+   "level": "FAIL",
+   "id": "blank-gap",
+   "width": 390,
+   "message": "2 stretch(es) of the page hold nothing at all: 796px at 11148px; 452px at 10560px (the screen is 844px tall).",
+   "fix": "Close the gap: a section gap is 120–240px on desktop and 72–112px on a phone. Look for a min-height: 100vh on a short section, an empty grid row, a hidden element still holding its space, or a reveal that never fired. A deliberate rest is a placed picture or colour field, not nothing."
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\desktop-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\desktop-page-01.jpg",
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\desktop-page-02.jpg",
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\desktop-page-03.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\tablet-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\tablet-page-01.jpg",
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\mobile-fold.jpg",
+   "pages": [
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\mobile-page-01.jpg",
+    "C:\\Users\\diego\\Downloads\\matizes_v2-main\\.taste-skill\\pdf-audit\\mobile-page-02.jpg"
+   ],
+   "film": []
+  }
+ ]
+}

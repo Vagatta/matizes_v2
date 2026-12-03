@@ -10,10 +10,42 @@ test("homepage has no fabricated review cards or aggregate defaults", () => {
   assert.doesNotMatch(homePage, /Basado en \+120 reseñas/);
 });
 
-test("homepage shows the requested Google rating with five stars", () => {
+test("homepage shows the known Google rating before reviews finish loading", () => {
+  const summary = homePage.match(/<div\b(?=[^>]*\bid="reviews-summary")[^>]*>/)?.[0];
+  const rating = homePage.match(/<span\b(?=[^>]*\bid="reviews-rating")[^>]*>/)?.[0];
+
+  assert.ok(summary);
+  assert.doesNotMatch(summary, /\bhidden\b/);
+  assert.ok(rating);
+  assert.doesNotMatch(rating, /\bhidden\b/);
   assert.match(homePage, /id="reviews-rating"[^>]*>4,9<\/span>/);
   assert.match(homePage, /id="reviews-stars"[\s\S]*?\[1, 2, 3, 4, 5\]\.map/);
   assert.match(homePage, /id="reviews-count"[^>]*>Valoración en Google<\/span>/);
+});
+
+test("homepage includes the recent positive Google reviews as fallback cards", () => {
+  const gridStart = homePage.indexOf('id="reviews-grid"');
+  const controlsStart = homePage.indexOf('id="reviews-controls"', gridStart);
+  const gridMarkup = homePage.slice(gridStart, controlsStart);
+  const status = homePage.match(/<p\b(?=[^>]*\bid="reviews-status")[^>]*>/)?.[0];
+  const expectedReviews = [
+    ["Paola Lopez Chinchilla", "Una parada obligatoria si estás en Valladolid."],
+    ["Inés", "100% recomendable este sitio"],
+    ["Jon Mikel García Zurutuza", "Café, postres y calidad de servicio insuperables."],
+    ["pedro luis lafuente", "2 ricos matchas: matcha maracuyá y matcha fruta de dragón."],
+  ];
+
+  assert.notEqual(gridStart, -1);
+  assert.notEqual(controlsStart, -1);
+  assert.match(status ?? "", /\bhidden\b/);
+  assert.match(homePage, /\.reviews-empty-state\[hidden\][^{]*\{[^}]*display:\s*none\s*!important/s);
+  assert.equal((gridMarkup.match(/data-review-rating="5"/g) ?? []).length, expectedReviews.length);
+  assert.equal((gridMarkup.match(/data-review-source="Google"/g) ?? []).length, expectedReviews.length);
+
+  for (const [author, quote] of expectedReviews) {
+    assert.ok(gridMarkup.includes(`data-review-author="${author}"`), `missing review by ${author}`);
+    assert.ok(gridMarkup.includes(quote), `missing quoted text from ${author}`);
+  }
 });
 
 test("homepage uses a configured Worker URL, not the placeholder host", () => {

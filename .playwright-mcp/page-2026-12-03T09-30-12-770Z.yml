@@ -1,0 +1,360 @@
+- generic "Google Maps" [ref=f1e2]:
+  - generic:
+    - generic:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - dialog "Inicia sesión para disfrutar de lo mejor de Google Maps":
+                - group [ref=f1e465]:
+                  - generic [ref=f1e466]:
+                    - generic [ref=f1e467]: Inicia sesión para disfrutar de lo mejor de Google Maps
+                    - list [ref=f1e468]:
+                      - listitem [ref=f1e469]:
+                        - generic [aria-hidden] [ref=f1e470]: 
+                        - generic [ref=f1e471]: "Reseñas y fotos: consulta y haz búsquedas en todas las reseñas y fotos."
+                      - listitem [ref=f1e472]:
+                        - generic [aria-hidden] [ref=f1e473]: 
+                        - generic [ref=f1e474]: "Sitios guardados: haz un seguimiento de tus favoritos con listas que puedes compartir."
+                      - listitem [ref=f1e475]:
+                        - generic [aria-hidden] [ref=f1e476]: 
+                        - generic [ref=f1e477]: "Trayectos personalizados: obtén información instantánea sobre la duración de los trayectos a tus lugares frecuentes, como la casa y el trabajo."
+                    - generic [ref=f1e478]:
+                      - button "Cerrar" [active] [ref=f1e480]
+                      - button "Iniciar sesión" [ref=f1e484]
+  - generic [ref=f1e3]:
+    - application "Mapa·Usa las teclas de flecha para desplazarte por el mapa.·Obtén información sobre un sitio pulsando la tecla numérica correspondiente." [ref=f1e8]
+    - search [ref=f1e489]:
+      - button "Menú" [ref=f1e491] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f1e492]: 
+      - generic [ref=f1e493]:
+        - combobox [ref=f1e495]: Matizes Pastelería
+        - button "Búsqueda" [ref=f1e497] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e498]: 
+        - button "Cerrar" [ref=f1e500] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e501]: 
+    - region "Opciones de búsqueda disponibles en esta zona" [ref=f1e508]:
+      - generic [ref=f1e511]:
+        - button "Restaurantes cercanos" [ref=f1e513] [cursor=pointer]:
+          - generic [ref=f1e514]:
+            - generic [aria-hidden] [ref=f1e516]: 
+            - generic [ref=f1e517]: Restaurantes cercanos
+        - button "Hoteles" [ref=f1e519] [cursor=pointer]:
+          - generic [ref=f1e520]:
+            - generic [aria-hidden] [ref=f1e522]: 
+            - generic [ref=f1e523]: Hoteles
+        - button "Qué hacer" [ref=f1e525] [cursor=pointer]:
+          - generic [ref=f1e526]:
+            - generic [aria-hidden] [ref=f1e528]: 
+            - generic [ref=f1e529]: Qué hacer
+        - button "Bares" [ref=f1e531] [cursor=pointer]:
+          - generic [ref=f1e532]:
+            - generic [aria-hidden] [ref=f1e534]: 
+            - generic [ref=f1e535]: Bares
+        - button "Cafeterías" [ref=f1e537] [cursor=pointer]:
+          - generic [ref=f1e538]:
+            - generic [aria-hidden] [ref=f1e540]: 
+            - generic [ref=f1e541]: Cafeterías
+        - button "Comida para llevar" [ref=f1e543] [cursor=pointer]:
+          - generic [ref=f1e544]:
+            - generic [aria-hidden] [ref=f1e546]: 
+            - generic [ref=f1e547]: Comida para llevar
+        - button "Supermercados" [ref=f1e549] [cursor=pointer]:
+          - generic [ref=f1e550]:
+            - generic [aria-hidden] [ref=f1e552]: 
+            - generic [ref=f1e553]: Supermercados
+      - button "Página siguiente" [ref=f1e554] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f1e555]: 
+    - generic [ref=f1e12]:
+      - main "Matizes Pastelería" [ref=f1e18]:
+        - generic [ref=f1e19]:
+          - generic [ref=f1e20]:
+            - button "Foto de Matizes Pastelería" [ref=f1e22] [cursor=pointer]
+            - button "Ver fotos" [ref=f1e24] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e25]: 
+          - generic [ref=f1e29]:
+            - heading "Matizes Pastelería" [level=1] [ref=f1e31]
+            - generic [ref=f1e33]:
+              - generic [ref=f1e34]:
+                - generic [ref=f1e35]:
+                  - generic [ref=f1e36]:
+                    - text: 4,9
+                    - img "4,9 estrellas" [ref=f1e37]
+                  - img "83 reseñas" [ref=f1e45]: (83)
+                - button "Más información sobre los avisos legales en relación con las reseñas públicas en Google Maps" [ref=f1e51]:
+                  - generic [aria-hidden] [ref=f1e55]: 
+              - generic [ref=f1e56]:
+                - button "Pastelería" [ref=f1e59]
+                - text: ·
+                - img "Accesible con silla de ruedas" [ref=f1e60]: 
+          - tablist [ref=f1e63]:
+            - tab "Información general de Matizes Pastelería" [selected] [ref=f1e64]:
+              - generic [aria-hidden] [ref=f1e66]: Vista general
+            - tab "Reseñas de Matizes Pastelería" [ref=f1e68]:
+              - generic [aria-hidden] [ref=f1e70]: Reseñas
+            - tab "Información sobre Matizes Pastelería" [ref=f1e72]:
+              - generic [aria-hidden] [ref=f1e74]: Información
+          - region "Acciones para Matizes Pastelería" [ref=f1e76]:
+            - button "Cómo llegar" [ref=f1e78] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e80]: 
+            - button "Guardar" [ref=f1e83] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e85]: 
+            - button "Cercano" [ref=f1e88] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e90]: 
+            - button "Enviar al teléfono" [ref=f1e93] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e95]: 
+            - button "Compartir" [ref=f1e98] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e100]: 
+          - region "Información de Matizes Pastelería" [ref=f1e104]:
+            - generic [ref=f1e105]:
+              - 'button "Dirección: C. Colón, 6, 47005 Valladolid" [ref=f1e106] [cursor=pointer]':
+                - generic [ref=f1e107]:
+                  - generic [aria-hidden] [ref=f1e109]: 
+                  - generic [ref=f1e110]: C. Colón, 6, 47005 Valladolid
+              - button "Copiar la dirección" [ref=f1e114] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f1e116]: 
+            - 'button "Horario Abierto · Cierre: 14:00 · Próxima apertura: 17:00 Mostrar el horario de la semana" [ref=f1e118] [cursor=pointer]':
+              - img "Horario" [ref=f1e119]: 
+              - generic [ref=f1e121]:
+                - generic [ref=f1e122]: "Abierto · Cierre: 14:00 · Próxima apertura: 17:00"
+                - img "Mostrar el horario de la semana" [ref=f1e124]: 
+            - generic [ref=f1e125]:
+              - 'button "Teléfono: 614 58 34 07" [ref=f1e126] [cursor=pointer]':
+                - generic [ref=f1e127]:
+                  - generic [aria-hidden] [ref=f1e129]: 
+                  - generic [ref=f1e130]: 614 58 34 07
+              - generic [ref=f1e132]:
+                - button "Copiar el número de teléfono" [ref=f1e134] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e136]: 
+                - link "Llamar al número de teléfono" [ref=f1e138] [cursor=pointer]:
+                  - /url: tel:614583407
+                  - generic [aria-hidden] [ref=f1e140]: 
+            - generic [ref=f1e141]:
+              - 'button "Plus Code: M73J+3R Valladolid" [ref=f1e142] [cursor=pointer]':
+                - generic [ref=f1e143]:
+                  - generic [aria-hidden] [ref=f1e145]: 
+                  - generic [ref=f1e146]: M73J+3R Valladolid
+              - generic [ref=f1e148]:
+                - button "Copiar Plus Code" [ref=f1e150] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e152]: 
+                - button "Más información sobre los códigos plus" [ref=f1e154] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e156]: 
+          - button "Sugerir un cambio" [ref=f1e160] [cursor=pointer]:
+            - generic [ref=f1e161]:
+              - generic [aria-hidden] [ref=f1e162]: 
+              - generic [ref=f1e163]: Sugerir un cambio
+          - generic [ref=f1e166]:
+            - heading "Añadir la información que falta" [level=2] [ref=f1e167]
+            - button "Más información" [ref=f1e168] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e169]: 
+          - button "Añadir sitio web" [ref=f1e171]:
+            - generic [ref=f1e172]:
+              - generic [aria-hidden] [ref=f1e173]: 
+              - generic [ref=f1e174]: Añadir sitio web
+          - heading "Fotos" [level=2] [ref=f1e178]
+          - generic [ref=f1e179]:
+            - button "Street View" [ref=f1e181] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f1e185]: 
+            - button "63 fotos" [ref=f1e187] [cursor=pointer]
+          - button "Añadir fotos y vídeos" [ref=f1e195] [cursor=pointer]:
+            - generic [ref=f1e196]:
+              - generic [aria-hidden] [ref=f1e197]: 
+              - generic [ref=f1e198]: Añadir fotos y vídeos
+          - heading "Resumen de reseñas" [level=2] [ref=f1e202]
+          - generic [ref=f1e204] [cursor=pointer]:
+            - table [ref=f1e206]:
+              - rowgroup [ref=f1e207]:
+                - img "5 estrellas, 77 reseñas" [ref=f1e208]: "5"
+                - img "4 estrellas, 3 reseñas" [ref=f1e211]: "4"
+                - img "3 estrellas, 3 reseñas" [ref=f1e214]: "3"
+                - img "2 estrellas, 0 reseñas" [ref=f1e217]: "2"
+                - img "1 estrellas, 0 reseñas" [ref=f1e220]: "1"
+            - generic [ref=f1e223]:
+              - generic [ref=f1e224]: 4,9
+              - img "4,9 estrellas" [ref=f1e225]
+              - button "83 reseñas" [ref=f1e231]
+          - generic [ref=f1e235]:
+            - generic [ref=f1e236]: Las reseñas no se verifican
+            - button "Más información sobre los avisos legales en relación con las reseñas públicas en Google Maps" [ref=f1e240]:
+              - generic [aria-hidden] [ref=f1e244]: 
+          - generic [ref=f1e246]:
+            - link "Foto de la persona que ha escrito esta reseña \"Buen cafe,buen servicio y los dulces muy ricos\"" [ref=f1e247] [cursor=pointer]:
+              - /url: https://www.google.com/maps/contrib/114882434298081863290?hl=es-ES
+            - button "\"Buen cafe,buen servicio y los dulces muy ricos\"" [ref=f1e248] [cursor=pointer]
+          - generic [ref=f1e251]:
+            - link "Foto de la persona que ha escrito esta reseña \"Cafetería con bollería y pasteles diferentes y con sabores nuevos.\"" [ref=f1e252] [cursor=pointer]:
+              - /url: https://www.google.com/maps/contrib/118016802274633361496?hl=es-ES
+            - button "\"Cafetería con bollería y pasteles diferentes y con sabores nuevos.\"" [ref=f1e253] [cursor=pointer]
+          - generic [ref=f1e256]:
+            - link "Foto de la persona que ha escrito esta reseña \"Café-pastelería con postres y cafés exquisitos.\"" [ref=f1e257] [cursor=pointer]:
+              - /url: https://www.google.com/maps/contrib/112104625713212940789?hl=es-ES
+            - button "\"Café-pastelería con postres y cafés exquisitos.\"" [ref=f1e258] [cursor=pointer]
+          - button "Escribir una reseña" [ref=f1e263] [cursor=pointer]:
+            - generic [ref=f1e264]:
+              - generic [aria-hidden] [ref=f1e265]: 
+              - generic [ref=f1e266]: Escribir una reseña
+          - generic [ref=f1e269]:
+            - generic [ref=f1e271]:
+              - heading "Reseñas" [level=2] [ref=f1e274]
+              - button "Buscar reseñas" [ref=f1e277] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f1e279]: 
+            - button "Ordenar reseñas" [ref=f1e281] [cursor=pointer]:
+              - generic [ref=f1e282]:
+                - generic [aria-hidden] [ref=f1e283]: 
+                - generic [ref=f1e284]: Ordenar
+          - radiogroup "Filtrar reseñas" [ref=f1e285]:
+            - radio "Todas las reseñas" [checked] [ref=f1e287] [cursor=pointer]:
+              - generic [ref=f1e288]:
+                - generic [aria-hidden] [ref=f1e289]: 
+                - generic [ref=f1e290]: Todas
+            - radio "matcha, mencionado en 9 reseñas" [ref=f1e292] [cursor=pointer]:
+              - generic [ref=f1e293]:
+                - generic [ref=f1e294]: matcha
+                - generic [ref=f1e295]: "9"
+            - radio "cafetería, mencionado en 9 reseñas" [ref=f1e297] [cursor=pointer]:
+              - generic [ref=f1e298]:
+                - generic [ref=f1e299]: cafetería
+                - generic [ref=f1e300]: "9"
+            - radio "sabor, mencionado en 7 reseñas" [ref=f1e302] [cursor=pointer]:
+              - generic [ref=f1e303]:
+                - generic [ref=f1e304]: sabor
+                - generic [ref=f1e305]: "7"
+            - radio "galletas, mencionado en 6 reseñas" [ref=f1e307] [cursor=pointer]:
+              - generic [ref=f1e308]:
+                - generic [ref=f1e309]: galletas
+                - generic [ref=f1e310]: "6"
+            - button "Ver 6 temas más" [ref=f1e312] [cursor=pointer]:
+              - generic [ref=f1e313]: "+6"
+          - generic "Paola Lopez Chinchilla" [ref=f1e315]:
+            - generic [ref=f1e317]:
+              - button "Foto de Paola Lopez Chinchilla" [ref=f1e318]
+              - generic [ref=f1e320]:
+                - button "Paola Lopez Chinchilla 4 reseñas · 4 fotos" [ref=f1e322]:
+                  - generic [ref=f1e323]: Paola Lopez Chinchilla
+                  - generic [ref=f1e324]: 4 reseñas · 4 fotos
+                - button "Acciones en la reseña de Paola Lopez Chinchilla" [ref=f1e325] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e327]: 
+              - generic [ref=f1e328]:
+                - generic [ref=f1e329]:
+                  - img "5 estrellas" [ref=f1e330]:
+                    - generic [aria-hidden] [ref=f1e331]: 
+                    - generic [aria-hidden] [ref=f1e332]: 
+                    - generic [aria-hidden] [ref=f1e333]: 
+                    - generic [aria-hidden] [ref=f1e334]: 
+                    - generic [aria-hidden] [ref=f1e335]: 
+                  - generic [ref=f1e336]: Hace una semana
+                  - generic [ref=f1e337]: Nueva
+                - generic [ref=f1e338]: Una parada obligatoria si estás en Valladolid. El matcha estaba buenísimo, se nota la calidad y estaba delicioso. Sin duda, volveré a repetir. Muy recomendable. 💚…
+                - button "Foto 1 de la reseña de Paola Lopez Chinchilla" [ref=f1e341] [cursor=pointer]
+                - generic [ref=f1e342]:
+                  - button "Me gusta" [ref=f1e343]:
+                    - generic [ref=f1e344] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e345]: 
+                      - generic [ref=f1e346]: Me gusta
+                  - button "Compartir reseña de Paola Lopez Chinchilla." [ref=f1e348]:
+                    - generic [ref=f1e349] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e350]: 
+                      - generic [ref=f1e351]: Compartir
+          - generic "Inés" [ref=f1e355]:
+            - generic [ref=f1e357]:
+              - button "Foto de Inés" [ref=f1e358]
+              - generic [ref=f1e360]:
+                - button "Inés 12 reseñas · 9 fotos" [ref=f1e362]:
+                  - generic [ref=f1e363]: Inés
+                  - generic [ref=f1e364]: 12 reseñas · 9 fotos
+                - button "Acciones en la reseña de Inés" [ref=f1e365] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e367]: 
+              - generic [ref=f1e368]:
+                - generic [ref=f1e369]:
+                  - img "5 estrellas" [ref=f1e370]:
+                    - generic [aria-hidden] [ref=f1e371]: 
+                    - generic [aria-hidden] [ref=f1e372]: 
+                    - generic [aria-hidden] [ref=f1e373]: 
+                    - generic [aria-hidden] [ref=f1e374]: 
+                    - generic [aria-hidden] [ref=f1e375]: 
+                  - generic [ref=f1e376]: Hace 3 semanas
+                  - generic [ref=f1e377]: Nueva
+                - generic [ref=f1e378]: el matcha estaba buenisimo, de los mejores de Valladolid sin duda. La chica que nos atendió era super maja también. 100% recomendable este sitio
+                - generic [ref=f1e380]:
+                  - button "Tarta y matcha latte caliente" [ref=f1e381] [cursor=pointer]
+                  - button "Latte de matcha y postres" [ref=f1e382] [cursor=pointer]
+                - generic [ref=f1e383]:
+                  - button "Me gusta" [ref=f1e384]:
+                    - generic [ref=f1e385] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e386]: 
+                      - generic [ref=f1e387]: Me gusta
+                  - button "Compartir reseña de Inés." [ref=f1e389]:
+                    - generic [ref=f1e390] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e391]: 
+                      - generic [ref=f1e392]: Compartir
+          - generic "pedro luis lafuente" [ref=f1e396]:
+            - generic [ref=f1e398]:
+              - button "Foto de pedro luis lafuente" [ref=f1e399]
+              - generic [ref=f1e401]:
+                - button "pedro luis lafuente Local Guide · 41 reseñas · 37 fotos" [ref=f1e403]:
+                  - generic [ref=f1e404]: pedro luis lafuente
+                  - generic [ref=f1e405]: Local Guide · 41 reseñas · 37 fotos
+                - button "Acciones en la reseña de pedro luis lafuente" [ref=f1e406] [cursor=pointer]:
+                  - generic [aria-hidden] [ref=f1e408]: 
+              - generic [ref=f1e409]:
+                - generic [ref=f1e410]:
+                  - img "5 estrellas" [ref=f1e411]:
+                    - generic [aria-hidden] [ref=f1e412]: 
+                    - generic [aria-hidden] [ref=f1e413]: 
+                    - generic [aria-hidden] [ref=f1e414]: 
+                    - generic [aria-hidden] [ref=f1e415]: 
+                    - generic [aria-hidden] [ref=f1e416]: 
+                  - generic [ref=f1e417]: Hace 2 meses
+                - generic [ref=f1e418]: "Sitio muy agradable para una parada a media tarde, servicio amable y 2 ricos matchas: matcha maracuyá y matcha fruta de dragón."
+                - generic [ref=f1e420]:
+                  - button "Foto 1 de la reseña de pedro luis lafuente" [ref=f1e421] [cursor=pointer]
+                  - button "Foto 2 de la reseña de pedro luis lafuente" [ref=f1e422] [cursor=pointer]
+                - generic [ref=f1e423]:
+                  - button "Me gusta" [ref=f1e424]:
+                    - generic [ref=f1e425] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e426]: 
+                      - generic [ref=f1e427]: Me gusta
+                  - button "Compartir reseña de pedro luis lafuente." [ref=f1e429]:
+                    - generic [ref=f1e430] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f1e431]: 
+                      - generic [ref=f1e432]: Compartir
+          - button "Más reseñas (80)" [ref=f1e436]
+          - link "Acerca de estos datos" [ref=f1e443] [cursor=pointer]:
+            - /url: https://support.google.com/local-listings?p=how_google_sources&authuser=0&hl=es
+          - generic [ref=f1e448]:
+            - generic [aria-hidden] [ref=f1e450]: 
+            - generic [ref=f1e451]:
+              - text: Estás en una vista limitada de Google Maps.
+              - button "Ver más" [ref=f1e452] [cursor=pointer]
+      - button "Ocultar el panel lateral" [ref=f1e454] [cursor=pointer]:
+        - generic [aria-hidden] [ref=f1e455]: 
+    - generic [ref=f1e561]:
+      - button "Aplicaciones de Google" [ref=f1e565] [cursor=pointer]
+      - link "Iniciar sesión" [ref=f1e569] [cursor=pointer]:
+        - /url: https://accounts.google.com/ServiceLogin?hl=es&passive=true&continue=https%3A%2F%2Fwww.google.com%2Fmaps%2Fplace%2FMatizes%2BPasteler%25C3%25ADa%2F%4041.6527045%2C-4.7179369%2C17z%2Fdata%3D!3m1!4b1!4m6!3m5!1s0xd47131e10507c57%3A0x3e9d53885a3a4f21!8m2!3d41.6527045!4d-4.7179369!16s%252Fg%252F11ymfc8gnb%3Fhl%3Des%26ved%3D1t%253A314688&service=local&ec=GAZAcQ
+    - generic [ref=f1e570]:
+      - generic:
+        - button "Mostrar tu ubicación" [ref=f1e573] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e575]: 
+        - generic [ref=f1e577] [cursor=pointer]:
+          - button "Ampliar" [ref=f1e578]:
+            - generic [aria-hidden] [ref=f1e580]: 
+          - button "Reducir" [ref=f1e581]:
+            - generic [aria-hidden] [ref=f1e583]: 
+      - generic [ref=f1e587]:
+        - button "Ver imágenes de Street View" [ref=f1e589]
+        - button "Street View" [ref=f1e591] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e594]: 
+      - generic [ref=f1e599]:
+        - generic [ref=f1e604] [cursor=pointer]:
+          - generic [aria-hidden] [ref=f1e605]: 
+          - generic [ref=f1e606]: Capas
+        - button "Capas" [ref=f1e607] [cursor=pointer]
+    - generic [ref=f1e609]:
+      - contentinfo [ref=f1e612]:
+        - text: Datos del mapa ©2026 Google, Inst. Geogr. Nacional
+        - button "España" [ref=f1e613] [cursor=pointer]
+        - button "Términos" [ref=f1e614] [cursor=pointer]
+        - button "Privacidad" [ref=f1e615] [cursor=pointer]
+        - button "Enviar comentarios sobre el producto" [ref=f1e616] [cursor=pointer]
+      - button "100 m" [ref=f1e618] [cursor=pointer]
